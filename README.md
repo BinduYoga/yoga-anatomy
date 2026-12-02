@@ -1,4 +1,4 @@
-# 瑜伽體式解剖圖譜｜Bindu Yoga 一點瑜伽
+# 瑜伽體式解剖圖譜｜Bindu Yoga・一點瑜伽
 
 > A little practice, a lifetime of change.
 

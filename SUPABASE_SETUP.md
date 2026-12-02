@@ -21,7 +21,7 @@
    `https://xxxxxxxx.supabase.co/auth/v1/callback`，先複製起來。
 2. 到 https://console.cloud.google.com/ ，上方選或建立一個專案（例如 `yoga-anatomy`）。
 3. 左側 **API 和服務** → **OAuth 同意畫面**：
-   - User type 選 **外部**，App 名稱填「Bindu Yoga 一點瑜伽」，**使用者支援 email 和開發人員聯絡 email 都填品牌 Gmail**（使用者在同意畫面看得到支援 email）。
+   - User type 選 **外部**，App 名稱填「Bindu Yoga・一點瑜伽」，**使用者支援 email 和開發人員聯絡 email 都填品牌 Gmail**（使用者在同意畫面看得到支援 email）。
    - 應用程式首頁填 `https://binduyoga.github.io/yoga-anatomy/`，隱私權政策填 `https://binduyoga.github.io/yoga-anatomy/privacy.html`。
    - 範圍（Scopes）保留預設的 email、profile、openid 即可。
    - 發布狀態按 **發布應用程式**（不然只有測試使用者能登入）。

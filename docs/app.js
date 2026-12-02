@@ -2283,7 +2283,7 @@ function createCloudSync(o) {
   function initShare() {
     const sheet = $('#shareSheet'); if (!sheet) return;
     const url = SITE_URL;
-    const SHARE = { title: '瑜伽體式解剖圖譜｜Bindu Yoga 一點瑜伽', text: 'Bindu Yoga 一點瑜伽・瑜伽體式解剖圖譜\nA little practice, a lifetime of change.', url };
+    const SHARE = { title: '瑜伽體式解剖圖譜｜Bindu Yoga・一點瑜伽', text: 'Bindu Yoga・一點瑜伽｜瑜伽體式解剖圖譜\nA little practice, a lifetime of change.', url };
     /* 單一檔案版（Claude Artifact、本機預覽）旁邊沒有 qr.png，就不顯示下載 */
     if (!document.querySelector('script[src="app.js"]')) { $('#shareDl').hidden = true; $('#shareRow').classList.add('no-dl'); }
     let opener = null;
