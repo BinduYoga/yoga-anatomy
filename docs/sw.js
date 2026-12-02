@@ -4,7 +4,7 @@
      安裝時就先快取（supabase-js 除外），第一次開啟後即可完全離線使用，包括 QR code 下載。
    - Supabase、GitHub API、Google 登入：一律不快取。
    - 序列資料存在 localStorage／Supabase，和這裡的快取無關，清除或更新快取都不影響資料。 */
-const VERSION = 'a79f4b3e7892';
+const VERSION = '3bf9818efce7';
 const CACHE = 'yoga-anatomy-' + VERSION;
 const SHELL = './index.html';
 

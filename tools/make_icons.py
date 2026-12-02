@@ -1,63 +1,85 @@
 #!/usr/bin/env python3
-"""產生「加入主畫面」用的圖示（狗掌 logo，白色在品牌綠底上）。
-只在 logo 改變時手動執行一次，結果 src/icon-*.png 直接提交；一般建置（build.sh）不會重新產生，
-所以 Windows 與 GitHub Actions 的建置結果一樣。只用 Python 標準函式庫＋numpy（本機）。
-用法：python tools/make_icons.py
+"""產生「加入主畫面」用的圖示：和梵文測驗（Yoga Chikitsa）同一張插畫、同樣姿勢，
+只把背景、太陽圓和星星換成體式解剖圖譜的綠色系，兩站圖示風格一致、又能一眼分辨。
+
+只在圖示需要更新時手動執行一次（本機需要 Pillow、numpy、scipy），結果 src/icon-*.png 直接提交；
+一般建置（build.sh）只複製，不重新產生，所以 GitHub Actions 上的建置結果一樣。
+用法：python tools/make_icons.py ../yoga-chikitsa/icon-512.png
 """
-import os, struct, zlib
+import os, sys
 import numpy as np
+from PIL import Image
+from scipy import ndimage as ndi
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BG, FG = (0x24, 0x58, 0x4f), (0xf6, 0xf7, 0xf3)
+src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, '..', 'yoga-chikitsa', 'icon-512.png')
+img = np.asarray(Image.open(src).convert('RGB')).astype(np.float64)
+H, W, _ = img.shape
 
-def bez(p0, p1, p2, p3, n=40):
-    t = np.linspace(0, 1, n)[:, None]
-    return ((1 - t) ** 3) * p0 + 3 * ((1 - t) ** 2) * t * p1 + 3 * (1 - t) * t * t * p2 + t ** 3 * p3
+# 原圖（暖米色系）
+BG_EDGE, BG_MID = np.array([238, 223, 201.]), np.array([247, 237, 222.])   # 角落 → 太陽外圈最亮的光暈
+SUN = np.array([243, 218, 183.])
+GOLD = np.array([194, 138, 58.])
+# 新配色（體式解剖圖譜：--bg #e9ece7、--surface #f6f7f3、--accent-soft #d6e4df、--accent #24584f）
+NBG_EDGE, NBG_MID = np.array([226, 233, 228.]), np.array([244, 247, 242.])
+NSUN = np.array([206, 226, 218.])
+NGOLD = np.array([36, 88, 79.])
 
-# 與頁尾 SVG 相同的肉墊路徑（24×24 座標）
-P = lambda x, y: np.array([x, y], float)
-segs = [(P(12, 12.6), P(9.1, 12.6), P(6.1, 15.6), P(6.1, 18.2)),
-        (P(6.1, 18.2), P(6.1, 20.0), P(7.4, 21.0), P(9.0, 21.0)),
-        (P(9.0, 21.0), P(10.2, 21.0), P(11.0, 20.3), P(12.0, 20.3)),
-        (P(12.0, 20.3), P(13.0, 20.3), P(13.8, 21.0), P(15.0, 21.0)),
-        (P(15.0, 21.0), P(16.6, 21.0), P(17.9, 20.0), P(17.9, 18.2)),
-        (P(17.9, 18.2), P(17.9, 15.6), P(14.9, 12.6), P(12.0, 12.6))]
-PAD = np.vstack([bez(*s) for s in segs])
-TOES = [(4.9, 10.4, 1.75, 2.25, -24), (9, 5.6, 1.9, 2.45, -8), (15, 5.6, 1.9, 2.45, 8), (19.1, 10.4, 1.75, 2.25, 24)]
+def near(c, tol):
+    return np.linalg.norm(img - c, axis=2) < tol
 
-def inside_poly(x, y, poly):
-    res = np.zeros(x.shape, bool)
-    xs, ys = poly[:, 0], poly[:, 1]
-    j = len(poly) - 1
-    for i in range(len(poly)):
-        cond = ((ys[i] > y) != (ys[j] > y)) & (x < (xs[j] - xs[i]) * (y - ys[i]) / (ys[j] - ys[i] + 1e-12) + xs[i])
-        res ^= cond; j = i
-    return res
+def project(p, a, b):
+    """p 在 a→b 線段上的位置 t（0..1）與離線段的距離"""
+    ab = b - a; t = np.clip(((p - a) * ab).sum(-1) / max((ab * ab).sum(), 1e-9), 0, 1)
+    d = np.linalg.norm(p - (a + t[..., None] * ab), axis=-1)
+    return t, d
 
-def coverage(size, scale_frac, ss=4):
-    # 圖示座標 → 24×24 logo 座標；logo 置中，佔 scale_frac 的寬度（Android maskable 安全區內）
-    n = size * ss
-    g = (np.arange(n) + 0.5) / ss
-    X, Y = np.meshgrid(g, g)
-    s = 24 / (size * scale_frac)
-    lx = (X - size / 2) * s + 12
-    ly = (Y - size / 2) * s + 12.8
-    m = inside_poly(lx, ly, PAD)
-    for cx, cy, rx, ry, deg in TOES:
-        a = np.radians(-deg); dx, dy = lx - cx, ly - cy
-        u = dx * np.cos(a) - dy * np.sin(a); v = dx * np.sin(a) + dy * np.cos(a)
-        m |= (u / rx) ** 2 + (v / ry) ** 2 <= 1
-    return m.reshape(size, ss, size, ss).mean(axis=(1, 3))
+# 1. 背景：從四個角落連通、顏色落在米色漸層上的像素
+t_bg, d_bg = project(img, BG_EDGE, BG_MID)
+lab, _ = ndi.label(d_bg < 6)
+corner_ids = {lab[0, 0], lab[0, -1], lab[-1, 0], lab[-1, -1]} - {0}
+bg = np.isin(lab, list(corner_ids))
+# 被手臂和身體圍起來的小塊背景（顏色同樣在米色漸層上）也一起換色
+sz = ndi.sum(np.ones_like(lab), lab, range(1, lab.max() + 1))
+bg |= np.isin(lab, [i + 1 for i, s in enumerate(sz) if s >= 40])
+# 2. 太陽圓：和太陽色相近的區塊
+lab2, n2 = ndi.label(near(SUN, 7))
+sizes = ndi.sum(np.ones_like(lab2), lab2, range(1, n2 + 1))
+sun = np.isin(lab2, [i + 1 for i, s in enumerate(sizes) if s >= 40])   # 太陽圓本體＋被手臂圍住的小塊
+# 3. 星星：金色、而且貼著背景的小區塊（耳環在臉旁，不會被換色）
+labg, ng = ndi.label(near(GOLD, 40))
+touch = ndi.binary_dilation(bg, iterations=3)
+gold = np.zeros_like(bg)
+for i in range(1, ng + 1):
+    m = labg == i
+    if (m & touch).any() and m.sum() < 4000: gold |= m
 
-def png(path, size):
-    c = coverage(size, 0.56)[..., None]
-    img = (np.array(BG) * (1 - c) + np.array(FG) * c).round().astype(np.uint8)
-    raw = b''.join(b'\x00' + img[y].tobytes() for y in range(size))
-    chunk = lambda tag, data: struct.pack('>I', len(data)) + tag + data + struct.pack('>I', zlib.crc32(tag + data) & 0xffffffff)
-    data = (b'\x89PNG\r\n\x1a\n' + chunk(b'IHDR', struct.pack('>IIBBBBB', size, size, 8, 2, 0, 0, 0))
-            + chunk(b'IDAT', zlib.compress(raw, 9)) + chunk(b'IEND', b''))
-    open(path, 'wb').write(data)
-    print(path, size, len(data), 'bytes')
+newbg = NBG_EDGE + t_bg[..., None] * (NBG_MID - NBG_EDGE)
+oldbg = BG_EDGE + t_bg[..., None] * (BG_MID - BG_EDGE)
+out = img.copy()
+out[bg] = newbg[bg]
+out[sun] = NSUN
+out[gold] = NGOLD
 
-for s in (180, 192, 512):
-    png(os.path.join(ROOT, 'src', f'icon-{s}.png'), s)
+# 4. 邊緣反鋸齒：區塊外圍 2px，依「原底色 ↔ 鄰近最深色」的比例換成新底色
+def soften(region, old_fill, new_fill):
+    ring = ndi.binary_dilation(region, iterations=2) & ~bg & ~sun & ~gold
+    ys, xs = np.nonzero(ring)
+    for y, x in zip(ys, xs):
+        win = img[max(0, y - 2):y + 3, max(0, x - 2):x + 3].reshape(-1, 3)
+        o = win[np.argmin(win.sum(-1))]
+        t, d = project(img[y, x][None], o, old_fill(y, x))
+        if d[0] < 12 and t[0] > 0.02:
+            out[y, x] = o + t[0] * (new_fill(y, x) - o)
+
+soften(bg, lambda y, x: oldbg[y, x], lambda y, x: newbg[y, x])
+soften(sun, lambda y, x: SUN, lambda y, x: NSUN)
+soften(gold, lambda y, x: GOLD, lambda y, x: NGOLD)
+
+big = Image.fromarray(np.clip(out.round(), 0, 255).astype(np.uint8), 'RGB')
+for s in (512, 192, 180):
+    im = big if s == 512 else big.resize((s, s), Image.LANCZOS)
+    p = os.path.join(ROOT, 'src', f'icon-{s}.png')
+    im.save(p, 'PNG', optimize=True)          # 不寫入任何文字欄位或 EXIF
+    print(p, s, os.path.getsize(p), 'bytes')
+print('recolored px: bg', int(bg.sum()), 'sun', int(sun.sum()), 'sparkles', int(gold.sum()))
