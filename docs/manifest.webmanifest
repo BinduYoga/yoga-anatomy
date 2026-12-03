@@ -1,7 +1,7 @@
 {
-  "name": "瑜伽體式解剖圖譜｜Bindu Yoga・一點瑜伽",
-  "short_name": "體式解剖",
-  "description": "Bindu Yoga・一點瑜伽｜免費的瑜伽體式解剖、序列編排與呼吸法學習工具。序列只存在你的裝置。",
+  "name": "Yoga Planner｜瑜伽序列編排與學習｜Bindu Yoga・一點瑜伽",
+  "short_name": "Yoga Planner",
+  "description": "Bindu Yoga・一點瑜伽｜免費的瑜伽序列編排與學習工具：體式圖譜、呼吸覺察與課程編排。序列只存在你的裝置。",
   "id": "./",
   "start_url": "./",
   "scope": "./",

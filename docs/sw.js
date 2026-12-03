@@ -9,12 +9,12 @@
    - Supabase、GitHub API、Google 登入：一律不快取。
    - 更新時只刪除本網站自己的舊快取（名稱以 yoga-anatomy- 開頭）。
    - 序列資料存在 localStorage／Supabase，和這裡的快取無關，清除或更新快取都不影響資料。 */
-const VERSION = 'cf6e3960abdc';
+const VERSION = '671ef7f333bb';
 const CACHE = 'yoga-anatomy-' + VERSION;
 const SHELL = './index.html';
 const PAGES = { '': SHELL, 'index.html': SHELL, 'privacy.html': './privacy.html' };
 /* 儲存協定世代：和 src/app.js 的 APP_GEN 相同（建置時檢查）。分頁詢問時回報，讓舊分頁知道有新版本 */
-const APP_GEN = 3;
+const APP_GEN = 4;
 const PRECACHE = [SHELL, './privacy.html', './app.js', './qr.png', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><meta name="description" content="Bindu Yoga・一點瑜伽｜瑜伽體式解剖圖譜：免費的體式解剖、序列編排與呼吸法學習工具，序列只存在你的裝置。A little practice, a lifetime of change."><meta name="theme-color" content="#e9ece7"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><style>:root{color-scheme:light}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>瑜伽體式解剖圖譜｜Bindu Yoga・一點瑜伽</title>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><meta name="description" content="Bindu Yoga・一點瑜伽｜Yoga Planner 瑜伽序列編排與學習：從體式學習、呼吸覺察到課程編排，建立屬於自己的瑜伽序列與備課空間。序列只存在你的裝置。A little practice, a lifetime of change."><meta name="theme-color" content="#e9ece7"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><style>:root{color-scheme:light}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Yoga Planner｜瑜伽序列編排與學習｜Bindu Yoga・一點瑜伽</title>
 <style>
 /* Layout: anatomical-plate atlas — muted sage paper, ink type, muscle red reserved for the figures; tabs over a two-pane workspace */
 :root {
@@ -33,6 +33,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .top p { margin: 4px 0 0; color: var(--muted); max-width: 56ch; }
 .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
+.poses-legend { margin: -6px 0 12px; }
 .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
 .sw.s { background: var(--stretch); } .sw.c { background: var(--contract); } .sw.t { background: var(--stab); }
 
@@ -148,6 +149,10 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 
 /* builder */
 .builder { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.lib-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.builder .m-only { display: none; }
+.lib-open { width: 100%; margin: 2px 0 10px; }
+.linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; min-width: 0; }
 .panel h2 { font-size: 18px; font-weight: 600; margin-bottom: 10px; }
 .lib-list { display: flex; flex-direction: column; gap: 4px; max-height: 70vh; overflow-y: auto; margin-top: 10px; padding-right: 2px; }
@@ -176,6 +181,9 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .lib-new { align-self: center; margin-top: 8px; }
 .c-ic { display: grid; place-items: center; color: var(--accent); background: var(--accent-soft); border-radius: 6px; aspect-ratio: 1.15; }
 .c-ic svg { width: 60%; height: 60%; }
+.c-ic.c-paw { color: #6b8a82; background: #e3ebe7; }
+.c-ic.c-br { color: var(--muted); background: var(--surface); border: 1px solid var(--line); }
+.cp-head h3 .c-ic { display: inline-grid; width: 26px; vertical-align: -6px; margin-right: 6px; }
 .c-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 500; vertical-align: middle; }
 .lib-c { grid-template-columns: 52px minmax(0, 1fr) auto; }
 .lib-c .nm { display: flex; flex-direction: column; line-height: 1.3; min-width: 0; }
@@ -183,7 +191,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .lib-c .nm .sk { font-size: 12px; color: var(--muted); }
 .c-acts { display: inline-flex; gap: 2px; align-items: center; }
 .c-confirm { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; padding: 4px 2px; }
-.my-c .mini { width: 46px; }
 .c-time { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .pk-c .pk-nm { display: inline-flex; flex-direction: column; font-size: 14px; }
 .pk-ref { font-size: 12px; color: var(--muted); }
@@ -200,6 +207,46 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .cp-err { margin: 0; color: #b3321b; font-size: 13.5px; }
 .cp-err[hidden] { display: none; }
 .cp-act { display: flex; gap: 8px; flex-wrap: wrap; }
+.pk-fold > summary { gap: 4px 10px; }
+.pk-sumt { font-family: var(--f-display); font-size: 17px; font-weight: 600; }
+.pk-sumv { font-size: 13.5px; color: var(--muted); min-width: 0; overflow-wrap: anywhere; }
+.pk-intro { margin: 6px 0 0; }
+.unset { color: var(--warn); }
+.multi-note { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.step .rep { display: inline-block; margin-left: 6px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; font-size: 10.5px; color: var(--muted); font-style: normal; vertical-align: 1px; }
+.unset-note { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); max-width: 70ch; }
+.fig-pending { width: 100%; height: auto; color: var(--muted); display: block; }
+.pending-note { margin: 0; padding: 8px 10px; border-radius: 8px; background: var(--warn-soft); font-size: 13.5px; }
+.br-en { margin: 2px 0 6px; font-family: var(--f-sk); font-style: italic; color: var(--muted); }
+.br-grp { margin: 10px 0 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 10px 14px; }
+.br-grp > summary { font-size: 16px; }
+.br-gt { font-family: var(--f-display); font-weight: 600; }
+.br-gc { font-size: 13px; color: var(--muted); }
+.br-gd { margin: 6px 0 8px; font-size: 13px; color: var(--muted); }
+.br-grp .brc { padding: 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; }
+.br-item > summary { padding: 10px 0; }
+.br-sum { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; }
+.br-nm { font-weight: 600; font-size: 15px; }
+.br-sum .sk { font-size: 13px; }
+.br-lvl { font-size: 11.5px; padding: 1px 8px; border-radius: 999px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+.br-lvl-mid { background: var(--plate); color: var(--ink); }
+.br-lvl-adv { background: var(--warn-soft); color: var(--ink); border: 1px solid var(--warn); }
+.br-item > .caution { margin: 0 0 8px; }
+.br-info { margin: 8px 0; font-size: 13.5px; color: var(--ink); background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+.br-rn { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+.br-ref { color: var(--muted); font-size: 12px; }
+.br-var { margin-top: 8px; }
+.br-var > summary { font-size: 14px; font-weight: 500; }
+.rb { display: flex; gap: 2px; margin-top: 6px; border-radius: 8px; overflow: hidden; min-height: 30px; }
+.rb-seg { display: flex; align-items: center; justify-content: center; gap: 3px; min-width: 0; padding: 4px 2px; font-size: 12.5px; white-space: nowrap; overflow: hidden; }
+.rb-seg b { font-weight: 600; }
+.rb-in { background: var(--accent-soft); color: var(--accent); }
+.rb-ex { background: var(--plate); color: var(--ink); }
+.rb-hold { background: var(--warn-soft); color: var(--ink); }
+.rb-note { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.br-add { align-items: center; }
+.br-min { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; }
+.br-min .field { width: auto; }
 .lib-hint { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); }
 .lib-more { align-self: center; margin-top: 6px; }
 .lib-empty { margin: 8px 4px; font-size: 13.5px; color: var(--muted); }
@@ -276,7 +323,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .ash-chant { margin: 18px 0 4px; }
 .br-tags { margin-bottom: 12px; align-items: center; }
 .br-div { width: 1px; height: 20px; background: var(--line); margin: 0 4px; }
-.br-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.br-grid { display: block; }   /* v1.3：分類收合區塊由上而下排列 */
 .brc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; }
 .brc header { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
 .brc h3 { font-size: 17px; }
@@ -290,7 +337,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .brc .ben { font-size: 13.5px; }
 .brc .caution { margin-top: 10px; font-size: 13px; }
 .brc .ch-act { margin-top: auto; padding-top: 12px; }
-@media (max-width: 480px) { .ch-l { grid-template-columns: minmax(0, 1fr); gap: 0; } .br-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .ch-l { grid-template-columns: minmax(0, 1fr); gap: 0; } }
 /* brand footer */
 .brand-foot { margin: 40px 0 24px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); text-align: center; line-height: 1.7; }
 .brand-foot p { margin: 0; }
@@ -449,6 +496,11 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 
 @media (max-width: 860px) {
   .detail, .builder { grid-template-columns: minmax(0, 1fr); }
+  /* 手機與窄螢幕：我的序列是主要區域，體式庫排在後面，用按鈕快速開啟 */
+  .builder .seq-panel { order: 1; }
+  .builder .lib-panel { order: 2; scroll-margin-top: 56px; }
+  .builder .m-only { display: inline-flex; }
+  .builder .lib-open.m-only { display: block; }
   .detail { grid-template-areas: "head" "mus" "fig" "rest"; grid-template-rows: none; }
   .d-fig { position: static; margin-top: 14px; }
   .d-mus h3 { margin-top: 14px; }
@@ -457,7 +509,8 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 }
 @media (max-width: 480px) {
   .tabs { gap: 0; }
-  .tabs a { padding: 10px 5px 9px; font-size: 14px; }
+  .tabs a { padding: 10px 4px 9px; font-size: 14px; }
+  .tabs .count { margin-left: 3px; padding: 1px 6px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .my { grid-template-columns: 20px 46px minmax(0, 1fr); }
@@ -475,21 +528,18 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 <div class="wrap">
   <header class="top">
     <div>
-      <div class="eyebrow">Bindu Yoga・一點瑜伽　｜　Asana Anatomy Atlas</div>
-      <h1>瑜伽體式解剖圖譜</h1>
-      <p>點開任一體式，看它伸展、收縮和穩定哪些肌肉，以及對身體的益處。可以查看阿斯坦加固定序列，或點選體式排出自己的序列。</p>
+      <div class="eyebrow">Bindu Yoga・一點瑜伽　｜　Yoga Planner</div>
+      <h1>瑜伽序列編排與學習</h1>
+      <p>從體式學習、呼吸覺察到課程編排，建立屬於自己的瑜伽序列與備課空間。</p>
     </div>
     <div class="top-act">
       <button class="share-btn" type="button" data-share-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>分享網址</button>
-      <div class="legend" aria-label="圖例">
-        <span><i class="sw s"></i>伸展</span><span><i class="sw c"></i>收縮・強化</span><span><i class="sw t"></i>穩定</span>
-      </div>
     </div>
   </header>
   <nav class="tabs" aria-label="主要分頁">
-    <a href="#poses" data-tab="poses">體式解剖</a>
-    <a href="#ashtanga" data-tab="ashtanga">阿斯坦加序列</a>
     <a href="#builder" data-tab="builder">我的序列<span class="count" id="tabCount">0</span></a>
+    <a href="#poses" data-tab="poses">體式圖譜</a>
+    <a href="#ashtanga" data-tab="ashtanga">阿斯坦加序列</a>
     <a href="#breath" data-tab="breath">呼吸・唱誦</a>
   </nav>
 
@@ -497,7 +547,10 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
     <div class="save-warn" id="saveWarn" role="alert" hidden><p id="saveWarnMsg">儲存失敗，請先下載備份，避免資料遺失。</p><button class="btn sm" type="button" id="saveWarnDl">下載目前序列備份</button></div>
     <div class="save-warn hold-note" id="holdNote" role="alert" hidden><p id="holdMsg"></p><button class="btn sm" type="button" id="holdDl">下載目前序列備份</button><button class="btn sm" type="button" id="holdCheck">重新檢查</button><button class="btn sm" type="button" id="holdReload" hidden>重新整理這個分頁</button></div>
     <div class="merge-note" id="mergeNote" role="status" hidden><p id="mergeNoteMsg"></p><button class="btn sm" type="button" id="mergeNoteX">知道了</button></div>
-    <section id="v-poses">
+    <section id="v-poses" hidden>
+      <div class="legend poses-legend" id="posesLegend" aria-label="圖例：肌肉顏色">
+        <span><i class="sw s"></i>伸展</span><span><i class="sw c"></i>收縮・強化</span><span><i class="sw t"></i>穩定</span>
+      </div>
       <div class="filters">
         <input id="q" class="field search" type="search" placeholder="搜尋中文、梵文或英文名稱" aria-label="搜尋體式">
         <select id="reg" class="field" aria-label="依練到的身體部位篩選"><option value="">練到的部位：全部</option></select>
@@ -514,8 +567,8 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 
     <section id="v-builder" hidden>
       <div class="builder">
-        <div class="panel">
-          <h2>體式庫</h2>
+        <div class="panel lib-panel" id="libPanel">
+          <div class="lib-head"><h2>體式庫</h2><button class="btn ghost sm m-only" type="button" id="toSeq">回到我的序列 ↑</button></div>
           <div class="filters" style="margin:0">
             <input id="lq" class="field search" type="search" placeholder="搜尋體式中文或梵文名稱" aria-label="搜尋體式庫（中文或梵文名稱）" aria-describedby="lqHint">
             <select id="lcat" class="field" aria-label="類別"><option value="">全部類別</option></select>
@@ -524,7 +577,7 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
           <p class="lib-count" id="libCount" aria-live="polite"></p>
           <div class="lib-list" id="libList" aria-live="polite"></div>
         </div>
-        <div class="panel">
+        <div class="panel seq-panel" id="seqPanel">
           <div class="sync" id="syncStatus" hidden></div>
           <div class="acct" id="acctBox" hidden></div>
           <div class="acct-note" id="migrateBox" hidden></div>
@@ -542,13 +595,14 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
             </span>
             <span id="tplWrap"></span>
           </div>
+          <button class="btn m-only lib-open" type="button" id="openLib" aria-controls="libPanel">＋ 開啟體式庫加入體式</button>
           <div class="clear-confirm" id="clearConfirm" role="alert" hidden></div>
           <form class="cp-form" id="cpForm" hidden novalidate aria-labelledby="cpTitle">
-            <div class="cp-head"><h3 id="cpTitle">新增自訂體式</h3><button type="button" class="ib" id="cpClose" aria-label="關閉自訂體式表單">✕</button></div>
+            <div class="cp-head"><h3><span class="mini c-ic c-paw" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 12.6c-2.9 0-5.9 3-5.9 5.6 0 1.8 1.3 2.8 2.9 2.8 1.2 0 2-.7 3-.7s1.8.7 3 .7c1.6 0 2.9-1 2.9-2.8 0-2.6-3-5.6-5.9-5.6z"/><ellipse cx="4.9" cy="10.4" rx="1.75" ry="2.25" transform="rotate(-24 4.9 10.4)"/><ellipse cx="9" cy="5.6" rx="1.9" ry="2.45" transform="rotate(-8 9 5.6)"/><ellipse cx="15" cy="5.6" rx="1.9" ry="2.45" transform="rotate(8 15 5.6)"/><ellipse cx="19.1" cy="10.4" rx="1.75" ry="2.25" transform="rotate(24 19.1 10.4)"/></svg></span><span id="cpTitle">新增自訂體式</span></h3><button type="button" class="ib" id="cpClose" aria-label="關閉自訂體式表單">✕</button></div>
             <label class="cp-f">體式名稱 *<input id="cpName" class="field" type="text" maxlength="60" autocomplete="off" required></label>
             <label class="cp-f">體式類型（選填）<select id="cpCat" class="field"></select></label>
             <div class="cp-row">
-              <label class="cp-f">停留秒數（選填）<input id="cpSec" class="field" type="number" min="1" max="600" inputmode="numeric"></label>
+              <label class="cp-f">停留秒數（選填）<input id="cpSec" class="field" type="number" min="1" max="900" inputmode="numeric"></label>
               <label class="cp-f">呼吸次數（選填）<input id="cpBr" class="field" type="number" min="1" max="60" inputmode="numeric"></label>
             </div>
             <p class="cp-rule" id="cpRule">若同時填寫秒數及呼吸次數，將以秒數為準。都沒填時，以 5 次呼吸估算。</p>
@@ -561,12 +615,7 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
             <div class="cp-act"><button type="submit" class="btn primary" id="cpSubmit">加入目前序列</button><button type="button" class="btn ghost" id="cpCancel">取消</button></div>
           </form>
           <div id="exampleFlag" class="example-flag" hidden>這是公開範例序列。修改後會變成你自己的序列（只存在這台裝置）。</div>
-          <p class="empty-hint" id="emptyHint" hidden>這是你的空白序列，只存在這台裝置的瀏覽器。從體式庫按「＋」加入體式，或從下方載入公開範例。</p>
-          <details class="fold ex-panel" id="exPanel">
-            <summary>公開範例序列（可自行載入）</summary>
-            <p>網站內建的範例，任何人都看得到。載入後會複製一份到你的序列清單，不會影響其他人。</p>
-            <ul class="ex-list" id="exList"></ul>
-          </details>
+          <p class="empty-hint" id="emptyHint" hidden>這是你的空白序列，只存在這台裝置的瀏覽器。從體式庫按「＋」加入體式，或<button class="linkish" type="button" id="toEx">載入公開範例</button>。</p>
           <details class="fold memo" id="memo" hidden></details>
           <div class="peak-box" id="peakBox"></div>
           <div class="mod-bar" id="modBar"></div>
@@ -576,6 +625,11 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
             <div><h3>編排提示</h3><ul class="warns" id="warns"></ul><p class="src-hint" id="builderNote"></p></div>
             <div><h3>身體部位負荷（依呼吸數加權）</h3><div class="bars" id="bars"></div></div>
           </div>
+          <details class="fold ex-panel" id="exPanel">
+            <summary>公開範例序列（可自行載入）</summary>
+            <p>網站內建的範例，任何人都看得到。載入後會複製一份到你的序列清單，不會影響其他人。</p>
+            <ul class="ex-list" id="exList"></ul>
+          </details>
           <details class="fold io">
             <summary>匯出／匯入序列（JSON）</summary>
             <textarea id="ioText" class="field" aria-label="序列 JSON"></textarea>
@@ -591,13 +645,11 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
       </div>
     </section>
     <section id="v-breath" hidden>
-      <div class="br-intro"><h2>呼吸・唱誦</h2><p>開課和收尾用的唱誦，以及各種呼吸法的做法與益處。按「＋ 加入我的序列」會放進目前序列的「開課・呼吸法」或「呼吸・冥想・大休息」。</p></div>
+      <div class="br-intro"><h2>呼吸・唱誦</h2><p class="br-en">Prāṇāyāma &amp; Chanting</p><p>開課和收尾用的唱誦，以及依練習目的分類的呼吸法。每個分類與每個呼吸法都可以展開或收合；注意事項一直顯示。按「＋ 加入我的序列」會依你選的練習時間，放進目前序列的「開課・呼吸法」或「呼吸・冥想・大休息」。</p></div>
       <h3 class="br-sec">唱誦</h3>
       <div class="chant-list" id="chantList"></div>
       <h3 class="br-sec">呼吸法</h3>
-      <div class="chips br-tags" id="brTags"></div>
       <div class="br-grid" id="brList"></div>
-      <p class="empty" id="brEmpty" hidden>沒有符合的呼吸法。</p>
       <p class="note">呼吸法以舒服、不勉強為原則；有心血管疾病、懷孕或其他健康狀況時，請先諮詢醫師或合格老師。</p>
     </section>
   </main>
@@ -606,7 +658,7 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
     <svg class="bf-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 12.6c-2.9 0-5.9 3-5.9 5.6 0 1.8 1.3 2.8 2.9 2.8 1.2 0 2-.7 3-.7s1.8.7 3 .7c1.6 0 2.9-1 2.9-2.8 0-2.6-3-5.6-5.9-5.6z"/><ellipse cx="4.9" cy="10.4" rx="1.75" ry="2.25" transform="rotate(-24 4.9 10.4)"/><ellipse cx="9" cy="5.6" rx="1.9" ry="2.45" transform="rotate(-8 9 5.6)"/><ellipse cx="15" cy="5.6" rx="1.9" ry="2.45" transform="rotate(8 15 5.6)"/><ellipse cx="19.1" cy="10.4" rx="1.75" ry="2.25" transform="rotate(24 19.1 10.4)"/></svg>
     <p><b>Bindu Yoga・一點瑜伽</b></p>
     <p><i>A little practice, a lifetime of change.</i></p>
-    <p class="bf-ver">Version <span id="appVersion">1.2</span> · <span id="appDate">2026.12.02</span></p>
+    <p class="bf-ver">Version <span id="appVersion">1.3</span> · <span id="appDate">2026.12.03</span></p>
     <p class="bf-links"><button class="linkbtn" type="button" data-share-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 20h1M20 14h1"/></svg>分享網站</button><a href="privacy.html" id="privacyLink" hidden>隱私權政策</a></p>
     <p class="bf-free">免費的瑜伽學習工具，沒有廣告、不收費。</p>
   </footer>
@@ -615,9 +667,9 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 <div class="scrim" id="shareSheet" hidden>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
     <div class="sh-eyebrow">Bindu Yoga・一點瑜伽</div>
-    <h3 id="shareTitle">瑜伽體式解剖圖譜</h3>
+    <h3 id="shareTitle">Yoga Planner｜瑜伽序列編排與學習</h3>
     <p class="sh-tag">A little practice, a lifetime of change.</p>
-    <div class="qrbox"><svg viewBox="0 0 31 31" class="qr" role="img" aria-label="瑜伽體式解剖圖譜網址 QR code" shape-rendering="crispEdges"><rect width="31" height="31" fill="#fff"/><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM26 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM29 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM11 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM23 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM15 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM23 6h1v1h-1zM29 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM29 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM29 12h1v1h-1zM1 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM1 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM29 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM24 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM19 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM24 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM1 19h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM7 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM1 23h1v1h-1zM2 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM7 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM1 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM7 26h1v1h-1zM9 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM29 26h1v1h-1zM1 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM7 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM21 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM1 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM28 29h1v1h-1z" fill="#1b2422"/></svg><div class="qrurl" id="shareUrl">binduyoga.github.io/yoga-anatomy</div></div>
+    <div class="qrbox"><svg viewBox="0 0 31 31" class="qr" role="img" aria-label="Yoga Planner 瑜伽序列編排與學習網址 QR code" shape-rendering="crispEdges"><rect width="31" height="31" fill="#fff"/><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM26 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM29 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM11 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM23 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM15 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM23 6h1v1h-1zM29 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM29 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM29 12h1v1h-1zM1 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM1 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM29 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM24 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM19 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM24 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM1 19h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM7 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM1 23h1v1h-1zM2 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM7 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM1 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM7 26h1v1h-1zM9 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM29 26h1v1h-1zM1 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM7 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM21 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM1 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM28 29h1v1h-1z" fill="#1b2422"/></svg><div class="qrurl" id="shareUrl">binduyoga.github.io/yoga-anatomy</div></div>
     <button class="btn primary sh-main" type="button" id="shareNative">分享網址</button>
     <div class="sh-row" id="shareRow">
       <button class="btn" type="button" id="shareCopy">複製網址</button>
@@ -632,5 +684,5 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 <div class="tip" id="tip" hidden></div>
 <button class="to-top" id="toTop" type="button" aria-label="回到頁面頂端" title="回到頂端" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <div class="toast" id="toast" hidden role="status"></div>
-<script src="app.js?v=2fd0b2585a98"></script>
+<script src="app.js?v=65123d552030"></script>
 </body></html>

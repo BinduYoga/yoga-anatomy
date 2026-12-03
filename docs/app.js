@@ -128,6 +128,77 @@ const PARTS = {
     ['g', fus(4, 23, -4, 26.5, 3.6, 5, 3)],
     ['e', ell(-6, 21, 1.8, 1.4)],
   ],
+  /* simplified front (F) / back (B) views of the torso: local x is left–right, symmetric.
+     Used for frontal figures (legs apart) and twists (pelvis one view, chest the other). */
+  abdF: [
+    ['u', fus(0, -9, 0, 25, 24, 22, 21)],
+    ['b', ell(0, -2, 12.5, 6)],
+    ['m', 'gmed', fus(-10, 4, -9.5, -5, 4, 6, 3)],
+    ['m', 'gmed', fus(10, 4, 9.5, -5, 4, 6, 3)],
+    ['m', 'obl', fus(-7, -1, -7.5, 22, 6, 8.5, 7)],
+    ['m', 'obl', fus(7, -1, 7.5, 22, 6, 8.5, 7)],
+    ['m', 'rect', fus(-2.4, -5, -2.4, 23, 3.6, 4.6, 4.2)],
+    ['m', 'rect', fus(2.4, -5, 2.4, 23, 3.6, 4.6, 4.2)],
+    ['m', 'psoas', fus(-4, 17, -6.5, -7, 3.5, 5, 3), 1],
+    ['m', 'psoas', fus(4, 17, 6.5, -7, 3.5, 5, 3), 1],
+  ],
+  abdB: [
+    ['u', fus(0, -9, 0, 25, 24, 22, 21)],
+    ['b', ell(0, -2, 12.5, 6)],
+    ['m', 'gmed', fus(-9.5, 4, -8.5, -5, 5, 7, 4)],
+    ['m', 'gmed', fus(9.5, 4, 8.5, -5, 5, 7, 4)],
+    ['m', 'obl', fus(-8, 4, -8, 21, 4, 6, 5)],
+    ['m', 'obl', fus(8, 4, 8, 21, 4, 6, 5)],
+    ['m', 'erec', fus(-3, -5, -3, 24, 4.4, 5.4, 4.4)],
+    ['m', 'erec', fus(3, -5, 3, 24, 4.4, 5.4, 4.4)],
+  ],
+  pelvisF: [
+    ['m', 'rot', fus(-3, -5, -9, -7, 2.4, 3, 2), 1],
+    ['m', 'rot', fus(3, -5, 9, -7, 2.4, 3, 2), 1],
+  ],
+  pelvisB: [
+    ['m', 'gmax', fus(-5, 3, -6, -13, 8, 11, 7)],
+    ['m', 'gmax', fus(5, 3, 6, -13, 8, 11, 7)],
+  ],
+  chestF: [
+    ['u', fus(0, -3, 0, 31, 22, 27, 25)],
+    ['b', ell(0, 14, 11, 13.5)],
+    ['m', 'obl', fus(-7.5, -3, -7.5, 9, 6, 7, 4)],
+    ['m', 'obl', fus(7.5, -3, 7.5, 9, 6, 7, 4)],
+    ['m', 'rect', fus(-2.4, -3, -2.4, 11, 3.6, 4.4, 3.6)],
+    ['m', 'rect', fus(2.4, -3, 2.4, 11, 3.6, 4.4, 3.6)],
+    ['m', 'serr', fus(-10, 6, -9.5, 17, 3, 4.4, 3)],
+    ['m', 'serr', fus(10, 6, 9.5, 17, 3, 4.4, 3)],
+    ['m', 'pec', fus(-5, 16, -8, 27, 7, 10, 6)],
+    ['m', 'pec', fus(5, 16, 8, 27, 7, 10, 6)],
+    ['m', 'trap', fus(-4.5, 29, -9, 32, 3, 4, 3)],
+    ['m', 'trap', fus(4.5, 29, 9, 32, 3, 4, 3)],
+    ['b', fus(-12, 29.5, 12, 29.5, 1.8, 2, 1.8)],
+  ],
+  chestB: [
+    ['u', fus(0, -3, 0, 31, 22, 27, 25)],
+    ['b', ell(-6.5, 21, 4.5, 7)],
+    ['b', ell(6.5, 21, 4.5, 7)],
+    ['m', 'lat', fus(-6, 0, -10.5, 21, 6, 10, 5)],
+    ['m', 'lat', fus(6, 0, 10.5, 21, 6, 10, 5)],
+    ['m', 'erec', fus(-2.8, -2, -2.8, 26, 4, 4.6, 3)],
+    ['m', 'erec', fus(2.8, -2, 2.8, 26, 4, 4.6, 3)],
+    ['m', 'trap', fus(0, 10, 0, 33, 4, 15, 9)],
+  ],
+  /* simplified front / back view heads for frontal figures */
+  headF: [
+    ['m', 'neck', fus(0.5, -1, 0.5, 11, 11, 9, 10)],
+    ['b', ell(0.5, 19, 10, 11.5)],
+    ['g', fus(-5.5, 13, -5, 18, 3.4, 4, 3)],
+    ['g', fus(6.5, 13, 6, 18, 3.4, 4, 3)],
+    ['e', ell(-3.6, 21, 1.5, 1.2)],
+    ['e', ell(4.6, 21, 1.5, 1.2)],
+  ],
+  headB: [
+    ['m', 'neck', fus(0.5, -1, 0.5, 11, 11, 9, 10)],
+    ['b', ell(0.5, 19, 10, 11.5)],
+    ['g', fus(0.5, 22, 0.5, 30, 12, 13, 8)],
+  ],
 };
 
 function dirv(a) { const r = a * Math.PI / 180; return [Math.sin(r), Math.cos(r)]; }
@@ -152,37 +223,86 @@ function normAngles(a) {
   return A;
 }
 
+/* angle (our convention) of the vector (dx, dy) */
+function angOf(dx, dy) { return Math.atan2(dx, dy) * 180 / Math.PI; }
+/* point offset sideways from (x, y) by n along a segment's local +x (perpendicular to angle phi) */
+function sideOff(x, y, phi, n) { const r = phi * Math.PI / 180; return [x + n * Math.cos(r), y - n * Math.sin(r)]; }
+
+/* Optional extras on top of the joint angles (all simplified, 2D):
+   lo / mo: near / far hip moved sideways (pelvis local x), ao / bo: near / far shoulder moved sideways (chest local x);
+     with these a simplified front or back view can show legs apart or both arms.
+   ag / bg: near / far hand reaches a target instead of using a1/a2 (b1/b2):
+     'lf' / 'mf' near / far foot, 'lk' / 'mk' near / far knee, or [x, y] relative to the hip joint.
+     ae / be: elbow bend side (1 or -1).  face: 'f' front / 'b' back view head.
+   tv: 'f' / 'b' whole torso seen from the front / back; cv: chest only (a twist: pelvis one way, chest the other).
+   v: caption only ('f' front, 'b' back, 'tw' twist, 'top' seen from above, 'side' lying on the side); pending: posture only, muscle roles not verified. */
 function buildSkeleton(ang) {
   const A = normAngles(ang);
   const segs = [];
-  const add = (k, x, y, phi, layer) => {
-    const s = { k, x, y, phi, layer }; segs.push(s);
-    const [dx, dy] = dirv(phi); const L = SEG_LEN[k];
+  const add = (k, x, y, phi, layer, view, sc) => {
+    const s = { k: view ? k + view : k, base: k, x, y, phi, layer }; if (sc && sc !== 1) s.sc = sc; segs.push(s);
+    const [dx, dy] = dirv(phi); const L = SEG_LEN[k] * (sc || 1);
     return [x + dx * L, y + dy * L];
   };
-  const [ax, ay] = add('abd', 0, 0, A.t1, 'torso');
-  const [cx, cy] = add('chest', ax, ay, A.t2, 'torso');
+  const tv = ang.tv === 'f' || ang.tv === 'b' ? ang.tv.toUpperCase() : '';
+  const cvw = ang.cv === 'f' || ang.cv === 'b' ? ang.cv.toUpperCase() : tv;
+  const [ax, ay] = add('abd', 0, 0, A.t1, 'torso', tv);
+  const [cx, cy] = add('chest', ax, ay, A.t2, 'torso', cvw);
   const [d2x, d2y] = dirv(A.t2);
   const sx = ax + d2x * 25, sy = ay + d2y * 25;
-  segs.push({ k: 'head', x: cx, y: cy, phi: A.hd, layer: 'torso' });
-  segs.push({ k: 'pelvis', x: 0, y: 0, phi: A.t1, layer: 'pelvis' });
-  const arm = (u, f, h, layer) => { const e = add('uarm', sx, sy, u, layer); const w = add('farm', e[0], e[1], f, layer); add('hand', w[0], w[1], h, layer); };
-  const leg = (t, s, ft, layer) => { const k = add('thigh', 0, 0, t, layer); const n = add('shin', k[0], k[1], s, layer); add('foot', n[0], n[1], ft, layer); };
-  arm(A.b1, A.b2, A.bh, 'farArm');
-  leg(A.m1, A.m2, A.mf, 'farLeg');
-  leg(A.l1, A.l2, A.lf, 'nearLeg');
-  arm(A.a1, A.a2, A.ah, 'nearArm');
+  segs.push({ k: ang.face === 'f' ? 'headF' : ang.face === 'b' ? 'headB' : 'head', x: cx, y: cy, phi: A.hd, layer: 'torso' });
+  segs.push({ k: 'pelvis' + tv, x: 0, y: 0, phi: A.t1, layer: 'pelvis' });
+  const legPts = (t, s, ft, o) => {
+    const [hx, hy] = sideOff(0, 0, A.t1, o || 0);
+    const [tx, ty] = dirv(t), [nx, ny] = dirv(s), [fx, fy] = dirv(ft);
+    const k = [hx + tx * SEG_LEN.thigh, hy + ty * SEG_LEN.thigh];
+    const n = [k[0] + nx * SEG_LEN.shin, k[1] + ny * SEG_LEN.shin];
+    return { h: [hx, hy], k, n, f: [n[0] + fx * 7, n[1] + fy * 7] };
+  };
+  const LP = legPts(A.l1, A.l2, A.lf, ang.lo), MP = legPts(A.m1, A.m2, A.mf, ang.mo);
+  const shoulder = o => sideOff(sx, sy, A.t2, o || 0);
+  const SA = shoulder(ang.ao), SB = shoulder(ang.bo);
+  /* two-link reach: elbow from law of cosines. This figure's arms are shorter than real proportions (real arms are
+     about 20% longer relative to the legs), so an arm that has to reach a grip may lengthen up to 25%; beyond that it points at the target. */
+  const reach = (S, T, side) => {
+    const dx = T[0] - S[0], dy = T[1] - S[1], D = Math.hypot(dx, dy);
+    const sc = Math.min(Math.max(D / (SEG_LEN.uarm + SEG_LEN.farm + 3 - 0.5), 1), 1.25);
+    const L1 = SEG_LEN.uarm * sc, L2 = SEG_LEN.farm * sc + 3;
+    const d = Math.min(Math.max(D, Math.abs(L1 - L2) + 0.5), L1 + L2 - 0.01);
+    const th = angOf(dx, dy);
+    const al = Math.acos((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d)) * 180 / Math.PI;
+    const u = th + (side || 1) * al;
+    const [ux, uy] = dirv(u), E = [S[0] + ux * L1, S[1] + uy * L1];
+    return [u, angOf(T[0] - E[0], T[1] - E[1]), sc];
+  };
+  const target = g => {
+    if (Array.isArray(g)) return g;
+    if (g === 'lf') return LP.f; if (g === 'mf') return MP.f;
+    if (g === 'lk') return LP.k; if (g === 'mk') return MP.k;
+    return null;
+  };
+  const solve = (g, S, side) => { const T = g && target(g); return T ? reach(S, T, side) : null; };
+  const ra = solve(ang.ag, SA, ang.ae);
+  if (ra) { A.a1 = ra[0]; A.a2 = ra[1]; if (ang.ah == null) A.ah = ra[1] + 40; if (ang.b1 == null) { A.b1 = A.a1; A.b2 = A.a2; A.bh = A.ah; } }
+  const rb = solve(ang.bg, SB, ang.be);
+  if (rb) { A.b1 = rb[0]; A.b2 = rb[1]; if (ang.bh == null) A.bh = rb[1] + 40; }
+  const arm = (S, u, f, h, layer, sc) => { const e = add('uarm', S[0], S[1], u, layer, '', sc); const w = add('farm', e[0], e[1], f, layer, '', sc); add('hand', w[0], w[1], h, layer); };
+  const leg = (P, t, s, ft, layer) => { const k = add('thigh', P.h[0], P.h[1], t, layer); const n = add('shin', k[0], k[1], s, layer); add('foot', n[0], n[1], ft, layer); };
+  arm(SB, A.b1, A.b2, A.bh, 'farArm', rb && rb[2]);
+  leg(MP, A.m1, A.m2, A.mf, 'farLeg');
+  leg(LP, A.l1, A.l2, A.lf, 'nearLeg');
+  arm(SA, A.a1, A.a2, A.ah, 'nearArm', ra && ra[2]);
 
   // ground + bounds
   const pts = [];
   for (const s of segs) {
-    if (s.k === 'pelvis') continue;
-    if (s.k === 'head') {
+    if (s.k.startsWith('pelvis')) continue;
+    if (s.k.startsWith('head')) {
       const [hx, hy] = l2w(s, 0.5, 19);
       pts.push([hx - 11, hy], [hx + 11, hy], [hx, hy - 11.5], [hx, hy + 11.5]);
       continue;
     }
-    const hw = SEG_HW[s.k], L = SEG_LEN[s.k];
+    const hw = SEG_HW[s.base || s.k], L = SEG_LEN[s.base || s.k] * (s.sc || 1);
     for (const ly of [0, L]) for (const lx of [-hw, hw]) pts.push(l2w(s, lx, ly));
   }
   if (ang.seat !== false) { /* sitting bones: just below the hip joint, whatever the pelvis tilt */ pts.push([-3, 12], [5, 12]); }
@@ -192,7 +312,9 @@ function buildSkeleton(ang) {
 }
 
 const LAYER_ORDER = ['farArm', 'farLeg', 'torso', 'nearLeg', 'pelvis', 'nearArm'];
-const TORSO_ORDER = { abd: 0, chest: 1, head: 2 };
+/* under: 'arms' — both arms drawn beneath the legs (e.g. 龜式 seen from above, arms threaded under the knees) */
+const LAYER_ARMS_UNDER = ['farArm', 'nearArm', 'torso', 'farLeg', 'nearLeg', 'pelvis'];
+const TORSO_ORDER = { abd: 0, abdF: 0, abdB: 0, chest: 1, chestF: 1, chestB: 1, head: 2, headF: 2, headB: 2 };
 
 function renderPart(p, roles, fib) {
   const kind = p[0];
@@ -219,15 +341,16 @@ function figureSVG(ang, opts) {
   const floor = H - 9;
   const tx = W / 2 - (sk.minX + sk.maxX) / 2, ty = floor - sk.maxY;
   const roles = opts.roles || null;
-  const focus = roles && Object.keys(roles).length ? ' focus' : '';
+  /* any roles object (even empty, e.g. 大休息) dims unmarked muscles to neutral; only roles: null shows plain anatomy colours */
+  const focus = roles ? ' focus' : '';
   let body = '';
-  for (const layer of LAYER_ORDER) {
+  for (const layer of (ang.under === 'arms' ? LAYER_ARMS_UNDER : LAYER_ORDER)) {
     let segs = sk.segs.filter(s => s.layer === layer);
     if (layer === 'torso') segs.sort((a, b) => TORSO_ORDER[a.k] - TORSO_ORDER[b.k]);
     let g = '';
     for (const s of segs) {
       const parts = PARTS[s.k];
-      g += '<g transform="translate(' + f1(s.x) + ' ' + f1(s.y) + ') rotate(' + f1(-s.phi) + ')">' +
+      g += '<g transform="translate(' + f1(s.x) + ' ' + f1(s.y) + ') rotate(' + f1(-s.phi) + ')' + (s.sc ? ' scale(1 ' + f1(s.sc * 100) / 100 + ')' : '') + '">' +
         parts.map(p => renderPart(p, roles, opts.fib)).join('') + '</g>';
     }
     body += (layer === 'farArm' || layer === 'farLeg') ? '<g class="far">' + g + '</g>' : g;
@@ -246,12 +369,20 @@ const CATS = {
 };
 const POSES = [];
 const POSE = Object.create(null);   /* 無原型：'constructor'、'__proto__' 之類的 id 查不到 */
-function P(id, sk, zh, en, cat, ang, s, c, t, ben, cau, br) {
+function mkRoles(s, c, t) {
   const roles = {};
   for (const k of (t || '').split(' ').filter(Boolean)) roles[k] = 't';
   for (const k of (c || '').split(' ').filter(Boolean)) roles[k] = 'c';
   for (const k of (s || '').split(' ').filter(Boolean)) roles[k] = 's';
-  const p = { id, sk, zh, en, cat, ang, roles, ben: ben.split('|'), cau, br: br == null ? 5 : br };
+  return roles;
+}
+function P(id, sk, zh, en, cat, ang, s, c, t, ben, cau, br) {
+  const roles = mkRoles(s, c, t);
+  /* 同一條肌肉列在兩種作用（例如扭轉時腹斜肌一側伸展、一側收縮）：圖上只能顯示一種顏色（伸展＞收縮＞穩定），詳細頁兩種都列出 */
+  const all = {};
+  for (const [r, str] of [['s', s], ['c', c], ['t', t]]) for (const k of (str || '').split(' ').filter(Boolean)) (all[k] = all[k] || []).includes(r) || all[k].push(r);
+  const multi = Object.keys(all).filter(k => all[k].length > 1).reduce((o, k) => (o[k] = all[k], o), {});
+  const p = { id, sk, zh, en, cat, ang, roles, multi, ben: ben.split('|'), cau, br: br == null ? 5 : br };
   POSES.push(p); POSE[id] = p;
 }
 
@@ -319,27 +450,27 @@ P('padahastasana', 'Padahastasana', '手墊腳下前彎', 'Hand Under Foot', 'fo
   '比手抓腳趾更深地伸展身體後側|伸展手腕屈肌|傳統上認為能刺激消化（尚未經充分研究證實）',
   '腕關節不適時改回手抓腳趾');
 P('utthita-trikonasana', 'Utthita Trikonasana', '三角式', 'Extended Triangle', 'stand',
-  { v: 'f', t1: 108, t2: 104, hd: 112, a1: -2, b1: 182, l1: 32, l2: 32, lf: 120, m1: -32, m2: -32, mf: 60 },
+  { v: 'f', tv: 'f', face: 'f', t1: 108, t2: 104, hd: 110, ao: -12, bo: 12, lo: -6, mo: 6, ag: 'lk', b1: 182, b2: 182, bh: 182, l1: 32, l2: 32, lf: 120, m1: -32, m2: -32, mf: 20 },
   'ham add obl lat', 'quad delt', 'gmed erec obl',
   '伸展大腿後側、內收肌和體側|強化腿部和核心側面的穩定|打開胸腔和肩膀',
   '頸部不適時看前方或地面；前腿膝蓋不要過伸');
 P('parivrtta-trikonasana', 'Parivrtta Trikonasana', '扭轉三角式', 'Revolved Triangle', 'twist',
-  { v: 'f', t1: 100, t2: 96, hd: 100, a1: 2, b1: 180, l1: 25, l2: 25, lf: 115, m1: -25, m2: -25, mf: 60 },
+  { v: 'tw', cv: 'b', face: 'b', t1: 100, t2: 96, hd: 100, ao: -12, bo: 12, ag: [52, 74], b1: 180, b2: 180, bh: 180, l1: 25, l2: 25, lf: 115, m1: -25, m2: -25, mf: 60 },
   'ham gmed obl erec', 'obl quad', 'add delt',
   '扭轉脊椎，增加胸椎的活動度|伸展大腿後側和臀部外側|傳統上認為能刺激消化（尚未經充分研究證實）',
   '下背或骶髂關節不適時縮小步距，扭轉從胸椎開始');
 P('utthita-parsvakonasana', 'Utthita Parsvakonasana', '側角伸展式', 'Extended Side Angle', 'stand',
-  { v: 'f', t1: 116, t2: 122, hd: 130, a1: 2, b1: 128, l1: 90, l2: 0, lf: 90, m1: -67, m2: -67, mf: 30 },
+  { v: 'f', tv: 'f', face: 'f', t1: 118, t2: 122, hd: 128, ao: -12, bo: 12, lo: -6, mo: 6, ag: [38, 42], ae: -1, b1: 126, b2: 126, bh: 126, l1: 90, l2: 0, lf: 90, m1: -67, m2: -67, mf: 20 },
   'add lat obl psoas', 'quad gmax delt', 'gmed obl',
   '從後腳跟到指尖拉長整個身體側線|強化大腿和臀部|伸展內收肌，開展髖部',
   '前膝對齊第二腳趾，不要內扣');
 P('parivrtta-parsvakonasana', 'Parivrtta Parsvakonasana', '扭轉側角式', 'Revolved Side Angle', 'twist',
-  { v: 'f', t1: 112, t2: 116, hd: 120, a1: 0, b1: 130, l1: 90, l2: 0, lf: 90, m1: -67, m2: -67, mf: 30 },
+  { v: 'tw', cv: 'b', face: 'b', t1: 105, t2: 110, hd: 115, ao: -12, bo: 12, ag: [56, 42], b1: 128, b2: 128, bh: 128, l1: 90, l2: 0, lf: 90, m1: -67, m2: -67, mf: 30 },
   'gmed obl erec psoas', 'obl quad gmax', 'add',
   '深度扭轉胸椎與腰椎|強化腿部，提升平衡感|伸展後腿的髖屈肌',
   '平衡不穩時後膝可著地；不要用手臂硬扭');
 P('prasarita-padottanasana', 'Prasarita Padottanasana', '寬腿前彎', 'Wide-Legged Forward Bend', 'fold',
-  { v: 'f', t1: 2, t2: -2, hd: -4, a1: -90, a2: -25, ah: 0, b1: 90, b2: 25, bh: 0, l1: 24, l2: 24, lf: 100, m1: -24, m2: -24, mf: 80 },
+  { v: 'f', tv: 'b', face: 'b', t1: 2, t2: -2, hd: 0, ao: -12, bo: 12, ag: [14, 73], ae: -1, bg: [-14, 73], be: 1, lo: -6, mo: 6, l1: 27, l2: 27, lf: 60, m1: -27, m2: -27, mf: -60, seat: false },
   'ham add erec calf', 'quad', 'tri delt',
   '伸展大腿後側和內收肌|頭部向下，達到輕度倒轉的效果|A、B、C、D 四個變化分別加入手臂和肩膀的伸展',
   '低血壓者起身要慢；頭頂不要承受太多重量');
@@ -349,7 +480,7 @@ P('parsvottanasana', 'Parsvottanasana', '加強側伸展', 'Intense Side Stretch
   '單腿深度伸展大腿後側|反轉祈禱手打開肩膀前側和胸口|鍛鍊骨盆在不對稱站姿下的平衡',
   '肩膀緊時雙手改抓手肘；前膝微彎保護膝蓋');
 P('utthita-hasta-padangusthasana', 'Utthita Hasta Padangusthasana', '手抓腳趾單腿站立', 'Extended Hand-to-Big-Toe', 'stand',
-  { a1: 84, a2: 88, b1: -35, b2: 55, l1: 90, l2: 90, lf: 170, m1: 0, m2: 0, mf: 90 },
+  { t1: 168, t2: 150, hd: 162, ag: 'lf', ae: -1, ah: 120, b1: -35, b2: 55, l1: 96, l2: 96, lf: 176, m1: 0, m2: 0, mf: 90, seat: false },
   'ham calf add', 'psoas quad rect', 'gmed calf tib',
   '強化支撐腿和腳踝，大幅提升平衡感|伸展抬起腿的大腿後側|練習穩定凝視點（drishti）與單腳平衡',
   '抬腿那側的膝蓋可以微彎，或用瑜伽繩輔助');
@@ -369,7 +500,7 @@ P('virabhadrasana-a', 'Virabhadrasana A', '戰士一式', 'Warrior I', 'stand',
   '伸展後腿的髂腰肌和小腿|強化前腿的大腿和臀部|打開胸腔和肩膀',
   '前膝對齊第二腳趾，不要內扣');
 P('virabhadrasana-b', 'Virabhadrasana B', '戰士二式', 'Warrior II', 'stand',
-  { v: 'f', a1: 90, a2: 90, ah: 90, b1: -90, b2: -90, bh: -90, hd: 180, l1: 88, l2: 0, lf: 90, m1: -65, m2: -65, mf: 45 },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, a1: 90, a2: 90, ah: 90, b1: -90, b2: -90, bh: -90, hd: 180, l1: 88, l2: 0, lf: 90, m1: -65, m2: -65, mf: 20 },
   'add psoas', 'quad gmax delt trap', 'gmed obl',
   '強化大腿、臀部和肩膀的耐力|開展髖部和內收肌|練習下盤的穩定',
   '肩膀放鬆遠離耳朵；前膝在腳踝正上方');
@@ -401,37 +532,37 @@ P('triang-mukhaikapada-paschimottanasana', 'Triang Mukhaikapada Paschimottanasan
   '伸展彎曲腿的股四頭肌和腳背|鍛鍊骨盆左右平衡|放鬆足弓和腳踝',
   '膝蓋內側疼痛時在臀下墊毯子');
 P('janu-sirsasana-a', 'Janu Sirsasana A', '頭碰膝前彎 A', 'Head-to-Knee A', 'fold',
-  { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 78, l2: -92, lf: -60, m1: 82, m2: 82, mf: 175 },
+  { t1: 116, t2: 106, hd: 98, ag: 'mf', ae: -1, l1: 79, l2: -92, lf: -40, m1: 82, m2: 82, mf: 175 },
   'ham erec add rot lat', 'psoas', 'obl',
   '單側伸展大腿後側和下背|開展彎曲腿的髖部和內收肌|傳統上用來讓身心安靜下來',
   '彎曲腿的膝蓋不要懸空太高，可在下方墊支撐');
 P('janu-sirsasana-b', 'Janu Sirsasana B', '頭碰膝前彎 B（坐腳跟）', 'Head-to-Knee B', 'fold',
-  { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 78, l2: -96, lf: -15, m1: 82, m2: 82, mf: 175 },
+  { t1: 116, t2: 106, hd: 98, ag: 'mf', ae: -1, l1: 84, l2: -84, lf: -170, m1: 78, m2: 78, mf: 175, seat: false },
   'ham erec add rot', 'psoas', 'obl',
   '會陰坐在腳跟上，啟動根鎖（Mula Bandha）|伸展大腿後側和背部',
   '腳踝不適時減少坐上去的重量');
 P('janu-sirsasana-c', 'Janu Sirsasana C', '頭碰膝前彎 C（腳趾著地）', 'Head-to-Knee C', 'fold',
-  { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 78, l2: -120, lf: 0, m1: 82, m2: 82, mf: 175 },
+  { t1: 116, t2: 106, hd: 98, ag: 'mf', ae: -1, l1: 62, l2: -150, lf: 20, m1: 82, m2: 82, mf: 175 },
   'ham erec rot add tib', 'psoas', 'obl',
   '強烈伸展腳趾、腳踝和髖部外旋|強化足弓|鍛鍊膝關節在扭轉中的控制',
   '膝蓋有扭轉壓力時立刻退出，不要勉強');
 P('marichyasana-a', 'Marichyasana A', '聖哲馬里奇 A', 'Marichi A', 'fold',
-  { t1: 112, t2: 104, hd: 96, a1: 10, a2: -90, b1: -70, b2: -140, l1: 140, l2: 2, lf: 92, m1: 82, m2: 82, mf: 175 },
+  { t1: 118, t2: 108, hd: 100, ag: [-14, -6], ae: -1, bg: [-14, -6], be: -1, l1: 142, l2: 2, lf: 92, m1: 85, m2: 85, mf: 175 },
   'ham gmax erec pec delt', 'psoas', 'add',
   '伸展大腿後側和彎曲腿的臀部|綁手打開肩膀前側|傳統上認為能刺激消化（尚未經充分研究證實）',
   '肩膀很緊時用瑜伽繩連接雙手');
 P('marichyasana-b', 'Marichyasana B', '聖哲馬里奇 B', 'Marichi B', 'hip',
-  { t1: 112, t2: 104, hd: 96, a1: 20, a2: -130, b1: -70, b2: -140, l1: 140, l2: 2, lf: 92, m1: 88, m2: -88, mf: -80 },
+  { t1: 118, t2: 108, hd: 100, ag: [-14, -6], ae: -1, bg: [-14, -6], be: -1, l1: 142, l2: 2, lf: 92, m1: 84, m2: -92, mf: -80 },
   'rot gmax erec pec delt', 'psoas', 'add',
   '結合半蓮花和前彎，深度開展髖部|蓮花腳跟靠近下腹；傳統上認為能刺激消化（尚未經充分研究證實）|綁手打開肩膀',
   '蓮花那側的膝蓋要有支撐，疼痛就停止');
 P('marichyasana-c', 'Marichyasana C', '聖哲馬里奇 C（扭轉）', 'Marichi C', 'twist',
-  { a1: -40, a2: 90, b1: 70, b2: 200, l1: 140, l2: 2, lf: 92, m1: 90, m2: 90, mf: 175 },
+  { v: 'tw', cv: 'f', face: 'f', t1: 178, t2: 180, hd: 180, ao: -12, bo: 12, bg: [-14, -8], be: 1, ag: [-14, -8], ae: -1, l1: 142, l2: 2, lf: 92, m1: 88, m2: 88, mf: 175 },
   'obl erec gmax pec', 'obl erec', 'add rect',
   '扭轉脊椎，維持椎間盤的活動|傳統上認為能刺激消化（尚未經充分研究證實）|打開胸口和肩膀',
   '先坐高延長脊椎再扭轉；不要用手臂撬');
 P('marichyasana-d', 'Marichyasana D', '聖哲馬里奇 D（蓮花扭轉）', 'Marichi D', 'twist',
-  { a1: -40, a2: 90, b1: 70, b2: 200, l1: 140, l2: 2, lf: 92, m1: 88, m2: -88, mf: -80 },
+  { v: 'tw', cv: 'f', face: 'f', t1: 178, t2: 180, hd: 180, ao: -12, bo: 12, bg: [-14, -8], be: 1, ag: [-14, -8], ae: -1, l1: 142, l2: 2, lf: 92, m1: 86, m2: -92, mf: -80 },
   'obl erec rot gmax pec', 'obl', 'add rect',
   '初級序列中最深的扭轉，結合髖外旋|提升脊椎和髖部的整體活動度',
   '半蓮花不穩時先練 Marichyasana C');
@@ -441,27 +572,27 @@ P('navasana', 'Navasana', '船式', 'Boat', 'core',
   '強化腹肌和髖屈肌|鍛鍊坐骨上的平衡|Ashtanga 中做 5 次，每次之間抬臀，產生大量熱能',
   '下背不適時屈膝；保持胸口上提，不要塌背');
 P('bhujapidasana', 'Bhujapidasana', '壓臂式', 'Shoulder-Pressing', 'arm',
-  { t1: 70, t2: 65, hd: 80, a1: -4, a2: -4, ah: 90, l1: 72, l2: 40, lf: 60, seat: false },
+  { v: 'f', tv: 'f', face: 'f', ao: -11, bo: 11, a1: 2, a2: -2, ah: 90, b1: -2, b2: 2, bh: -90, lo: -6, mo: 6, l1: 120, l2: -40, lf: -90, m1: -120, m2: 40, mf: 90, seat: false },
   'add ham rot', 'tri serr pec rect psoas', 'fore delt',
   '強化手臂、手腕和核心|開展髖部和內收肌|提升身體控制和協調',
   '手腕受傷時不要做；下巴碰地時注意頸部');
 P('kurmasana', 'Kurmasana', '龜式', 'Tortoise', 'fold',
-  { t1: 92, t2: 90, hd: 90, a1: -90, a2: -92, ah: -90, l1: 91, l2: 80, lf: 180 },
+  { v: 'top', under: 'arms', tv: 'b', face: 'b', t1: 90, t2: 90, hd: 90, ao: -12, bo: 12, a1: -14, a2: -14, ah: -14, b1: 194, b2: 194, bh: 194, lo: -6, mo: 6, l1: 48, l2: 62, lf: 62, m1: 132, m2: 118, mf: 118, seat: false },
   'ham erec gmax add lat', 'quad psoas', 'rect',
   '深度伸展背部和大腿後側|傳統上視為收攝感官（pratyāhāra）的練習|打開肩胛之間',
   '腰背不適時不要強求胸口貼地');
 P('supta-kurmasana', 'Supta Kurmasana', '臥龜式', 'Sleeping Tortoise', 'hip',
-  { t1: 95, t2: 92, hd: 92, a1: -100, a2: -170, l1: 120, l2: 60, lf: 60 },
+  { v: 'top', under: 'arms', tv: 'b', face: 'b', t1: 90, t2: 90, hd: 90, ao: -12, bo: 12, ag: [10, 3], ae: 1, bg: [10, -3], be: -1, lo: -6, mo: 6, l1: 60, l2: 114, lf: 150, m1: 120, m2: 66, mf: 30, seat: false },
   'ham gmax erec rot add', 'rect', 'neck',
   '極度開展髖部和下背|雙手背後相扣，打開肩膀|深度內攝，練習放下抵抗',
   '頸部或下背有傷時避免雙腿繞到頭後');
 P('garbha-pindasana', 'Garbha Pindasana', '胎兒式', 'Embryo in the Womb', 'hip',
-  { t1: 205, t2: 180, hd: 150, a1: 100, a2: 172, l1: 140, l2: -50, lf: -50 },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, hd: 180, lo: -6, mo: 6, l1: 145, l2: -118, lf: -100, m1: -145, m2: 118, mf: 100, ag: [6, -60], bg: [-6, -60] },
   'rot add erec', 'rect psoas', 'obl',
   '蓮花坐姿中沿著脊椎前後滾動（傳統做法滾 9 次）|強化腹部和核心控制|開展髖部，培養耐心',
   '沒有穩定的蓮花坐時不要穿手；在軟墊上滾動');
 P('kukkutasana', 'Kukkutasana', '公雞式', 'Rooster', 'arm',
-  { t1: 175, t2: 175, hd: 175, a1: 2, a2: 2, ah: 90, l1: 125, l2: -50, lf: -50, seat: false },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, hd: 180, lo: -6, mo: 6, l1: 124, l2: -120, lf: -104, m1: -124, m2: 120, mf: 104, a1: 12, a2: 6, ah: 0, b1: -12, b2: -6, bh: 0, seat: false },
   'rot', 'tri delt serr rect', 'fore psoas',
   '強化手臂和手腕|蓮花加上雙手撐起，訓練核心收束|練習手臂支撐與平衡',
   '手腕受傷時避免');
@@ -471,12 +602,12 @@ P('baddha-konasana', 'Baddha Konasana', '束角式', 'Bound Angle', 'hip',
   '伸展內收肌和腹股溝',
   '膝蓋不要用手往下壓；腹股溝受傷時不要做');
 P('upavistha-konasana', 'Upavistha Konasana', '坐角式', 'Wide-Angle Seated Forward Bend', 'fold',
-  { t1: 95, t2: 92, hd: 90, a1: 92, a2: 92, ah: 120, l1: 85, l2: 85, lf: 180 },
+  { v: 'top', tv: 'b', face: 'b', t1: 90, t2: 90, hd: 90, ao: -12, bo: 12, ag: 'lf', bg: 'mf', lo: -6, mo: 6, l1: 42, l2: 42, lf: 42, m1: 138, m2: 138, mf: 138, seat: false },
   'add ham erec', 'psoas quad', 'rect',
   '伸展內收肌和大腿後側|B 式在坐骨上平衡，強化核心',
   '膝蓋骨朝上，避免腿往內轉造成膝蓋壓力');
 P('supta-konasana', 'Supta Konasana', '臥角式', 'Reclining Angle', 'inv',
-  { t1: -14, t2: -8, hd: -92, a1: 88, a2: 88, ah: 90, l1: -58, l2: -58, lf: -30 },
+  { v: 'b', tv: 'b', face: 'b', t1: 0, t2: 0, hd: 0, lo: 6, mo: -6, ao: 13, bo: -13, l1: 27, l2: 27, lf: 60, m1: -27, m2: -27, mf: -60, ag: 'lf', bg: 'mf', seat: false },
   'ham erec trap neck add', 'rect psoas quad', 'tri delt',
   '倒轉體式，伸展整條背部和頸後|伸展內收肌|滾起時鍛鍊核心控制',
   '頸部受傷時避免；不要在體式中轉頭');
@@ -503,7 +634,7 @@ P('setu-bandhasana', 'Setu Bandhasana', '橋式（頭頂支撐）', 'Bridge (Cro
 
 /* ---------- 中級序列 ---------- */
 P('pasasana', 'Pasasana', '套索式', 'Noose', 'twist',
-  { t1: 165, t2: 172, hd: 160, a1: 60, a2: -120, b1: -60, b2: 110, l1: 92, l2: -58, lf: 92, seat: false },
+  { v: 'tw', cv: 'f', face: 'f', t1: 150, t2: 178, hd: 180, ao: -12, bo: 12, ag: [-16, -6], ae: -1, bg: [-16, -6], be: 1, l1: 120, l2: -25, lf: 90, m1: 116, m2: -28, mf: 86, seat: false },
   'calf erec lat pec', 'obl quad', 'add tib',
   '深蹲加扭轉，伸展小腿和腳踝|傳統上認為能刺激消化（尚未經充分研究證實）|開啟中級序列的脊椎活動',
   '腳跟無法著地時在下方墊毯子');
@@ -523,12 +654,12 @@ P('bhekasana', 'Bhekasana', '青蛙式', 'Frog', 'back',
   '深度伸展股四頭肌和腳踝|打開胸口和肩膀前側|強化背部',
   '膝蓋不適時一次只做一隻腳');
 P('dhanurasana', 'Dhanurasana', '弓式', 'Bow', 'back',
-  { t1: 100, t2: 118, hd: 125, a1: -127, a2: -127, ah: -127, l1: -125, l2: 140, lf: 150 },
+  { t1: 100, t2: 116, hd: 125, ag: 'lf', ae: -1, l1: -122, l2: 145, lf: 150, seat: false },
   'quad psoas rect pec delt', 'erec gmax ham trap', 'add',
   '同時伸展身體前側和強化背側|打開胸腔',
   '懷孕、腹部手術後避免');
 P('parsva-dhanurasana', 'Parsva Dhanurasana', '側弓式', 'Side Bow', 'back',
-  { t1: 100, t2: 118, hd: 125, a1: -127, a2: -127, ah: -127, l1: -125, l2: 140, lf: 150 },
+  { v: 'side', tv: 'f', face: 'f', t1: 93, t2: 98, hd: 104, ag: 'lf', ae: -1, bg: 'mf', be: -1, lo: -4, mo: 4, ao: -10, bo: 10, l1: -104, l2: 130, lf: 150, m1: -114, m2: 140, mf: 150, seat: false },
   'quad psoas rect pec obl', 'erec gmax ham', 'obl add',
   '側滾維持弓形，強化核心整體控制|左右各一次，平衡身體',
   '肩膀不穩時先熟練弓式');
@@ -618,7 +749,7 @@ P('parighasana', 'Parighasana', '門閂式', 'Gate Bolt', 'twist',
   '伸展體側和背闊肌|扭轉打開胸口|伸展伸直腿的大腿後側和內收肌',
   '膝蓋不適時在下方墊毯子');
 P('gomukhasana', 'Gomukhasana', '牛面式', 'Cow Face', 'hip',
-  { a1: 178, a2: 5, ah: 0, b1: -20, b2: 170, bh: 180, l1: 85, l2: -95, lf: -90 },
+  { v: 'b', tv: 'b', face: 'b', ao: 12, bo: -12, a1: 178, ag: [0, -42], ae: 1, bg: [0, -42], be: -1, l1: 78, l2: -100, lf: -80, m1: -78, m2: 100, mf: 80, lo: 6, mo: -6 },
   'rot gmed tri pec delt', 'trap delt', 'erec',
   '伸展臀部外側和梨狀肌|雙手背後相扣，打開肩膀|改善姿勢，打開胸口',
   '雙手碰不到時用繩子連接');
@@ -680,7 +811,7 @@ P('anjaneyasana', 'Anjaneyasana', '低弓步後彎', 'Low Lunge Backbend', 'back
   '深度伸展髂腰肌和大腿前側|溫和的後彎，打開胸口和肩膀|為輪式、舞王等後彎做準備',
   '後膝墊毯子；不要把重量壓在下背，延長再後彎');
 P('viparita-virabhadrasana', 'Viparita Virabhadrasana', '反轉戰士', 'Reverse Warrior', 'stand',
-  { v: 'f', t1: 196, t2: 212, hd: 210, a1: 205, a2: 212, b1: -24, b2: -14, l1: 88, l2: 0, lf: 90, m1: -63, m2: -63, mf: 65 },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, t1: 196, t2: 212, hd: 210, a1: 205, a2: 212, b1: -24, b2: -14, l1: 88, l2: 0, lf: 90, m1: -63, m2: -63, mf: 20 },
   'obl lat psoas', 'quad gmax delt', 'add gmed',
   '伸展身體側邊和背闊肌|保持前腿彎曲，持續強化大腿|和戰士二式交替，形成流動',
   '後手輕放在後腿，不要壓；前膝保持彎曲');
@@ -690,7 +821,7 @@ P('baddha-virabhadrasana', 'Baddha Virabhadrasana', '謙卑勇士', 'Humble Warr
   '打開肩膀和胸口|伸展後腿和髖部|低頭前彎，讓心安靜下來',
   '肩膀緊時可以抓毛巾；高血壓者不要停留太久');
 P('utkata-konasana', 'Utkata Konasana', '女神式', 'Goddess', 'stand',
-  { v: 'f', hd: 180, a1: 90, a2: 180, ah: 180, b1: -90, b2: 180, bh: 180, l1: 70, l2: 6, lf: 90, m1: -70, m2: -6, mf: -90 },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, hd: 180, a1: 90, a2: 180, ah: 180, b1: -90, b2: 180, bh: 180, l1: 70, l2: 6, lf: 90, m1: -70, m2: -6, mf: -90 },
   'add', 'quad gmax gmed', 'erec delt trap',
   '強化大腿和臀部|打開髖部和大腿內側|手臂仙人掌，同時鍛鍊肩膀',
   '膝蓋朝向腳尖方向；尾骨往下，不要翹臀');
@@ -699,38 +830,38 @@ P('malasana', 'Malasana', '花環式', 'Garland', 'hip',
   'add calf erec gmax', 'tib', 'rect',
   '打開髖部和骨盆底|伸展小腿和下背|和久坐相反的深蹲姿勢',
   '腳跟碰不到地時墊毯子；膝蓋不適時坐在磚上');
-P('virabhadrasana-c', 'Virabhadrasana C', '英雄三', 'Warrior III', 'bal',
+P('virabhadrasana-c', 'Virabhadrasana C', '戰士三式', 'Warrior III', 'bal',
   { t1: 90, t2: 90, hd: 96, a1: 92, a2: 92, ah: 92, l1: 0, l2: 0, lf: 90, m1: -90, m2: -90, mf: -4, seat: false },
   'ham', 'gmax erec ham quad delt', 'gmed calf rect',
   '強化站立腿、臀部和整條背|訓練單腳平衡|讓身體成為一直線，建立核心控制',
   '骨盆保持水平；平衡不穩時手扶牆或磚');
 P('ardha-chandrasana', 'Ardha Chandrasana', '半月式', 'Half Moon', 'bal',
-  { v: 'f', t1: 78, t2: 82, hd: 96, a1: 2, a2: 2, ah: 0, b1: 180, b2: 180, bh: 180, l1: -4, l2: -4, lf: 120, m1: -92, m2: -92, mf: -90, seat: false },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, t1: 80, t2: 84, hd: 96, a1: 2, a2: 2, ah: 0, b1: 180, b2: 180, bh: 180, l1: -2, l2: -2, lf: 90, m1: -92, m2: -92, mf: -90, seat: false },
   'add ham', 'gmed gmax quad obl', 'delt erec calf',
   '強化站立腿的臀中肌和大腿|打開髖部和胸口|訓練平衡和身體的空間感',
   '手碰不到地時用磚；膝蓋不要鎖死');
 P('garudasana', 'Garudasana', '老鷹式', 'Eagle', 'bal',
-  { t1: 160, t2: 168, hd: 176, a1: 80, a2: 164, ah: 170, b1: 76, b2: 160, bh: 166, l1: 50, l2: -16, lf: 90, m1: 58, m2: -34, mf: 30, seat: false },
+  { v: 'f', tv: 'f', face: 'f', hd: 180, ao: -12, bo: 12, a1: -118, a2: 172, ah: 180, b1: 118, b2: -172, bh: 180, lo: -5, mo: 5, l1: -6, l2: 6, lf: 20, m1: 28, m2: -14, mf: -60, seat: false },
   'trap delt rot gmed', 'quad add', 'calf tib rect',
   '伸展上背和肩胛之間|強化腳踝和大腿|收攏四肢，訓練單腳平衡',
   '腳纏不住時，上方的腳尖點地即可；膝蓋不適時避免');
 P('natarajasana', 'Natarajasana', '舞王式', "Dancer's Pose", 'bal',
-  { t1: 122, t2: 128, hd: 140, a1: 138, a2: 142, b1: -138, b2: -150, bh: -150, l1: 0, l2: 0, lf: 90, m1: -122, m2: 168, mf: 200, seat: false },
+  { t1: 118, t2: 126, hd: 140, a1: 140, a2: 144, bg: 'mf', be: -1, l1: 0, l2: 0, lf: 90, m1: -128, m2: 150, mf: 190, seat: false },
   'psoas quad pec rect delt', 'gmax erec ham', 'gmed calf obl',
   '深度伸展大腿前側、髂腰肌和胸口|強化站立腿和背部|訓練平衡中的後彎',
   '腳往後踢手，而不是用手拉腳；下背不適時減少幅度');
 P('vrksasana', 'Vrksasana', '樹式（可側彎）', 'Tree', 'bal',
-  { v: 'f', hd: 180, a1: 172, a2: 188, ah: 180, b1: 188, b2: 172, bh: 180, l1: 0, l2: 0, lf: 90, m1: -60, m2: 62, mf: 12, seat: false },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, hd: 180, a1: 172, a2: 188, ah: 180, b1: 188, b2: 172, bh: 180, l1: -2, l2: 0, lf: 40, m1: -60, m2: 62, mf: 12, seat: false },
   'add rot', 'gmed calf', 'tib quad rect',
   '強化腳踝和站立腿|打開彎曲腿的髖部|雙手上舉後可左右側彎，伸展身體側邊',
   '腳掌放在小腿或大腿內側，避開膝蓋');
 P('vasisthasana', 'Vasisthasana', '側板式', 'Side Plank', 'arm',
-  { v: 'f', t1: 106, t2: 106, hd: 104, a1: 2, a2: 2, ah: 90, b1: 180, b2: 180, bh: 180, l1: -74, l2: -74, lf: 16, seat: false },
+  { v: 'f', tv: 'f', face: 'f', t1: 106, t2: 106, hd: 104, ao: -11, bo: 11, a1: 2, a2: 2, ah: 90, b1: 180, b2: 180, bh: 180, lo: -5, mo: 5, l1: -74, l2: -74, lf: 16, m1: -74, m2: -74, mf: 16, seat: false },
   '', 'obl gmed delt tri serr', 'rect fore add',
   '強化側腹和臀中肌|鍛鍊手臂、肩膀和手腕|訓練身體成一直線的整體力量',
   '手腕不適時改前臂著地；下方膝蓋可著地減輕重量');
 P('vasisthasana-b', 'Vasisthasana B', '抓腳側板', 'Side Plank with Big-Toe Hold', 'arm',
-  { v: 'f', t1: 106, t2: 106, hd: 104, a1: 2, a2: 2, ah: 90, b1: 172, b2: 172, bh: 172, l1: -74, l2: -74, lf: 16, m1: 172, m2: 172, mf: 200, seat: false },
+  { v: 'f', tv: 'f', face: 'f', t1: 108, t2: 108, hd: 106, ao: -11, bo: 11, a1: 2, a2: 2, ah: 90, bg: 'mf', lo: -5, mo: 5, l1: -72, l2: -72, lf: 16, m1: 168, m2: 168, mf: 200, seat: false },
   'ham add', 'obl gmed delt tri', 'rect fore',
   '在側板中伸展大腿後側和內側|強化側腹和肩膀|考驗平衡和柔軟度的結合',
   '抓不到腳趾時屈膝或用毛巾；肩膀疼痛時避免');
@@ -740,7 +871,7 @@ P('dolphin', 'Ardha Pincha Mayurasana', '海豚式', 'Dolphin', 'arm',
   '強化肩膀和上背|伸展大腿後側和小腿|前臂倒立和頭倒立的基礎準備',
   '手肘與肩同寬，不要往外開；大腿後側緊時屈膝');
 P('parsva-bakasana', 'Parsva Bakasana', '側烏鴉', 'Side Crow', 'arm',
-  { t1: 74, t2: 78, hd: 92, a1: 4, a2: 4, ah: 90, l1: 58, l2: -124, lf: -136, seat: false },
+  { v: 'f', cv: 'f', face: 'f', t1: -80, t2: -72, hd: -100, ao: -11, bo: 11, a1: -6, a2: 6, ah: 90, b1: 6, b2: -6, bh: -90, l1: 115, l2: 20, lf: 110, m1: 105, m2: 10, mf: 100, seat: false },
   'erec', 'obl tri serr fore rect delt', 'add pec',
   '強化手臂、手腕和側腹|結合扭轉和手臂平衡|培養勇氣和身體控制',
   '先練扭轉椅子式；在臉前放枕頭');
@@ -755,12 +886,12 @@ P('utthan-pristhasana', 'Utthan Pristhasana', '臥龍', 'Lizard', 'hip',
   '深度打開髖部和大腿內側|伸展後腿的髂腰肌|為鴿式、側烏鴉等體式做準備',
   '前臂碰不到地時用磚；後膝可以著地');
 P('parivrtta-janu-sirsasana', 'Parivrtta Janu Sirsasana', '坐姿側彎', 'Revolved Head-to-Knee', 'fold',
-  { v: 'f', t1: 136, t2: 116, hd: 116, a1: 86, a2: 88, b1: 116, b2: 100, bh: 96, l1: 90, l2: 90, lf: 180, m1: -90, m2: 90, mf: 90 },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, t1: 136, t2: 116, hd: 116, ag: 'lf', bg: 'lf', l1: 90, l2: 90, lf: 180, m1: -90, m2: 90, mf: 90 },
   'lat obl ham add', 'obl', 'erec',
   '伸展身體側邊、背闊肌和肋間|伸展大腿後側和內側|打開胸腔，幫助呼吸更深',
   '保持胸口朝上，不要往前塌；坐骨不平時墊毯子');
 P('ananda-balasana', 'Ananda Balasana', '快樂嬰兒', 'Happy Baby', 'hip',
-  { t1: 270, t2: 270, hd: 270, a1: 140, a2: 160, ah: 160, l1: -148, l2: 180, lf: 90 },
+  { t1: 270, t2: 270, hd: 270, ag: 'lf', bg: 'mf', l1: -132, l2: 178, lf: 88, m1: -126, m2: 178, mf: 88 },
   'add gmax ham erec', '', '',
   '溫和打開髖部和大腿內側|放鬆下背和骶骨|安靜的仰臥姿勢，適合收尾',
   '頭和肩膀留在地上；懷孕後期避免');
@@ -770,7 +901,7 @@ P('setu-bandha-sarvangasana', 'Setu Bandha Sarvangasana', '仰臥橋式', 'Bridg
   '強化臀部、大腿後側和背部|打開胸口和髖屈肌|輪式的準備，也可作為溫和收尾',
   '膝蓋與腳同寬不外開；頸部不適時不要轉頭');
 P('sukhasana', 'Sukhasana', '簡易坐（呼吸・冥想）', 'Easy Seat', 'seat',
-  { a1: 14, a2: 60, ah: 80, l1: 82, l2: -100, lf: -90 },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, ag: 'lk', bg: 'mk', lo: -6, mo: 6, l1: 80, l2: -84, lf: -70, m1: -80, m2: 84, mf: 70 },
   'rot add', '', 'erec',
   '舒適坐姿，適合呼吸法和冥想|讓脊椎自然延伸|在大休息前整合練習',
   '膝蓋高於髖部時坐在毯子或磚上', 10);
@@ -852,22 +983,22 @@ P('balasana', 'Balasana', '嬰兒式', "Child's Pose", 'rest',
   '倒立之後休息、讓呼吸回穩|溫和伸展背部和腳踝|休息和恢復',
   '膝蓋不適時在膝後墊毯子', 10);
 P('baddha-padmasana', 'Baddha Padmasana', '束縛蓮花式', 'Bound Lotus', 'hip',
-  { a1: -30, a2: 40, l1: 82, l2: -100, lf: -90 },
+  { v: 'b', tv: 'b', face: 'b', ao: 12, bo: -12, ag: [16, 0], bg: [-16, 0], ae: -1, be: 1, lo: 6, mo: -6, l1: -70, l2: 114, lf: 96, m1: 70, m2: -114, mf: -96 },
   'rot add pec delt quad', 'erec trap', 'rect',
   '背後抓腳趾，深度打開肩膀|蓮花坐開展髖部',
   '沒有穩定的蓮花坐時不要做', 10);
 P('yoga-mudra', 'Yoga Mudra', '瑜伽身印', 'Sealed Yoga Pose', 'fold',
-  { t1: 86, t2: 94, hd: 84, a1: 284, a2: 261, l1: 82, l2: -100, lf: -90, ah: 261 },
+  { t1: 130, t2: 112, hd: 80, ag: [-4, -10], ah: 120, l1: 82, l2: -100, lf: -90 },
   'erec rot pec delt', 'rect', 'add',
   '在束縛蓮花中前彎，額頭碰地|傳統上認為能刺激消化（尚未經充分研究證實）|傳統上用來向內收攝、準備靜坐',
   '同束縛蓮花式', 10);
 P('padmasana', 'Padmasana', '蓮花坐', 'Lotus', 'hip',
-  { a1: 14, a2: 60, ah: 80, l1: 82, l2: -100, lf: -90 },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, ag: 'lk', bg: 'mk', lo: -6, mo: 6, l1: 70, l2: -114, lf: -96, m1: -70, m2: 114, mf: 96 },
   'rot add quad tib', 'erec', 'rect',
   '傳統的冥想坐姿|開展髖部，強化脊椎延長|適合練習呼吸法',
   '膝蓋有任何刺痛就改成半蓮花或簡單盤腿', 10);
 P('utpluthih', 'Utpluthih', '提升式', 'Scale', 'arm',
-  { a1: 0, a2: 0, ah: 90, l1: 100, l2: -100, lf: -90, seat: false },
+  { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, hd: 180, lo: -6, mo: 6, l1: 92, l2: -114, lf: -96, m1: -92, m2: 114, mf: 96, a1: 8, a2: 4, ah: 0, b1: -8, b2: -4, bh: 0, seat: false },
   'rot', 'tri rect psoas serr delt', 'fore',
   '強化手臂和核心|呼吸強而有力，產生最後的熱能|結束序列前的收束',
   '手腕受傷時避免；撐不起時可在手下墊磚', 10);
@@ -876,6 +1007,42 @@ P('savasana', 'Savasana', '大休息', 'Corpse', 'rest',
   '', '', '',
   '傳統上認為讓身體吸收練習的效果|全身放鬆休息，讓練習告一段落',
   '下背不適時在膝蓋下墊捲起的毯子', 10);
+
+/* ---------- 解剖資料待補充的體式（v1.3：補上阿斯坦加序列需要、但資料庫還沒有的體式） ----------
+   只收錄名稱與基本動作說明；沒有查證過的肌肉作用不自行填上。ang.pending：只畫姿勢（全部中性色），肌肉作用顯示「待補充」；
+   ang 為 null 時顯示簡單圖示。 */
+P('supta-virasana', 'Supta Virasana', '英雄臥姿', 'Reclining Hero', 'back',
+  { pending: true, t1: -96, t2: -86, hd: -92, a1: -88, a2: -96, ah: -96, l1: 86, l2: -100, lf: -70 }, '', '', '',
+  '從英雄坐（臀部坐在兩腳之間）往後躺下的仰臥姿勢|肌肉作用待補充（圖只表示姿勢，不標示肌肉作用）',
+  '膝蓋或腳踝不舒服時不要勉強；可以在背後墊抱枕或瑜伽磚，或只做英雄坐', 10);
+const POSE_PENDING = new Set(POSES.filter(p => !p.ang || p.ang.pending).map(p => p.id));
+
+/* ===== 序列中的變化式 =====
+   VFIG[id][變化名稱]：這個變化有自己的圖（ang）與肌肉作用（只用原體式已有的作用，拿掉不適用的，不另外新增）。
+   沒有列在這裡的變化沿用體式本身的圖，畫面標示「代表圖」；SAME_FIG_V 是只描述停留方式、動作本身不變的備註，不標示。
+   REP_FIG：一整組動作只用一張圖表示的項目（拜日式、串連）。 */
+const VFIG = {
+  'eka-pada-rajakapotasana': {
+    '趴姿': { ang: { t1: 100, t2: 94, hd: 92, a1: 96, a2: 96, ah: 96, l1: 90, l2: -100, lf: -100, m1: -83, m2: -83, mf: -83 }, roles: mkRoles('rot gmax psoas', '', '') },
+  },
+  gomukhasana: {
+    '基本版': { ang: { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, ag: 'mk', bg: 'mk', ae: -1, be: 1, l1: -28, l2: 84, lf: 110, m1: 28, m2: -84, mf: -110 }, roles: mkRoles('rot gmed', '', 'erec') },
+  },
+  'yoga-mudra': {
+    '預備：束縛蓮花抓腳': { from: 'baddha-padmasana' },
+  },
+};
+VFIG.gomukhasana.A = VFIG.gomukhasana['基本版'];
+VFIG.gomukhasana.B = VFIG.gomukhasana['加入牛面手'] = { from: 'gomukhasana' };   /* 體式本身的圖就是牛面手 */
+for (const id in VFIG) for (const v in VFIG[id]) { const f = VFIG[id][v]; if (f.from) { f.ang = POSE[f.from].ang; f.roles = POSE[f.from].roles; } }
+const SAME_FIG_V = new Set(['回到正弓式', '復原', '收尾', '下犬停留 5 息', '向上支撐']);
+const REP_FIG = new Set(['surya-a', 'surya-b', 'vinyasa']);
+/* 這個步驟的圖是否為代表圖（沿用體式本身的圖，不是這個變化專屬的圖） */
+function isRepFig(id, v) {
+  if (REP_FIG.has(id)) return true;
+  if (!v || SAME_FIG_V.has(v)) return false;
+  return !(VFIG[id] && VFIG[id][v]);
+}
 
 /* ===== 參考資料（2026-12-03 查證） =====
    只列實際讀過或確認過內容的來源；use 說明「這個來源支持網站上的哪一點」，不代表整個網站的內容都出自這些來源。
@@ -889,35 +1056,54 @@ const REFS = Object.assign(Object.create(null), {
     use: '下犬式等頭低的姿勢會讓眼壓在 1 分鐘內上升、2 分鐘內恢復；樣本小（青光眼與一般受試者各 10 人），是否造成青光眼惡化仍未知。' },
   zaccaro2018: { t: 'Zaccaro A, et al. How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing. Frontiers in Human Neuroscience, 2018.', u: 'https://pubmed.ncbi.nlm.nih.gov/30245619/',
     use: '慢呼吸（每分鐘少於 10 次）與心率變異度增加、放鬆感、焦慮感降低有關；只納入 15 篇研究，作用機制仍有爭議。' },
+  /* v1.3 呼吸法（2026-12-03 透過 NCBI 官方 API 讀取摘要查證；未讀全文） */
+  russo2017: { t: "Russo MA, Santarelli DM, O'Rourke D. The physiological effects of slow breathing in the healthy human. Breathe, 2017;13(4):298-309.", u: 'https://pubmed.ncbi.nlm.nih.gov/29209423/',
+    use: '研究回顧：慢呼吸對呼吸肌、換氣效率、壓力反射、心率變異度與自律神經平衡的生理影響；作者指出仍非常需要更多研究。（依摘要）' },
+  lehrer2020: { t: 'Lehrer P, et al. Heart Rate Variability Biofeedback Improves Emotional and Physical Health and Performance: A Systematic Review and Meta Analysis. Applied Psychophysiology and Biofeedback, 2020;45(3):109-129.', u: 'https://pubmed.ncbi.nlm.nih.gov/32385728/',
+    use: '58 個隨機對照試驗的統合分析：心率變異度生物回饋有小到中等的效果；每種用途的研究數量不多。（依摘要）' },
+  balban2023: { t: 'Balban MY, et al. Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine, 2023;4(1):100895.', u: 'https://pubmed.ncbi.nlm.nih.gov/36630953/',
+    use: '遠距隨機對照試驗，每天 5 分鐘、1 個月：比較循環嘆氣（延長吐氣）、方塊呼吸、過度換氣加閉氣與正念冥想；循環嘆氣在情緒改善與呼吸頻率下降上優於正念冥想。（依摘要）' },
+  ma2017: { t: 'Ma X, et al. The Effect of Diaphragmatic Breathing on Attention, Negative Affect and Stress in Healthy Adults. Frontiers in Psychology, 2017;8:874.', u: 'https://pubmed.ncbi.nlm.nih.gov/28626434/',
+    use: '40 位健康成人隨機分組，8 週 20 次腹式呼吸訓練（搭配回饋裝置）：專注、負面情緒與皮質醇改善；樣本小。（依摘要）' },
+  kuppusamy2017: { t: 'Kuppusamy M, et al. Effects of Bhramari Pranayama on health – A systematic review. Journal of Traditional and Complementary Medicine, 2018;8(1):11-16.', u: 'https://pubmed.ncbi.nlm.nih.gov/29321984/',
+    use: '只有 6 篇研究、方法品質非常低、沒有隨機對照試驗；需要更大型、設計良好的試驗。（依摘要）' },
+  rohini2021: { t: 'Rohini P, et al. Immediate effects of the practise of Sheethali pranayama on heart rate and blood pressure parameters in healthy volunteers. Journal of Complementary and Integrative Medicine, 2021 (2022;19(2):415-418).', u: 'https://pubmed.ncbi.nlm.nih.gov/33962510/',
+    use: '60 位健康成人隨機分組，練習 5 分鐘後心率與血壓立即下降；單一小型研究、只觀察立即效果。（依摘要）' },
+  almahayni2024: { t: 'Almahayni O, Hammond L. Does the Wim Hof Method have a beneficial impact on physiological and psychological outcomes in healthy and non-healthy participants? A systematic review. PLoS One, 2024;19(3):e0286933.', u: 'https://pubmed.ncbi.nlm.nih.gov/38478473/',
+    use: '9 篇論文的系統性回顧：可能降低發炎反應（證據初步），運動表現的結果不一致。（依摘要）' },
+  boyd2015: { t: 'Boyd C, et al.; CDC. Fatal and nonfatal drowning outcomes related to dangerous underwater breath-holding behaviors – New York State, 1988–2011. MMWR, 2015;64(19):518-521.', u: 'https://pubmed.ncbi.nlm.nih.gov/25996093/',
+    use: '刻意過度換氣後在水中閉氣，造成失去意識與溺水的案例回顧。（依摘要）' },
 });
 const CONTENT_NOTES = {
   anatomy: '解剖圖是程式繪製的簡化教學示意圖，不是醫學解剖模型。標示的伸展、收縮、穩定肌群是依一般動作分析整理的教學簡化，尚未逐條和解剖學教材核對；實際用到的肌肉會因個人體態、柔軟度和施力方式而不同。',
   benefits: '「益處」主要描述動作本身（伸展或用力的部位）。寫「傳統上」的是瑜伽傳統的說法，不是研究結論。瑜伽的健康研究多半針對整體練習，不能直接套用到單一體式。',
   caution: '注意事項是一般的安全建議，不是醫療評估。有傷病、懷孕或其他健康狀況時，請先諮詢醫療專業人員或合格的瑜伽老師。',
-  ashtanga: '序列順序依阿斯坦加傳統整理，尚未以原書（例如 K. Pattabhi Jois《Yoga Mala》）逐一核對；不同傳承略有差異。1 級／2 級「簡單版」是本網站的教學編排，不是傳統序列。',
-  breath: '呼吸法的做法依瑜伽傳統教學整理，尚未逐條和原典核對。寫「傳統上」的是傳統說法；有研究的部分列在參考資料，目前科學證據有限。',
+  ashtanga: '「1 級完整序列」依阿斯坦加傳統整理，尚未以原書（例如 K. Pattabhi Jois《Yoga Mala》）逐一核對；不同傳承略有差異。MPS（1 級簡易）與 MIS（2 級簡易）是依師資培訓教材整理的簡易序列，不是傳統完整序列；教材沒有指定的呼吸數會標示「未指定」。',
+  breath: '呼吸法的做法依瑜伽傳統教學與師資培訓教材重新撰寫（不照抄教材），尚未逐條和原典核對。「傳統說法」「練習感受」與「科學研究」分開列出；呼吸比例與時間是教學上的建議，不是唯一正確的方式。一般慢呼吸的研究不當成特定比例呼吸法的功效證據；參考資料只讀了摘要的會註明「依摘要」。',
   chant: '梵文原文依傳統唸誦整理，中文是意譯，尚未和原典逐字核對。',
   builder: '編排提示是依一般教學原則提供的建議，不是安全評估。',
 };
 
 /* 參考資料對應的內容（頁尾列出時標明「適用於」）。pose: 體式 id；breath: 呼吸法 id；topic: 其他知識內容 */
 const REF_APPLIES = Object.assign(Object.create(null), {
-  nccih: { topic: ['全站的一般安全建議'], pose: ['sirsasana', 'salamba-sarvangasana', 'padmasana'], breath: ['kapalabhati', 'bhastrika', 'svana'] },
+  nccih: { topic: ['全站的一般安全建議'], pose: ['sirsasana', 'salamba-sarvangasana', 'padmasana'] },
   cramer2015: { topic: ['瑜伽整體的安全性（不是針對單一體式）'] },
   jasien2015: { pose: ['adho-mukha'], topic: ['下犬式注意事項中的青光眼與眼壓'] },
-  zaccaro2018: { breath: ['ujjayi', 'dirga', 'sama-vritti'], topic: ['慢呼吸與放鬆感'] },
+  zaccaro2018: { topic: ['慢呼吸與放鬆感'] },
+  boyd2015: { topic: ['閉氣與過度換氣的安全提醒'] },
+  /* 呼吸法的「適用於」由 PRANAYAMA 每一項的 sci.refs 自動產生（見 app.js refItem），不在這裡重複寫 */
 });
 
 /* 搜尋別名：常見的中文簡稱、其他譯名、英文俗稱（只用來搜尋，不顯示、不改變體式 id） */
 const ALIASES = Object.assign(Object.create(null), {
   'adho-mukha': '下犬 downward dog down dog', 'urdhva-mukha': '上犬 upward dog up dog', 'urdhva-dhanurasana': '輪式 上弓 wheel',
   bakasana: '烏鴉 烏鴉式 crow', 'parsva-bakasana': '側烏鴉式 side crow', 'virabhadrasana-a': '英雄一 英雄一式 戰士1 warrior 1',
-  'virabhadrasana-b': '英雄二 英雄二式 戰士2 warrior 2', 'virabhadrasana-c': '戰士三 戰士三式 英雄三式 warrior 3', 'viparita-virabhadrasana': '反轉英雄',
-  utkatasana: '幻椅式 幻椅 椅子', 'eka-pada-rajakapotasana': '鴿子式 單腿鴿王', kapotasana: '鴿王', phalakasana: '平板 高棒式 plank',
+  'virabhadrasana-b': '英雄二 英雄二式 戰士2 warrior 2', 'virabhadrasana-c': '戰士三 英雄三 英雄三式 warrior 3', 'viparita-virabhadrasana': '反轉英雄',
+  utkatasana: '幻椅式 幻椅 椅子', 'eka-pada-rajakapotasana': '鴿子式 單腿鴿王 趴姿鴿式 趴鴿', kapotasana: '鴿王', phalakasana: '平板 高棒式 高平板 plank',
   balasana: '嬰兒 child', savasana: '攤屍 大休息式 corpse', sukhasana: '盤腿', padmasana: '全蓮花', 'salamba-sarvangasana': '肩倒立',
-  sirsasana: '頭立', 'pincha-mayurasana': '手肘倒立 孔雀起舞', vrksasana: '樹', malasana: '深蹲 花環', 'utthan-pristhasana': '蜥蜴',
-  'ardha-hanumanasana': '半劈腿', 'setu-bandha-sarvangasana': '橋式', 'uttana-shishosana': '小狗式', navasana: '船', 'ananda-balasana': '快樂嬰兒式',
-  'utthita-trikonasana': '三角', dolphin: '海豚', gomukhasana: '牛面', marjaryasana: '貓牛式', bitilasana: '貓牛式', chaturanga: '四柱',
+  sirsasana: '頭立', 'pincha-mayurasana': '手肘倒立 孔雀起舞 孔雀開屏式 孔雀開屏', vrksasana: '樹', malasana: '深蹲 花環', 'utthan-pristhasana': '蜥蜴',
+  'ardha-hanumanasana': '半劈腿', krounchasana: '白鷺鷥式 白鷺鷥 蒼鷺', 'supta-virasana': '仰臥英雄 臥英雄 英雄臥 reclining hero', utpluthih: '向上支撐 提起式', 'setu-bandha-sarvangasana': '橋式', 'uttana-shishosana': '小狗式 大貓式 大貓', navasana: '船', 'ananda-balasana': '快樂嬰兒式',
+  'utthita-trikonasana': '三角', 'utthita-hasta-padangusthasana': '單腳站立 單腿站立 手抓大腳趾單腳站立', dolphin: '海豚', gomukhasana: '牛面', marjaryasana: '貓牛式', bitilasana: '貓牛式', chaturanga: '四柱',
 });
 
 /* 體式庫預設顯示的常用體式（其餘按「顯示更多體式」或搜尋） */
@@ -934,7 +1120,8 @@ const PEAK_GROUPS = [
 ];
 
 /* ===== Ashtanga fixed sequences =====
-   Item: {id, br?, v? (variant), side? (true = right & left), reps?, cnt? (傳統計數名稱，網站不顯示), bt? ('吸'|'吐'), vc? (傳統 vinyasa 總數，網站不顯示)}
+   Item: {id, br?, v? (variant), side? (true = right & left), sd? ('右'|'左'), reps?, cnt? (傳統計數名稱，網站不顯示), bt? ('吸'|'吐'), vc? (傳統 vinyasa 總數，網站不顯示),
+          unset? (true = 教材沒有指定呼吸數：畫面標示「未指定」，時間用 br 估算), tbc? (變化的動作定義待確認)}
    Group: {group:'title', reps, items:[...]} */
 
 const SUN_A_STEPS = [
@@ -1019,6 +1206,7 @@ const SEATED_PRIMARY = [
   { id: 'urdhva-mukha-paschimottanasana', vc: 16 },
   { id: 'setu-bandhasana', vc: 15 },
 ];
+/* 傳統中級序列（參考用；v1.3 起 MIS 改用培訓教材的簡易序列，這份清單目前沒有在畫面上使用） */
 const INTERMEDIATE = [
   { id: 'pasasana', side: true },
   { id: 'krounchasana', side: true },
@@ -1107,7 +1295,16 @@ function splitSides(list) {
 }
 
 /* 1 級簡單版：省略較難的坐姿與倒立，收尾直接接三個蓮花式與大休息 */
-const MPS_SKIP = ['janu-sirsasana-c', 'marichyasana-b', 'marichyasana-d', 'bhujapidasana', 'kurmasana', 'supta-kurmasana', 'garbha-pindasana', 'kukkutasana', 'upavistha-konasana', 'supta-konasana', 'ubhaya-padangusthasana', 'urdhva-mukha-paschimottanasana'];
+/* MPS 站立（依培訓教材）：原第 14 個改成樹式、原第 15 個改成單腳站立 D，其餘不變 */
+const STANDING_PRIMARY_MPS = [
+  { id: 'vrksasana', side: true, br: 5 },
+  { id: 'utthita-hasta-padangusthasana', side: true, v: 'D', br: 5, tbc: true },
+  { id: 'utkatasana', vc: 13 },
+  { id: 'virabhadrasana-a', side: true, vc: 16 },
+  { id: 'virabhadrasana-b', side: true, vc: 16 },
+];
+/* v1.3：依培訓教材再移除半蓮花坐姿前彎（原第 22 個） */
+const MPS_SKIP = ['ardha-baddha-padma-paschimottanasana', 'janu-sirsasana-c', 'marichyasana-b', 'marichyasana-d', 'bhujapidasana', 'kurmasana', 'supta-kurmasana', 'garbha-pindasana', 'kukkutasana', 'upavistha-konasana', 'supta-konasana', 'ubhaya-padangusthasana', 'urdhva-mukha-paschimottanasana'];
 const SEATED_MPS = SEATED_PRIMARY.filter(it => !MPS_SKIP.includes(it.id)).map(it => it.id === 'setu-bandhasana' ? { id: 'setu-bandha-sarvangasana', v: '簡單版' } : it);
 const FINISHING_MPS = [
   { id: 'urdhva-dhanurasana', reps: 3 },
@@ -1118,26 +1315,68 @@ const FINISHING_MPS = [
   { id: 'savasana' },
 ].map(it => Object.assign(it, { br: 10 }));
 
+/* MIS 2 級簡易序列（v1.3，依師資培訓教材整理；不是傳統完整中級序列）。沒有指定呼吸數的動作標 unset */
+const MIS_SECTIONS = [
+  { title: '拜日式', items: [{ id: 'surya-a', reps: 3, v: '下犬停留 5 息' }, { id: 'surya-b', reps: 3, v: '下犬停留 5 息' }] },
+  { title: '站姿', items: STANDING_FUND.concat([{ id: 'virabhadrasana-c', side: true, br: 5 }]) },
+  { title: '套索與後彎', items: [
+    { id: 'pasasana', side: true, unset: true },
+    { id: 'krounchasana', side: true, unset: true },
+    { id: 'shalabhasana', v: 'A', unset: true },
+    { id: 'shalabhasana', v: 'B', unset: true },
+    { id: 'supta-virasana', br: 10 },
+    { id: 'dhanurasana', br: 5 },
+    { id: 'parsva-dhanurasana', side: true, br: 5 },
+    { id: 'dhanurasana', v: '回到正弓式', br: 5 },
+    { id: 'ustrasana', br: 5 },
+  ] },
+  { title: '駱駝式之後', items: [
+    { id: 'uttana-shishosana', br: 5 },
+    { id: 'setu-bandha-sarvangasana', br: 5 },
+    { id: 'urdhva-dhanurasana', reps: 3, br: 10 },
+    { id: 'paschimottanasana', v: '復原', unset: true },
+  ] },
+  { title: '手平衡與倒立準備', items: [
+    { id: 'bakasana', br: 5 },
+    { id: 'balasana', br: 5 },
+    { id: 'pincha-mayurasana', side: true, v: '預備（可進入完整前臂倒立）', br: 5, tbc: true },
+    { id: 'balasana', br: 5 },
+    { id: 'phalakasana', v: '火箭高平板', br: 10, tbc: true },
+  ] },
+  { title: '髖部與坐姿扭轉', items: [
+    { id: 'eka-pada-rajakapotasana', side: true, v: '趴姿', br: 10 },
+    { id: 'ardha-matsyendrasana', side: true, br: 5 },
+    { id: 'parighasana', side: true, v: '坐姿變化', br: 5, tbc: true },
+    { id: 'gomukhasana', sd: '右', v: '基本版', br: 5 },
+    { id: 'gomukhasana', sd: '右', v: '加入牛面手', br: 5 },
+    { id: 'gomukhasana', sd: '左', v: '基本版', br: 5 },
+    { id: 'gomukhasana', sd: '左', v: '加入牛面手', br: 5 },
+  ] },
+  { title: '倒立與結束', items: [
+    { id: 'sirsasana', br: 10 },
+    { id: 'balasana', br: 5 },
+    { id: 'yoga-mudra', v: '預備：束縛蓮花抓腳', br: 5 },
+    { id: 'padmasana', br: 10 },
+    { id: 'utpluthih', v: '向上支撐', br: 10 },
+    { id: 'savasana', unset: true },
+  ] },
+];
+
 const SEQUENCES = {
   mps: {
-    code: 'MPS', name: '阿斯坦加 1 級簡單版', sk: 'Yoga Chikitsa・Primary Series',
-    blurb: '阿斯坦加 1 級（初級序列，「瑜伽療法」）的簡單版。拜日式 A、B 各做 3 次暖身，經過站立和坐姿前彎系列，打開大腿後側和髖部。坐姿省略頭碰膝 C、馬里奇 B／D、壓臂式到公雞式、坐角式之後幾個較難的體式，橋式用仰臥的簡單版；輪式和坐姿前彎收尾後，直接接三個蓮花式和大休息。每個體式 5 次呼吸，結束體式 10 次呼吸。',
+    code: 'MPS', name: '阿斯坦加 1 級簡易序列', sk: 'Yoga Chikitsa・Primary Series（培訓簡易版）',
+    blurb: '依師資培訓教材整理的 1 級簡易序列，不是傳統完整的初級序列。拜日式 A、B 各做 3 次，站立系列以樹式和單腳站立 D 取代手抓腳趾單腿站立與半蓮花站立前彎；坐姿省略半蓮花坐姿前彎、頭碰膝 C、馬里奇 B／D、壓臂式到公雞式、坐角式之後幾個較難的體式，橋式用仰臥的簡單版；輪式和坐姿前彎收尾後，接三個蓮花式和大休息。每個體式 5 次呼吸，結束體式 10 次呼吸。',
     sections: [
       { title: '拜日式', items: [{ id: 'surya-a', reps: 3 }, { id: 'surya-b', reps: 3 }] },
-      { title: '站立體式', items: STANDING_FUND.concat(STANDING_PRIMARY) },
+      { title: '站立體式', items: STANDING_FUND.concat(STANDING_PRIMARY_MPS) },
       { title: '坐姿（初級簡單版）', items: SEATED_MPS },
       { title: '結束體式', items: FINISHING_MPS },
     ],
   },
   mis: {
-    code: 'MIS', name: '阿斯坦加 2 級簡單版', sk: 'Nadi Shodhana・Intermediate Series',
-    blurb: '阿斯坦加 2 級（中級序列，「淨化經絡」）的簡單版。拜日式 A、B 各做 3 次，站立基礎之後接深度後彎（從蝗蟲式到鴿王式）、繞頭體式、手臂平衡，最後以七種頭倒立結束。通常要先穩定完成 1 級，再逐一加入 2 級體式。',
-    sections: [
-      { title: '拜日式', items: [{ id: 'surya-a', reps: 3 }, { id: 'surya-b', reps: 3 }] },
-      { title: '站立基礎', items: STANDING_FUND },
-      { title: '中級體式', items: INTERMEDIATE },
-      { title: '結束體式', items: FINISHING },
-    ],
+    code: 'MIS', name: '阿斯坦加 2 級簡易序列', sk: 'Nadi Shodhana・Intermediate Series（培訓簡易版）',
+    blurb: '依師資培訓教材整理的 2 級簡易序列，不是傳統完整的中級序列。拜日式 A、B 各做 3 次（下犬停留 5 息），站姿基礎後加入戰士三式；接著是套索式、後彎系列（英雄臥姿、弓式、側弓式、駱駝式）、大貓式與仰臥橋式、輪式，再到手平衡與前臂倒立預備、髖部與坐姿扭轉、頭倒立與蓮花坐收尾。教材沒有指定呼吸數的動作標示「未指定」。通常要先穩定完成 1 級。',
+    sections: MIS_SECTIONS,
   },
   l1: {
     code: 'Level 1', name: '阿斯坦加 1 級完整序列', sk: 'Primary Series・Full Vinyasa',
@@ -1161,7 +1400,7 @@ function flattenSeq(seq) {
       for (const it of sec.items) {
         const n = it.reps || 1;
         for (let k = 0; k < n; k++) {
-          const base = { id: it.id, br: it.br != null ? it.br : POSE[it.id].br, v: it.v, cnt: it.cnt, bt: it.bt, vc: it.vc, sec: sec.title };
+          const base = { id: it.id, br: it.br != null ? it.br : POSE[it.id].br, v: it.v, cnt: it.cnt, bt: it.bt, vc: it.vc, sec: sec.title, unset: !!it.unset };
           if (sec.group) base.round = (r + 1) + ' / ' + reps;
           else if (n > 1) base.round = (k + 1) + ' / ' + n;
           if (it.side) { steps.push(Object.assign({}, base, { sd: '右' })); steps.push(Object.assign({}, base, { sd: '左' })); }
@@ -1233,72 +1472,207 @@ const CHANTS = [
   },
 ];
 
-const BREATH_TAGS = { calm: '平靜', energy: '提神', focus: '專注', cool: '降溫', warm: '暖身', sleep: '助眠' };
+/* ===== 呼吸法（v1.3） =====
+   內容由網站重新撰寫：分開「練習方法」「傳統說法」「練習感受」「科學研究」「注意事項」。
+   - 呼吸比例與時間是教學上的建議，不是唯一正確的方式。
+   - 科學研究只寫已查證的來源（REFS，見 data.js），並說明研究規模與限制；一般慢呼吸的研究不當成特定比例的功效證據。
+   - 舊 id 全部保留（加入序列時不存呼吸法 id，舊序列與備份不受影響）。
+   欄位：id、zh、sk（梵文或英文）、grp 分類、lvl 程度（beg 初學／mid 中級／adv 進階・需老師指導）、
+   ratio 呼吸比例 [[種類, 秒數]]（in 吸、hi 吸滿後停、ex 吐、ho 吐完後停；沒有固定比例就省略）、
+   ratioNote、min 建議練習分鐘、when 建議時機、how 練習方法、vars 變化、trad 傳統說法、feel 練習感受、
+   sci 科學研究 [{ t, refs }]、cau 注意事項（一直顯示）、add 是否可以加入序列（知識介紹的項目為 false）、info 補充說明 */
 const BREATH_WHEN = { open: '開課', close: '收尾', any: '隨時' };
-/* min = suggested practice time (minutes); br = breaths at ~8 s per breath */
-const PRANAYAMA = [
-  { id: 'ujjayi', zh: '烏加依呼吸', sk: 'Ujjāyī', tags: ['focus', 'warm', 'calm'], when: 'open', min: 2,
-    rhythm: '吸 4–5 秒・吐 4–5 秒，整堂課持續',
-    how: ['舒服坐姿，脊椎延伸，嘴巴閉上用鼻子呼吸。', '喉嚨後方微微收窄，像對鏡子哈氣但嘴巴閉著，呼吸會發出輕柔的海浪聲。', '吸氣和吐氣一樣長、一樣平穩。', '可以把手放在肋骨兩側，感覺吸氣時肋骨往外打開。'],
-    ben: ['讓呼吸變慢、變長；慢呼吸與放鬆感有關，但目前科學證據有限（見頁尾參考資料）|傳統上認為能產生內在熱能，是阿斯坦加和流動瑜伽的基礎呼吸|聲音可以當成專注的錨點，幫助動作與呼吸同步'],
-    cau: '不要用力擠壓喉嚨；覺得頭暈或喉嚨緊時先回到自然呼吸。' },
-  { id: 'dirga', zh: '三段式呼吸', sk: 'Dīrgha Prāṇāyāma', tags: ['calm', 'sleep'], when: 'any', min: 3,
-    rhythm: '吸氣依序腹部→肋骨→胸口，吐氣反過來，約 10 輪',
-    how: ['仰躺或舒服坐，一手放肚子、一手放胸口。', '吸氣先讓腹部鼓起，接著肋骨往兩側打開，最後胸口微微上提。', '吐氣從胸口、肋骨到腹部依序放鬆。', '每個段落都不要勉強，讓呼吸自然變深。'],
-    ben: ['練習完整使用橫膈膜和胸腔的呼吸|慢而深的呼吸，多數人會感到放鬆（目前科學證據有限，見頁尾參考資料）|適合初學者學習覺察呼吸'],
-    cau: '吸氣不要吸到滿到不舒服；有氣喘的人放慢節奏。' },
-  { id: 'sama-vritti', zh: '等長呼吸／方塊呼吸', sk: 'Sama Vṛtti', tags: ['calm', 'focus'], when: 'any', min: 3,
-    rhythm: '吸 4・停 4・吐 4・停 4，5–8 輪（初學可省略停息）',
-    how: ['舒服坐姿，用鼻子呼吸。', '吸氣數 4 拍，停 4 拍，吐氣 4 拍，再停 4 拍。', '熟練後可以把每一段拉長到 5 或 6 拍。', '保持輕鬆，停息時肩膀和臉放鬆。'],
-    ben: ['規律的節奏讓注意力放在呼吸上|節奏放慢時，多數人會感到平靜（目前科學證據有限）|簡單易學，課前、睡前都適用'],
-    cau: '懷孕、高血壓或心血管疾病者不要做停息，只做等長的吸與吐。' },
-  { id: 'nadi-shodhana', zh: '左右鼻孔交替呼吸', sk: 'Nāḍī Śodhana', tags: ['calm', 'focus', 'sleep'], when: 'close', min: 4,
-    rhythm: '左吸 4・右吐 4・右吸 4・左吐 4 為一輪，9–12 輪',
-    how: ['舒服坐姿，右手食指和中指彎曲（毗濕奴手印），用拇指和無名指控制鼻孔。', '關右鼻孔，從左鼻孔吸氣。', '關左鼻孔、打開右鼻孔吐氣，再從右鼻孔吸氣。', '關右鼻孔、從左鼻孔吐氣，完成一輪。', '結束在左鼻孔吐氣，放下手自然呼吸幾次。'],
-    ben: ['傳統上用來平衡左右脈（nāḍī）、讓心情穩定（「平衡左右腦」的說法尚未經充分研究證實）|呼吸節奏放慢，很適合放在大休息前後或冥想之前'],
-    cau: '鼻塞或感冒時不適合；手臂痠可以用另一手托住手肘。' },
-  { id: 'kapalabhati', zh: '光明頭顱呼吸', sk: 'Kapālabhāti', tags: ['energy', 'warm'], when: 'open', min: 2,
-    rhythm: '每輪 15–30 下快速吐氣，1–3 輪，輪間自然呼吸',
-    how: ['坐直，雙手放膝上。先深吸一口氣，吐掉一半。', '用下腹部快速往內收，把氣從鼻子短促有力地吐出。', '吸氣是腹部放鬆後自然流入的，不需要刻意吸。', '每秒約 1 下，做完一輪後自然呼吸、感受身體。'],
-    ben: ['練習下腹部快速收縮的控制|傳統上用來提振精神、清醒頭腦，適合早晨或課程開頭|傳統上認為能清理呼吸道（尚未經充分研究證實）'],
-    cau: '孕期、生理期、高血壓、心臟病、癲癇、疝氣、剛吃飽時不要做；頭暈就停下來。' },
-  { id: 'bhastrika', zh: '風箱式呼吸', sk: 'Bhastrikā', tags: ['energy', 'warm'], when: 'open', min: 2,
-    rhythm: '每輪 10–20 下有力吸吐，1–3 輪',
-    how: ['坐直，肩膀放鬆。', '用鼻子有力地吸氣，再同樣有力地吐氣，吸吐一樣長。', '動作來自橫膈膜，胸口和肩膀不要聳動。', '一輪結束後深吸一口氣，慢慢吐掉，休息幾個呼吸。'],
-    ben: ['傳統上用來提升能量與體溫|練習有力而均勻的橫膈膜呼吸|傳統上用來讓頭腦清醒'],
-    cau: '孕期、高血壓、心臟病、癲癇、眼壓高、最近動過手術時不要做；初學從慢速開始。' },
-  { id: 'svana', zh: '狗呼吸法', sk: 'Śvāna Prāṇāyāma', tags: ['energy', 'warm'], when: 'open', min: 1,
-    rhythm: '用嘴快速短促地喘氣 20–30 下為一輪，1–3 輪，輪間用鼻子深呼吸',
-    how: ['金剛跪坐或四足跪，雙手放在膝上或地上，脊椎延伸。', '嘴巴張開、舌頭自然伸出，像小狗散熱一樣。', '用腹部帶動，快速短促地從嘴巴吸、吐，吸吐一樣短。', '一輪結束後閉上嘴，用鼻子慢慢深吸、長吐幾次，感受身體的變化。'],
-    ben: ['傳統上用來提振精神、讓身體暖起來|練習橫膈膜和腹部肌群的快速收縮|放鬆下顎、舌頭和喉嚨'],
-    cau: '孕期、高血壓、心臟病、癲癇、疝氣、剛吃飽時不要做；口乾或頭暈就停下來，回到鼻子呼吸。' },
-  { id: 'bhramari', zh: '蜂鳴呼吸', sk: 'Bhrāmarī', tags: ['calm', 'sleep'], when: 'close', min: 2,
-    rhythm: '吸氣 4 拍，吐氣時發出「嗯——」6–8 拍，5–7 輪',
-    how: ['舒服坐姿，閉眼。可以用拇指輕輕按住耳屏，其他手指輕放在眼睛上（六頭手印）。', '用鼻子吸氣。', '嘴巴閉著，吐氣時從喉嚨發出像蜜蜂一樣的「嗯——」聲。', '感受聲音在頭部和臉部的振動。'],
-    ben: ['吐氣拉長並發出聲音，多數人會感到平靜|聲音的振動讓注意力放在臉部和喉嚨|很適合睡前或大休息前'],
-    cau: '耳朵發炎時不要按耳朵；聲音不需要大，舒服就好。' },
-  { id: 'sitali', zh: '清涼呼吸／齒縫呼吸', sk: 'Śītalī / Sītkārī', tags: ['cool', 'calm'], when: 'close', min: 2,
-    rhythm: '從捲舌或齒縫吸氣 4 拍，鼻子吐氣 6 拍，8–10 輪',
-    how: ['舒服坐姿。', '清涼呼吸：舌頭兩側捲成管狀伸出嘴外，從舌管吸氣；捲不起來就用齒縫呼吸：上下牙齒輕咬，嘴唇打開，從齒縫吸氣。', '閉上嘴巴，從鼻子慢慢吐氣。', '感受吸進來的空氣是涼的。'],
-    ben: ['傳統上用來讓身體涼爽，適合高強度練習之後（「降低體溫」尚未經充分研究證實）|傳統上用來緩和煩躁|吸入的空氣帶來清涼感'],
-    cau: '天氣寒冷、感冒、氣喘或低血壓時不要做；牙齒敏感者選清涼呼吸。' },
-  { id: 'viloma', zh: '分段呼吸', sk: 'Viloma', tags: ['calm', 'focus'], when: 'any', min: 3,
-    rhythm: '吸氣分 3 段、每段停 2 拍，再一口氣慢慢吐完，6–8 輪',
-    how: ['仰躺或坐姿。', '吸三分之一的氣，停 2 拍；再吸三分之一，停 2 拍；吸滿後停 2 拍。', '然後一口氣慢慢、平穩地吐完。', '熟練後可以反過來練：一口氣吸滿，分 3 段吐氣。'],
-    ben: ['訓練對呼吸的控制與覺察|學習停息前的準備練習'],
-    cau: '停的時候喉嚨和肩膀放鬆，不要憋氣；心血管疾病者不要停太久。' },
-  { id: 'surya-bhedana', zh: '右鼻孔呼吸（太陽脈）', sk: 'Sūrya Bhedana', tags: ['energy', 'warm'], when: 'open', min: 2,
-    rhythm: '右吸 4・左吐 6，10 輪',
-    how: ['舒服坐姿，用右手關住左鼻孔。', '從右鼻孔慢慢吸氣。', '關右鼻孔、從左鼻孔慢慢吐氣。', '每一輪都從右邊吸、左邊吐。'],
-    ben: ['傳統上用來提振精神、讓身體溫暖（「活化交感神經」的說法尚未經充分研究證實）|適合寒冷或低能量的早晨'],
-    cau: '高血壓、焦慮或失眠時不建議；晚上睡前不要做。' },
-  { id: 'chandra-bhedana', zh: '左鼻孔呼吸（月亮脈）', sk: 'Chandra Bhedana', tags: ['calm', 'cool', 'sleep'], when: 'close', min: 2,
-    rhythm: '左吸 4・右吐 6，10 輪',
-    how: ['舒服坐姿，用右手關住右鼻孔。', '從左鼻孔慢慢吸氣。', '關左鼻孔、從右鼻孔慢慢吐氣。', '每一輪都從左邊吸、右邊吐。'],
-    ben: ['傳統上用來讓身心放鬆、降溫（「活化副交感神經」的說法尚未經充分研究證實）|適合睡前或課程最後的收尾'],
-    cau: '低血壓、情緒低落或感冒時不建議。' },
+const BREATH_LVL = { beg: '初學', mid: '中級', adv: '進階・需老師指導' };
+const BREATH_PART = { in: '吸', hi: '停（吸滿）', ex: '吐', ho: '停（吐完）' };
+const BREATH_GROUPS = [
+  { k: 'basic', t: '基礎呼吸與覺察', d: '其他呼吸法的基礎，適合初學者。' },
+  { k: 'calm', t: '平靜與放鬆', d: '節奏放慢、吐氣較長的練習。' },
+  { k: 'energy', t: '提振精神與暖身', d: '包含強力呼吸，強力呼吸屬於進階練習。' },
+  { k: 'cool', t: '清涼與緩和', d: '從嘴巴吸入涼的空氣、鼻子吐氣。' },
+  { k: 'retain', t: '分段呼吸與閉氣', d: '分段吸吐與閉氣（Kumbhaka）；閉氣與鎖印屬於進階練習。' },
+  { k: 'modern', t: '現代呼吸練習（知識介紹）', d: '非傳統瑜伽的呼吸方法，只做知識介紹。' },
 ];
-PRANAYAMA.forEach(p => { p.ben = p.ben.join('|').split('|'); p.br = Math.max(4, Math.round(p.min * 60 / 8)); });
+const KUMBHAKA_CAU = '懷孕、高血壓、心血管或呼吸疾病、青光眼、癲癇者，或最近動過手術，不要做停息或閉氣；改做不停息的版本。停息時喉嚨、臉和肩膀放鬆，不要用力憋。';
+const FORCE_CAU = '懷孕、生理期、高血壓、心臟病、青光眼、癲癇、疝氣、最近動過手術或剛吃飽時不要做。初學者不建議自行練習。頭暈、手腳發麻就立刻停止，回到鼻子慢慢呼吸。';
+const PRANAYAMA = [
+  /* ---------- 1 基礎呼吸與覺察 ---------- */
+  { id: 'diaphragm', zh: '腹式呼吸', sk: 'Diaphragmatic Breathing', grp: 'basic', lvl: 'beg', min: 3, when: 'any',
+    ratioNote: '自然節奏，吐氣可以比吸氣稍長',
+    how: ['仰躺屈膝，或舒服坐直；一手放在腹部，一手放在胸口。', '用鼻子吸氣，感覺腹部的手隨著吸氣往外推，胸口的手盡量不動。', '吐氣時讓腹部自然回收，不需要用力擠壓。', '節奏慢下來但不憋氣，舒服就好。'],
+    vars: [{ t: '仰躺觀察版', how: ['仰躺時可以在腹部放一個輕的抱枕，觀察它隨呼吸起伏。'] }],
+    trad: ['瑜伽教學常把腹式呼吸當作學習其他呼吸法的基礎。'],
+    feel: ['多數人會覺得呼吸變慢、注意力回到身體。'],
+    sci: [
+      { t: '一項小型隨機分組研究（40 位健康成人、8 週 20 次訓練、搭配即時回饋裝置、每分鐘約 4 次呼吸）發現專注力、負面情緒與皮質醇有改善；樣本小，訓練方式也和一般自行練習不同。', refs: ['ma2017'] },
+      { t: '關於慢呼吸的生理研究回顧（呼吸、心血管、自律神經）可作為背景，但不是專門針對腹式呼吸。', refs: ['russo2017'] },
+    ],
+    cau: '不要刻意把腹部推到最大。覺得頭暈或胸悶，就回到自然呼吸。' },
+  { id: 'dirga', zh: '三段式呼吸', sk: 'Dīrgha Prāṇāyāma', grp: 'basic', lvl: 'beg', min: 3, when: 'any',
+    ratioNote: '自然節奏，吸氣依序腹部→肋骨→胸口，吐氣反過來',
+    how: ['仰躺或舒服坐，一手放腹部、一手放胸口。', '吸氣先讓腹部鼓起，接著肋骨往兩側打開，最後胸口微微上提。', '吐氣從胸口、肋骨到腹部依序放鬆。', '每一段都不勉強，讓呼吸自然變深。'],
+    vars: [{ t: '分階段學習', how: ['先只練腹部，熟悉後加入肋骨，最後再加入胸口。'] }],
+    trad: ['傳統上用來學習完整、深長的呼吸。'],
+    feel: ['呼吸變深變慢，多數人會感到放鬆。'],
+    sci: [{ t: '慢呼吸的生理研究可作為背景參考，但這些研究不是專門針對三段式呼吸。', refs: ['russo2017', 'zaccaro2018'] }],
+    cau: '吸氣不要吸到滿到不舒服。有氣喘的人放慢節奏。' },
+  { id: 'sama-vritti', zh: '等長呼吸', sk: 'Sama Vṛtti', grp: 'basic', lvl: 'beg', min: 3, when: 'any',
+    ratio: [['in', 4], ['ex', 4]],
+    how: ['舒服坐姿，用鼻子呼吸。', '吸氣數 4 拍、吐氣數 4 拍，讓吸與吐一樣長。', '熟練後可以拉長到 5 或 6 拍，前提是不憋氣、不費力。'],
+    vars: [
+      { t: '方塊呼吸 Box Breathing（中級）', ratio: [['in', 4], ['hi', 4], ['ex', 4], ['ho', 4]], how: ['吸 4・停 4・吐 4・停 4，重複 5–8 輪。初學可以先省略停息。'] },
+      { t: '進階版本（需老師指導）', how: ['結合烏加依呼吸（Ujjāyī）、閉氣（Kumbhaka）與鎖印（Bandha）的版本屬於進階練習，網站不提供自行練習步驟，請由老師指導。'] },
+    ],
+    trad: ['「Sama Vṛtti」意思是相等的呼吸。'],
+    feel: ['規律的節奏讓注意力放在呼吸上。'],
+    sci: [{ t: '一項遠距隨機對照試驗（每天 5 分鐘、1 個月）把方塊呼吸列為比較組之一；情緒改善最多的是以延長吐氣為主的練習，方塊呼吸本身的效果不能單獨下結論。', refs: ['balban2023'] }],
+    cau: '基礎版不停息。方塊呼吸有停息：' + KUMBHAKA_CAU },
+  { id: 'ujjayi', zh: '烏加依呼吸', sk: 'Ujjāyī', grp: 'basic', lvl: 'beg', min: 2, when: 'open',
+    ratio: [['in', 4], ['ex', 4]], ratioNote: '吸吐各約 4–5 秒，整堂課持續',
+    how: ['舒服坐姿，脊椎延伸，嘴巴閉上，用鼻子呼吸。', '喉嚨後方微微收窄，像對鏡子哈氣但嘴巴閉著，呼吸會發出輕柔的海浪聲。', '吸氣和吐氣一樣長、一樣平穩。', '可以把手放在肋骨兩側，感覺吸氣時肋骨往外打開。'],
+    trad: ['傳統上認為能產生內在熱能，是阿斯坦加和流動瑜伽的基礎呼吸。'],
+    feel: ['呼吸聲可以當成專注的錨點，幫助動作與呼吸同步。'],
+    sci: [{ t: '目前沒有查證到專門針對烏加依呼吸的研究；網站不把一般慢呼吸的研究當成它的功效。', refs: [] }],
+    cau: '不要用力擠壓喉嚨。覺得頭暈或喉嚨緊，就先回到自然呼吸。' },
+
+  /* ---------- 2 平靜與放鬆 ---------- */
+  { id: 'resonance', zh: '協振式呼吸／666 呼吸法', sk: 'Resonance Breathing', grp: 'calm', lvl: 'beg', min: 6, when: 'any',
+    ratio: [['in', 5], ['ex', 5]], ratioNote: '一般慢速版本：約每分鐘 6 次呼吸',
+    how: ['舒服坐姿或仰躺。', '吸氣約 5 秒、吐氣約 5 秒，吸吐之間平順銜接、不停頓。', '吸氣不要深到用力，保持輕鬆；不舒服就縮短秒數。'],
+    vars: [{ t: '666 呼吸法（培訓教材的練習版本）', ratio: [['in', 6], ['ex', 6]], how: ['吸氣 6 秒、吐氣 6 秒，練習 6 分鐘（教材也建議可以練到 15 分鐘）。', '搭配烏加依呼吸，把注意力集中在呼吸上。', '第三個「6」是練習分鐘數，不是閉氣秒數。每輪 12 秒，6 分鐘大約 30 輪。'] }],
+    trad: ['666 版本是培訓教材把烏加依呼吸與協振式呼吸結合的教學設計。'],
+    feel: ['多數人會感到平靜、呼吸變得規律。'],
+    sci: [
+      { t: '心率變異度（HRV）生物回饋常用「共振頻率呼吸」（多數人約每分鐘 6 次左右）。58 個隨機對照試驗的統合分析顯示小到中等的效果，但每種用途的研究數量不多；這些研究多搭配回饋裝置，不能直接等同自行練習 666。', refs: ['lehrer2020'] },
+      { t: '慢呼吸對呼吸、心血管與自律神經的生理影響，見研究回顧；作者強調仍需要更多研究。', refs: ['russo2017'] },
+    ],
+    cau: '覺得喘不過氣或頭暈，就縮短每次吸吐的秒數，或回到自然呼吸。' },
+  { id: 'exhale-48', zh: '延長吐氣呼吸（48 呼吸法）', sk: 'Extended Exhale 4-8', grp: 'calm', lvl: 'beg', min: 3, when: 'close',
+    ratio: [['in', 4], ['ex', 8]],
+    how: ['用鼻子吸氣 4 秒。', '用鼻子（或微微噘嘴）慢慢吐氣 8 秒。', '吐氣 8 秒太長的話，先從吸 3・吐 6 開始。'],
+    feel: ['吐氣拉長時，多數人會感到放鬆。'],
+    sci: [{ t: '一項遠距隨機對照試驗（每天 5 分鐘、1 個月）中，以延長吐氣為主的「循環嘆氣」（兩次吸氣、一次長吐氣，和 4-8 不完全相同）在情緒改善與呼吸頻率下降上，優於正念冥想。這是不同的練習方式，不能直接當成 4-8 的效果。', refs: ['balban2023'] }],
+    cau: '吐氣不要用力擠到不舒服。頭暈就回到自然呼吸。' },
+  { id: 'r-482', zh: '482 呼吸法', sk: '4-8-2 Breathing', grp: 'calm', lvl: 'mid', min: 3, when: 'close',
+    ratio: [['in', 4], ['ex', 8], ['ho', 2]], ratioNote: '培訓教材的比例；教材沒有註明單位，這裡以秒為例',
+    how: ['吸氣 4 秒。', '吐氣 8 秒。', '吐完後停 2 秒（外在停息），再開始下一次吸氣。'],
+    vars: [{ t: '不停息的簡化版', ratio: [['in', 4], ['ex', 8]], how: ['省略吐完後的停息，就是延長吐氣呼吸（4-8）。'] }],
+    info: '培訓教材沒有指定練習時間與輪數；網站預設的練習分鐘數只是方便安排課程。',
+    sci: [{ t: '目前沒有查證到針對 4-8-2 這個比例的研究。', refs: [] }],
+    cau: KUMBHAKA_CAU },
+  { id: 'sleep-5102', zh: '5:10:2 睡前放鬆呼吸', sk: '5:10:2 Relaxation Breathing', grp: 'calm', lvl: 'mid', min: 5, when: 'close',
+    ratio: [['in', 5], ['ex', 10], ['ho', 2]], ratioNote: '時間比例，沒有規定秒數；可依自己的速度等比例縮短',
+    how: ['仰躺；可以選擇在薦骨下墊一條摺好的毯子（不舒服就不要墊）。', '用腹式呼吸。', '依 5：10：2 的比例吸氣、吐氣，吐完後短暫停息；例如吸 3・吐 6・停 1 也可以。'],
+    vars: [{ t: '不停息的簡化版', ratio: [['in', 5], ['ex', 10]], how: ['省略吐完後的停息，只做吸 5・吐 10 的比例。'] }],
+    info: '培訓教材建議用於睡前、晚間瑜伽與修復瑜伽課程；教材沒有規定固定秒數與輪數。',
+    sci: [{ t: '目前沒有查證到針對這個比例的研究。網站不保證助眠，也不是失眠的治療；有睡眠問題請諮詢醫療專業人員。', refs: [] }],
+    cau: KUMBHAKA_CAU },
+  { id: 'nadi-shodhana', zh: '左右鼻孔交替呼吸', sk: 'Nāḍī Śodhana', grp: 'calm', lvl: 'beg', min: 4, when: 'close',
+    ratio: [['in', 4], ['ex', 4]], ratioNote: '一側吸、另一側吐',
+    how: ['舒服坐姿，右手食指和中指彎曲（毗濕奴手印），用拇指和無名指控制鼻孔。', '關右鼻孔，從左鼻孔吸氣。', '關左鼻孔、打開右鼻孔吐氣，再從右鼻孔吸氣。', '關右鼻孔、從左鼻孔吐氣，完成一輪。', '結束後放下手，自然呼吸幾次。'],
+    vars: [{ t: '不同傳承的起始方式', how: ['有些傳承從左鼻孔開始吸氣，有些從右鼻孔開始；依老師的教法練習即可。'] }, { t: '加入閉氣的版本（需老師指導）', how: ['加入吸滿後停息的版本屬於進階練習，網站不提供自行練習步驟。'] }],
+    trad: ['傳統上用來平衡左右脈（nāḍī）、讓心情穩定。「平衡左右腦」的說法尚未經充分研究證實。'],
+    feel: ['節奏放慢，適合放在大休息前後或靜坐之前。'],
+    cau: '鼻塞或感冒時不適合。手臂痠可以用另一手托住手肘。' },
+  { id: 'bhramari', zh: '蜂鳴呼吸', sk: 'Bhrāmarī', grp: 'calm', lvl: 'beg', min: 2, when: 'close',
+    ratio: [['in', 4], ['ex', 6]], ratioNote: '吐氣時發出「嗯——」聲，長度隨自己的呼吸',
+    how: ['舒服坐姿，閉上眼睛。', '用鼻子吸氣。', '嘴巴閉著，吐氣時從喉嚨發出像蜜蜂一樣的「嗯——」聲。', '覺察聲音在頭部、臉部和喉嚨的振動。'],
+    vars: [{ t: '六頭手印 Ṣaṇmukhī Mudrā', how: ['拇指輕輕蓋住耳屏，食指輕放在眉毛上方，中指輕放在閉上的眼皮邊緣，無名指與小指放在鼻翼與嘴唇旁。', '手指只是輕放，絕對不要按壓眼球。', '傳統上視為向內收攝感官（Pratyāhāra）的練習，把注意力轉向蜂鳴聲。'] }],
+    trad: ['傳統上用來收攝感官、讓心安靜。'],
+    feel: ['多數人會感到平靜；聲音的振動讓注意力集中。'],
+    sci: [{ t: '系統性回顧只找到 6 篇研究，方法品質非常低、沒有隨機對照試驗，目前不能下確定的結論。', refs: ['kuppusamy2017'] }],
+    cau: '手指絕對不要按壓眼球。耳朵發炎時不要按耳朵。聲音不需要大，舒服就好。' },
+  { id: 'chandra-bhedana', zh: '左鼻孔呼吸（月亮脈）', sk: 'Chandra Bhedana', grp: 'calm', lvl: 'beg', min: 2, when: 'close',
+    ratio: [['in', 4], ['ex', 6]], ratioNote: '左吸、右吐',
+    how: ['舒服坐姿，用右手關住右鼻孔。', '從左鼻孔慢慢吸氣。', '關左鼻孔、從右鼻孔慢慢吐氣。', '每一輪都從左邊吸、右邊吐。'],
+    trad: ['傳統上用來讓身心放鬆、降溫。「活化副交感神經」的說法尚未經充分研究證實。'],
+    cau: '低血壓、情緒低落或感冒時不建議。' },
+
+  /* ---------- 3 提振精神與暖身 ---------- */
+  { id: 'surya-bhedana', zh: '右鼻孔呼吸（太陽脈）', sk: 'Sūrya Bhedana', grp: 'energy', lvl: 'beg', min: 2, when: 'open',
+    ratio: [['in', 4], ['ex', 6]], ratioNote: '右吸、左吐',
+    how: ['舒服坐姿，用右手關住左鼻孔。', '從右鼻孔慢慢吸氣。', '關右鼻孔、從左鼻孔慢慢吐氣。', '每一輪都從右邊吸、左邊吐。'],
+    trad: ['傳統上用來提振精神、讓身體溫暖。「活化交感神經」的說法尚未經充分研究證實。'],
+    cau: '高血壓、焦慮或失眠時不建議；晚上睡前不要做。' },
+  { id: 'energize', zh: '激發清醒呼吸法', sk: 'Energizing Breath', grp: 'energy', lvl: 'adv', min: 3, when: 'open', add: false,
+    info: '只做知識介紹：這個練習包含施力的內在閉氣，實際練習請由老師指導。培訓教材沒有提供閉氣、吐氣的時間與完整呼吸比例，網站也不自行補上。',
+    how: ['培訓教材的描述：延長吸氣（吸氣時可以在心中從一數到十）。', '完整吸氣後，做帶有輕微施力的內在閉氣，感覺類似吹氣球。', '教材記載練習 5–10 輪，也可以配合光明頭顱呼吸（Kapālabhāti）。', '主要用在靜坐冥想時感到睏倦的情況。'],
+    cau: FORCE_CAU },
+  { id: 'kapalabhati', zh: '光明頭顱呼吸', sk: 'Kapālabhāti', grp: 'energy', lvl: 'adv', min: 2, when: 'open',
+    ratioNote: '主動吐氣、被動吸氣；每輪 15–30 下，1–3 輪',
+    how: ['坐直，雙手放在膝上。先深吸一口氣，吐掉一半。', '原理：主動吐氣、被動吸氣——下腹快速往內收，把氣從鼻子短促地推出去；腹部一放鬆，空氣就自然流入，不需要刻意吸。', '每秒約 1 下，做完一輪後自然呼吸、感受身體。'],
+    trad: ['傳統上用來提振精神、清醒頭腦。「清理呼吸道」的說法尚未經充分研究證實。'],
+    sci: [{ t: '屬於用力的呼吸法；NCCIH 建議初學者避免用力的呼吸練習。', refs: ['nccih'] }],
+    cau: FORCE_CAU },
+  { id: 'bhastrika', zh: '風箱式呼吸', sk: 'Bhastrikā', grp: 'energy', lvl: 'adv', min: 2, when: 'open',
+    ratioNote: '吸與吐一樣有力；每輪 10–20 下，1–3 輪',
+    how: ['坐直，肩膀放鬆。', '用鼻子有力地吸氣，再同樣有力地吐氣，吸吐一樣長。', '動作來自橫膈膜，胸口和肩膀不要聳動。', '一輪結束後深吸一口氣，慢慢吐掉，休息幾個呼吸。'],
+    vars: [{ t: '配合手臂動作', how: ['吸氣時雙手往上伸直、張開手掌；吐氣時握拳把手臂拉回肩膀兩側。速度放慢，配合呼吸的節奏。'] }],
+    trad: ['傳統上用來提升能量與體溫、讓頭腦清醒。'],
+    sci: [{ t: '屬於用力的呼吸法；NCCIH 建議初學者避免用力的呼吸練習。', refs: ['nccih'] }],
+    cau: FORCE_CAU },
+  { id: 'svana', zh: '狗呼吸法', sk: 'Śvāna Prāṇāyāma', grp: 'energy', lvl: 'adv', min: 1, when: 'open',
+    ratioNote: '用嘴快速短促地喘氣 20–30 下為一輪，1–3 輪，輪間用鼻子深呼吸',
+    how: ['金剛跪坐或四足跪，雙手放在膝上或地上，脊椎延伸。', '嘴巴張開、舌頭自然伸出。', '用腹部帶動，快速短促地從嘴巴吸、吐。', '一輪結束後閉上嘴，用鼻子慢慢深吸、長吐幾次。'],
+    trad: ['傳統上用來提振精神、讓身體暖起來。'],
+    sci: [{ t: '屬於快速用力的呼吸法；NCCIH 建議初學者避免用力的呼吸練習。', refs: ['nccih'] }],
+    cau: FORCE_CAU + '每輪之間一定要回到鼻子慢慢呼吸；口乾就停止。' },
+
+  /* ---------- 4 清涼與緩和 ---------- */
+  { id: 'sitali', zh: '清涼呼吸', sk: 'Śītalī', grp: 'cool', lvl: 'beg', min: 2, when: 'close',
+    ratio: [['in', 4], ['ex', 6]], ratioNote: '捲舌吸、鼻子吐',
+    how: ['舒服坐姿。', '舌頭兩側捲成管狀，微微伸出嘴外，從舌管慢慢吸氣。', '閉上嘴巴，從鼻子慢慢吐氣。', '感受吸進來的空氣是涼的。捲不起舌頭的人，可以改做齒縫呼吸。'],
+    trad: ['傳統上用來讓身體涼爽、緩和煩躁。'],
+    sci: [{ t: '一項單一研究（60 位健康成人隨機分組）發現練習 5 分鐘後，心率與血壓立即下降；只觀察練習後的立即變化，不能當成降血壓的治療。', refs: ['rohini2021'] }],
+    cau: '天氣寒冷、感冒、氣喘或低血壓時不要做。' },
+  { id: 'sitkari', zh: '齒縫呼吸', sk: 'Sītkārī', grp: 'cool', lvl: 'beg', min: 2, when: 'close',
+    ratio: [['in', 4], ['ex', 6]], ratioNote: '齒縫吸、鼻子吐',
+    how: ['舒服坐姿。', '上下牙齒輕輕咬合，嘴唇打開，從齒縫慢慢吸氣，會有輕微的「嘶」聲。', '閉上嘴巴，從鼻子慢慢吐氣。'],
+    trad: ['傳統上和清涼呼吸一樣，用來讓身體涼爽。'],
+    sci: [{ t: '上方清涼呼吸的研究不是針對齒縫呼吸；目前沒有查證到齒縫呼吸本身的研究。', refs: [] }],
+    cau: '牙齒敏感的人可能不舒服，改做清涼呼吸。天氣寒冷、感冒、氣喘或低血壓時不要做。' },
+
+  /* ---------- 5 分段呼吸與閉氣 ---------- */
+  { id: 'viloma', zh: '分段呼吸', sk: 'Viloma', grp: 'retain', lvl: 'mid', min: 3, when: 'any',
+    ratioNote: '吸氣分 3 段、每段之間短暫停留，再一口氣慢慢吐完；6–8 輪',
+    how: ['仰躺或坐姿。', '吸三分之一的氣，停 2 拍；再吸三分之一，停 2 拍；吸滿後停 2 拍。', '然後一口氣慢慢、平穩地吐完。', '熟練後可以反過來：一口氣吸滿，分 3 段吐氣。'],
+    vars: [{ t: '四段版本（進階）', how: ['把吸氣分成 4 段，每段之間短暫停留，再慢慢吐完。', '每一段都要輕鬆、不憋氣；做不到就回到三段的版本。'] }],
+    trad: ['「Viloma」意思是逆著自然的流動，用來練習對呼吸的控制。'],
+    feel: ['練習對呼吸的覺察與控制，是學習停息前的準備練習。'],
+    cau: '停的時候喉嚨和肩膀放鬆，不要憋氣。' + KUMBHAKA_CAU },
+  { id: 'r-142', zh: '1:4:2 呼吸法', sk: '1:4:2 Breathing', grp: 'retain', lvl: 'adv', min: 6, when: 'any',
+    ratio: [['in', 4], ['hi', 16], ['ex', 8]], ratioNote: '吸：吸滿後停：吐＝1：4：2；圖為培訓教材以每單位 4 秒的進階範例',
+    info: '這是培訓教材中的進階練習範例（吸 4 秒、停 16 秒、吐 8 秒，至少 12 輪，並搭配喉鎖 Jālandhara Bandha 與臍鎖 Uḍḍīyāna Bandha），不是初學者自行練習的標準。不要追求更長的閉氣時間；請在老師指導下練習。',
+    how: ['以 1：4：2 的比例吸氣、吸滿後停息、吐氣。', '停息與鎖印的做法請由老師指導。'],
+    trad: ['傳統調息（Prāṇāyāma）常用固定比例來練習呼吸的控制。'],
+    cau: KUMBHAKA_CAU },
+  { id: 'antara-kumbhaka', zh: '內在閉氣', sk: 'Antara Kumbhaka', grp: 'retain', lvl: 'adv', min: 3, when: 'any',
+    ratioNote: '吸氣後停息；停息的長度請由老師指導',
+    info: '進階練習，需老師指導。網站只介紹概念，不提供閉氣秒數，也不鼓勵追求更長的閉氣時間。',
+    how: ['「Antara」指內在：吸滿氣之後短暫停留，再慢慢吐氣。', '停留時臉、喉嚨與肩膀保持放鬆，不用力憋氣；一感到不舒服就吐氣。'],
+    trad: ['傳統調息中，閉氣（Kumbhaka）被視為進階的練習。'],
+    sci: [{ t: '刻意過度換氣後再閉氣（尤其在水中），曾發生失去意識而溺水的案例。', refs: ['boyd2015'] }],
+    cau: KUMBHAKA_CAU + '絕對不要在水中、泡澡或開車時練習閉氣。' },
+  { id: 'bahya-kumbhaka', zh: '外在閉氣', sk: 'Bāhya Kumbhaka', grp: 'retain', lvl: 'adv', min: 3, when: 'any',
+    ratioNote: '吐氣後停息；停息的長度請由老師指導',
+    info: '進階練習，需老師指導。網站只介紹概念，不提供閉氣秒數，也不鼓勵追求更長的閉氣時間。',
+    how: ['「Bāhya」指外在：吐完氣之後短暫停留，再慢慢吸氣。', '停留時腹部與喉嚨放鬆，不用力；一感到不舒服就吸氣。'],
+    trad: ['傳統調息中，閉氣（Kumbhaka）被視為進階的練習，常和鎖印（Bandha）一起教。'],
+    sci: [{ t: '刻意過度換氣後再閉氣（尤其在水中），曾發生失去意識而溺水的案例。', refs: ['boyd2015'] }],
+    cau: KUMBHAKA_CAU + '絕對不要在水中、泡澡或開車時練習閉氣。' },
+
+  /* ---------- 6 現代呼吸練習（知識介紹） ---------- */
+  { id: 'wim-hof', zh: 'Wim Hof 呼吸法（冰人呼吸法）', sk: 'Wim Hof Method', grp: 'modern', lvl: 'adv', min: 0, when: 'any', add: false,
+    info: '非傳統瑜伽的呼吸方法，只做知識介紹。網站不提供練習步驟，也不鼓勵追求閉氣時間或過度換氣。',
+    how: ['由 Wim Hof 推廣的方法，結合快速深呼吸、閉氣、冷暴露與心態練習。'],
+    sci: [
+      { t: '系統性回顧（9 篇論文）認為可能降低發炎反應，但證據仍屬初步；對運動表現的結果不一致。', refs: ['almahayni2024'] },
+      { t: '一項遠距隨機對照試驗把「過度換氣加閉氣」列為比較組之一；情緒改善最多的是以延長吐氣為主的練習。', refs: ['balban2023'] },
+    ],
+    cau: '刻意過度換氣後再閉氣，曾發生在水中失去意識而溺水的案例（見參考資料）。絕對不要在水中、泡澡、開車或站立時練習；懷孕、心血管疾病、癲癇者不要嘗試。' },
+];
+/* 舊 id 對照：v1.2 以前的 12 個 id 全部保留；sitali 原本包含齒縫呼吸，v1.3 拆出 sitkari（不影響舊序列：加入序列時不存呼吸法 id） */
+const BREATH_LEGACY_IDS = ['ujjayi', 'dirga', 'sama-vritti', 'nadi-shodhana', 'kapalabhati', 'bhastrika', 'svana', 'bhramari', 'sitali', 'viloma', 'surya-bhedana', 'chandra-bhedana'];
+PRANAYAMA.forEach(p => { p.add = p.add !== false; p.vars = p.vars || []; p.trad = p.trad || []; p.feel = p.feel || []; p.sci = p.sci || []; });
 
 /* ===== Creative sequencing modules & peak-pose planning ===== */
 const MODULES = [
@@ -1881,12 +2255,19 @@ function createCloudSync(o) {
   const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const regionsOf = p => [...new Set(Object.keys(p.roles).map(k => MUSCLES[k].reg))];
 
+  /* 簡化視角說明（圖是 2D 簡化示意，不是精確的醫學圖） */
+  const VIEW_TXT = { f: '簡化正面視角', b: '簡化背面視角', tw: '簡化扭轉：骨盆側面、胸口轉向', top: '簡化俯視（從上方看）', side: '簡化示意：身體側躺' };
+
   /* ---------- figure cache ---------- */
   const figCache = {};
-  function fig(id, size) {
-    const key = id + '|' + size;
+  function fig(id, size, v) {
+    const vf = v && VFIG[id] && VFIG[id][v];
+    const key = id + '|' + size + (vf ? '|' + v : '');
     if (!figCache[key]) {
       const p = POSE[id];
+      if (vf) return (figCache[key] = figureSVG(vf.ang, { fib: size === 'big', roles: vf.roles, label: p.zh + ' ' + v + '解剖圖', aspect: size === 'big' ? 1.3 : size === 'mini' ? 1.15 : 260 / 228 }));
+      /* 解剖資料待補充的體式：不自行繪製解剖圖，顯示簡單圖示 */
+      if (!p.ang) return (figCache[key] = '<svg class="fig-pending" viewBox="0 0 120 105" role="img" aria-label="' + p.zh + '：解剖圖待補充"><rect x="1" y="1" width="118" height="103" rx="8" fill="none" stroke="currentColor" stroke-dasharray="4 4" opacity=".45"/><circle cx="60" cy="34" r="8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M60 42v22M44 52l16-4 16 4M48 84l12-20 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' + (size === 'big' ? '<text x="60" y="99" text-anchor="middle" font-size="8" fill="currentColor">解剖圖待補充</text>' : '') + '</svg>');
       figCache[key] = figureSVG(p.ang, { fib: size === 'big', roles: p.roles, label: p.zh + '解剖圖', aspect: size === 'big' ? 1.3 : size === 'mini' ? 1.15 : 260 / 228 });
     }
     return figCache[key];
@@ -1906,7 +2287,7 @@ function createCloudSync(o) {
   /* 參考資料一項：連結、支持的內容、適用於哪些體式／呼吸法／主題（只列實際查證過的來源） */
   function refItem(id) {
     const r = REFS[id], a = REF_APPLIES[id] || {};
-    const applies = [].concat((a.pose || []).map(x => POSE[x].zh), (a.breath || []).map(x => (PRANAYAMA.find(b => b.id === x) || {}).zh).filter(Boolean), a.topic || []);
+    const applies = [].concat((a.pose || []).map(x => POSE[x].zh), PRANAYAMA.filter(b => b.sci.some(x => x.refs.includes(id))).map(b => b.zh), a.topic || []);
     return '<li><a href="' + esc(r.u) + '" target="_blank" rel="noopener noreferrer">' + esc(r.t) + '</a><span class="src-use">' + esc(r.use) + '</span>' +
       (applies.length ? '<span class="src-applies">適用於：' + esc(applies.join('、')) + '</span>' : '') + '</li>';
   }
@@ -1965,7 +2346,7 @@ function createCloudSync(o) {
   const SEQ_ID_RE = /^[A-Za-z0-9_-]{1,64}$/, POSE_ID_RE = /^[a-z0-9-]{1,64}$/;
   /* 使用者新增或匯入時的上限。importBytes 必須大於「localStorage 存得下的最大合法資料」匯出成備份檔後的大小
      （中文 UTF-8 每字 3 bytes、備份檔有縮排），由 test/run-storage-tests.js 以最大測試資料實測確認。 */
-  const LIMITS = { name: 120, note: 60, memo: 4000, items: 300, seqs: 300, peaks: 3, importBytes: 40 * 1024 * 1024, cname: 60, cue: 300, sec: 600, custom: 200 };
+  const LIMITS = { name: 120, note: 60, memo: 4000, items: 300, seqs: 300, peaks: 3, importBytes: 40 * 1024 * 1024, cname: 60, cue: 300, sec: 900, custom: 200 };   /* sec 900：呼吸法可以安排到 15 分鐘 */
   /* LIMITS.items／seqs 只限制「使用者新增」：讀取本機已儲存的資料、還原自己的備份時都不截斷
      （多分頁合併的衝突副本可能讓序列超過 300 份；資料量本身受 localStorage 容量與 importBytes 限制）。 */
   let idSeq = 0;
@@ -1987,6 +2368,7 @@ function createCloudSync(o) {
     const o = { n };
     if (own(CUSTOM_CATS, c.cat)) o.cat = c.cat;
     if (typeof c.cue === 'string' && c.cue.trim()) o.cue = c.cue.trim().slice(0, LIMITS.cue);
+    if (c.src === 'breath') o.src = 'breath';   /* 從「呼吸・唱誦」加入的呼吸法（v1.2 會忽略這個欄位，項目本身保留） */
     return o;
   }
   function cleanTiming(src, o) {
@@ -2114,7 +2496,7 @@ function createCloudSync(o) {
   var lastSeen = null, baseStore = null, unsaved = false;
   /* 寫入標記：1.2 起每次寫入都帶 _w（儲存協定世代）。舊版程式讀取時會丟掉不認得的欄位，
      所以舊版分頁寫回的資料沒有 _w，可以從這點辨認「舊版分頁剛剛寫入」。每次發布需要提醒舊分頁時加一（sw.js 要同步）。 */
-  const APP_GEN = 3;   /* 3：加入自訂體式（1.2 以前的版本看不懂自訂體式，會把它刪掉，所以視為舊版） */
+  const APP_GEN = 4;   /* 3：加入自訂體式（1.2 以前看不懂自訂體式）；4：v1.3 呼吸法可以存 15 分鐘（v1.2 會截成 10 分鐘），所以 v1.2 也視為舊版 */
   var lastSeenGen = 0;
   const rawGen = raw => { try { const o = JSON.parse(raw); return o && Number.isFinite(+o._w) ? +o._w : 0; } catch (e) { return 0; } };
   const parseStore = (raw, k) => { try { return sanitizeStore(JSON.parse(raw), k !== KEY); } catch (e) { return null; } };
@@ -2862,7 +3244,7 @@ function createCloudSync(o) {
   function initShare() {
     const sheet = $('#shareSheet'); if (!sheet) return;
     const url = SITE_URL;
-    const SHARE = { title: '瑜伽體式解剖圖譜｜Bindu Yoga・一點瑜伽', text: 'Bindu Yoga・一點瑜伽｜瑜伽體式解剖圖譜\nA little practice, a lifetime of change.', url };
+    const SHARE = { title: 'Yoga Planner｜瑜伽序列編排與學習｜Bindu Yoga・一點瑜伽', text: 'Bindu Yoga・一點瑜伽｜Yoga Planner 瑜伽序列編排與學習\nA little practice, a lifetime of change.', url };
     /* 單一檔案版（Claude Artifact、本機預覽）旁邊沒有 qr.png，就不顯示下載 */
     if (!document.querySelector('script[src="app.js"], script[src^="app.js?"]')) { $('#shareDl').hidden = true; $('#shareRow').classList.add('no-dl'); }
     let opener = null;
@@ -2927,12 +3309,12 @@ function createCloudSync(o) {
   const breathSec = () => store.breath || 8;
   /* 自訂體式：有停留秒數就用秒數，否則用呼吸次數（沒填以 5 次估算）；兩者不相加。每個動作和內建體式一樣另加 3 秒轉換 */
   const stepDur = s => isC(s) ? (s.sec || (s.br || CUSTOM_DEFAULT_BR) * breathSec()) : (s.bt && s.br === 1) ? breathSec() / 2 : s.br * breathSec();
-  const customTime = it => it.sec ? it.sec + ' 秒' : it.br ? it.br + ' 息' : '約 ' + CUSTOM_DEFAULT_BR + ' 息（未設定）';
+  const customTime = it => it.sec ? (it.sec >= 60 && it.sec % 60 === 0 ? it.sec / 60 + ' 分鐘' : it.sec + ' 秒') : it.br ? it.br + ' 息' : '約 ' + CUSTOM_DEFAULT_BR + ' 息（未設定）';
   const itemDur = it => (stepDur(it) + (it.bt ? 0 : 3)) * (it.reps || 1);
   function fmtMin(sec) { const m = Math.round(sec / 60); return m < 1 ? '不到 1 分鐘' : '約 ' + m + ' 分鐘'; }
 
   /* ---------- tabs & routing ---------- */
-  let lastTab = 'poses';
+  let lastTab = null;   /* 目前顯示的分頁；沒有指定分頁時預設是「我的序列」 */
   const rendered = {};
   function showTab(t) {
     lastTab = t;
@@ -2946,14 +3328,14 @@ function createCloudSync(o) {
   /* 網址 # 後面的內容可能被竄改或編碼不完整（例如 #%E0%A4）：解碼失敗就當作空字串，回到首頁分頁 */
   function safeHash(h) { try { return decodeURIComponent(h); } catch (e) { return ''; } }
   function route() {
-    const h = safeHash(location.hash.slice(1)) || 'poses';
+    const h = safeHash(location.hash.slice(1)) || 'builder';
     if (h.indexOf('pose-') === 0) {
       const id = h.slice(5);
       if (!POSE[id]) { location.hash = '#poses'; return; }
-      showTab(lastTab); openDetail(id); return;
+      showTab(lastTab || 'poses'); openDetail(id); return;   /* 直接開體式連結：關閉後回到體式圖譜 */
     }
     hideDetail();
-    showTab(['poses', 'ashtanga', 'builder', 'breath'].includes(h) ? h : 'poses');
+    showTab(['poses', 'ashtanga', 'builder', 'breath'].includes(h) ? h : 'builder');
   }
   window.addEventListener('hashchange', route);
 
@@ -2994,10 +3376,12 @@ function createCloudSync(o) {
     const i = POSES.indexOf(p);
     const prev = POSES[(i - 1 + POSES.length) % POSES.length].id, next = POSES[(i + 1) % POSES.length].id;
     const groups = { s: [], c: [], t: [] };
-    for (const k in p.roles) groups[p.roles[k]].push(k);
+    for (const k in p.roles) for (const r of (p.multi && p.multi[k]) || [p.roles[k]]) groups[r].push(k);
+    const multiKeys = Object.keys(p.multi || {});
     const mus = ['s', 'c', 't'].filter(r => groups[r].length).map(r =>
       '<div class="mrow"><span><i class="sw ' + r + '"></i>' + ROLE_TXT[r] + '</span><div class="mchips">' +
-      groups[r].map(k => '<button class="mchip ' + r + '" type="button" data-m="' + k + '">' + MUSCLES[k].zh + '</button>').join('') + '</div></div>').join('');
+      groups[r].map(k => '<button class="mchip ' + r + '" type="button" data-m="' + k + '">' + MUSCLES[k].zh + '</button>').join('') + '</div></div>').join('') +
+      (multiKeys.length ? '<p class="multi-note">' + multiKeys.map(k => MUSCLES[k].zh).join('、') + '同時列在兩種作用（例如左右兩側或動作不同階段作用不同）；圖上只能以其中一種顏色顯示，左右側的分別尚未查證。</p>' : '');
     if (!detail.hidden) { /* navigating between poses */ } else detailReturnFocus = document.activeElement;
     detail.innerHTML =
       '<div class="ov-bar"><button class="btn ghost" type="button" data-close>← 返回</button>' +
@@ -3006,9 +3390,10 @@ function createCloudSync(o) {
       '<div class="d-info d-head"><div class="eyebrow">' + CATS[p.cat] + '</div><h2 id="dTitle">' + esc(p.zh) + '</h2><div class="sk">' + esc(p.sk) + '</div><div class="en">' + esc(p.en) + '</div>' +
       '<div class="tags"><span class="tag">建議停留 ' + p.br + ' 次呼吸</span>' + regionsOf(p).map(r => '<span class="tag">' + REGIONS[r] + '</span>').join('') + '</div></div>' +
       /* 主要作用肌群放在解剖圖上方：手機上可以同時看到肌肉名稱與圖，點名稱就會在圖上標出 */
-      '<div class="d-info d-mus"><h3>主要作用肌群</h3>' + (mus ? '<div class="mgroup">' + mus + '</div>' : '<p style="color:var(--muted);margin:0">這個體式以全身放鬆為主，沒有特定的作用肌群。</p>') + '</div>' +
+      '<div class="d-info d-mus"><h3>主要作用肌群</h3>' + (POSE_PENDING.has(id) ? '<p class="pending-note">' + (p.ang ? '這個體式的肌肉作用待補充：圖只表示姿勢，肌肉全部以中性色顯示（不自行推測肌肉作用）。' : '這個體式的肌肉作用與解剖圖待補充（目前只收錄名稱與基本動作說明，不自行推測）。') + '</p>' : mus ? '<div class="mgroup">' + mus + '</div>' : '<p style="color:var(--muted);margin:0">這個體式以全身放鬆為主，沒有特定的作用肌群。</p>') + '</div>' +
       '<div class="d-fig"><div class="plate-big" id="bigPlate">' + fig(id, 'big') +
-      '<div class="plate-cap"><span>' + (p.ang.v === 'f' ? '正面視角' : '側面視角') + '・顏色較深的肢體在遠側・虛線為深層肌</span><span>指向肌肉可看名稱</span></div></div>' +
+      (p.ang ? '<div class="plate-cap"><span>' + (REP_FIG.has(id) ? '代表圖（整組動作以一張圖表示）・' : '') + (VIEW_TXT[p.ang.v] || '側面視角') + '・顏色較深的肢體在遠側・虛線為深層肌' + (p.ang.pending ? '・肌肉作用待補充，圖只表示姿勢' : '') + '</span><span>指向肌肉可看名稱</span></div>'
+        : '<div class="plate-cap"><span>解剖圖待補充：目前只收錄名稱與基本動作說明</span></div>') + '</div>' +
       '<div class="legend" style="margin-top:10px"><span><i class="sw s"></i>伸展</span><span><i class="sw c"></i>收縮・強化</span><span><i class="sw t"></i>穩定</span></div>' +
       (SUN_STEPS[id] ? '<h3>動作分解（' + SUN_STEPS[id].length + ' 個動作・一個動作配合一次呼吸）</h3>' + sunStrip(id) : '') + '</div>' +
       '<div class="d-info d-rest"><h3>對身體的益處</h3><ul class="ben">' + p.ben.map(b => '<li>' + esc(b) + '</li>').join('') + '</ul>' +
@@ -3095,7 +3480,7 @@ function createCloudSync(o) {
       return '<button class="seq-btn" type="button" data-seq="' + k + '" aria-pressed="' + (k === ashSel) + '"><span class="code">' + q.code + '</span><strong>' + q.name + '</strong><span class="sk">' + q.sk + '</span></button>';
     }).join('');
     const seq = SEQUENCES[ashSel];
-    const st = seqStats(flattenSeq(seq));
+    const flat = flattenSeq(seq), st = seqStats(flat), nUnset = flat.filter(x => x.unset).length;
     let n = 0;
     const secs = seq.sections.map((sec, si) => {
       const rows = sec.items.map(it => {
@@ -3104,9 +3489,12 @@ function createCloudSync(o) {
         const label = esc(p.zh) + (it.v ? ' ' + esc(it.v) : '') + (it.sd ? '（' + it.sd + '）' : '');
         const right = [];
         if (it.bt) right.push('<span class="pill ' + (it.bt === '吸' ? 'in' : 'ex') + '">' + it.bt + '</span>' + (it.br > 1 ? ' <span>' + it.br + ' 息</span>' : ''));
-        else right.push('<span>' + (it.br != null ? it.br : p.br) + ' 次呼吸' + (it.side ? '・左右' : '') + (it.reps ? ' ×' + it.reps : '') + '</span>');
-        const row = '<button class="step" type="button" data-open="' + it.id + '"><span class="n">' + n + '</span><span class="mini' + (it.sd === '左' ? ' mir' : '') + '">' + fig(it.id, 'mini') + '</span>' +
-          '<span class="nm"><strong>' + label + '</strong><span class="sk">' + esc(p.sk) + '</span></span><span class="rt">' + right.join('') + '</span></button>';
+        else right.push(it.unset
+          ? '<span class="unset" title="教材沒有指定呼吸數；預估時間以 ' + p.br + ' 次呼吸估算">呼吸數未指定' + (it.side ? '・左右' : '') + (it.reps ? ' ×' + it.reps : '') + '</span>'
+          : '<span>' + (it.br != null ? it.br : p.br) + ' 次呼吸' + (it.side ? '・左右' : '') + (it.reps ? ' ×' + it.reps : '') + '</span>');
+        const rep = isRepFig(it.id, it.v) ? '<span class="rep" title="這個步驟沿用體式的代表圖，不是這個變化專屬的圖">代表圖</span>' : '';
+        const row = '<button class="step" type="button" data-open="' + it.id + '"><span class="n">' + n + '</span><span class="mini' + (it.sd === '左' ? ' mir' : '') + '">' + fig(it.id, 'mini', it.v) + '</span>' +
+          '<span class="nm"><strong>' + label + '</strong><span class="sk">' + esc(p.sk) + rep + '</span></span><span class="rt">' + right.join('') + '</span></button>';
         return SUN_STEPS[it.id] ? '<div class="sun-block">' + row +
           fold('sun:' + ashSel + ':' + n, '動作分解（' + SUN_STEPS[it.id].length + ' 個動作・一個動作一次呼吸）', sunStrip(it.id), false, 'sun-fold') + '</div>' : row;
       }).join('');
@@ -3115,7 +3503,8 @@ function createCloudSync(o) {
     }).join('');
     $('#seqView').innerHTML =
       '<div class="seq-head"><div><h2 style="font-size:24px">' + seq.name + '</h2><p>' + seq.blurb + '</p>' +
-      '<div class="seq-stats"><span>步驟 <b>' + st.n + '</b></span><span>不同體式 <b>' + st.uniq + '</b></span><span>預估時間 <b>' + fmtMin(st.sec) + '</b>（每息 ' + breathSec() + ' 秒）</span></div></div>' +
+      '<div class="seq-stats"><span>步驟 <b>' + st.n + '</b></span><span>不同體式 <b>' + st.uniq + '</b></span><span>預估時間 <b>' + fmtMin(st.sec) + '</b>（每息 ' + breathSec() + ' 秒）</span></div>' +
+      (nUnset ? '<p class="unset-note">有 ' + nUnset + ' 個步驟教材沒有指定呼吸數（標示「呼吸數未指定」），預估時間以系統預設的呼吸數估算，不是教材指定的時間。</p>' : '') + '</div>' +
       '<div class="seq-actions"><button class="btn" type="button" id="ashCopy">複製到我的序列</button></div></div>' +
       '<div class="ash-chant">' + chantHTML(CHANT['ashtanga-open'], { add: false }) + '</div>' +
       secs + '<div class="ash-chant">' + chantHTML(CHANT['ashtanga-close'], { add: false }) + '</div>' +
@@ -3128,7 +3517,7 @@ function createCloudSync(o) {
     const seq = SEQUENCES[ashSel];
     if (e.target.closest('#ashCopy')) {
       const items = flattenSeq(seq).map(s => {
-        const note = [s.v, s.sd && s.sd + '側', s.bt && s.bt + '氣'].filter(Boolean).join(' ');
+        const note = [s.v, s.sd && s.sd + '側', s.bt && s.bt + '氣', s.unset && '呼吸數未指定（以預設估算）'].filter(Boolean).join(' ').slice(0, 60);
         const o = { id: s.id, br: s.br, mod: modForSection(s.sec || '') }; if (note) o.note = note; if (s.bt) o.bt = s.bt; return o;
       });
       items.unshift({ id: 'sukhasana', br: 4, mod: 'open', note: '阿斯坦加開課頌 Vande Gurūṇāṁ' });
@@ -3141,45 +3530,59 @@ function createCloudSync(o) {
   });
 
   /* ---------- breath & chant tab ---------- */
-  const brFilt = { tag: '' };
+  /* ---------- 呼吸法（v1.3）：依練習目的分類，每個分類與每個呼吸法都可以獨立收合；注意事項一直顯示 ---------- */
+  const BR_COLOR = { in: 'in', hi: 'hold', ex: 'ex', ho: 'hold' };
+  /* 呼吸比例的視覺區塊：寬度依秒數等比例；文字一定同時寫出（不只靠顏色） */
+  function ratioBar(r) {
+    const tot = r.reduce((a, x) => a + x[1], 0);
+    return '<div class="rb" role="img" aria-label="呼吸比例：' + esc(r.map(x => BREATH_PART[x[0]] + ' ' + x[1]).join('、')) + '">' +
+      r.map(x => '<span class="rb-seg rb-' + BR_COLOR[x[0]] + '" style="flex-grow:' + x[1] + '"><b>' + esc(BREATH_PART[x[0]]) + '</b> ' + x[1] + '</span>').join('') +
+      '</div><div class="rb-note">每輪約 ' + tot + ' 秒' + (tot ? '，1 分鐘約 ' + Math.floor(60 / tot * 10) / 10 + ' 輪' : '') + '</div>';
+  }
+  const ratioTxt = r => r.map(x => BREATH_PART[x[0]].replace(/（.*）/, '') + ' ' + x[1]).join('・');
+  const refTag = refs => refs && refs.length ? '<span class="br-ref">（參考：' + refs.map(id => esc(REFS[id].t.split('.')[0].split(',')[0].replace(/ et al$/, '') + (REFS[id].t.match(/(19|20)\d\d/) || [''])[0])).join('；') + '，見頁尾）</span>' : '';
+  const BR_MINS = [1, 2, 3, 5, 6, 10, 15];
+  function breathCard(p) {
+    const lvl = '<span class="br-lvl br-lvl-' + p.lvl + '">' + BREATH_LVL[p.lvl] + '</span>';
+    const sum = '<span class="br-sum"><span class="br-nm">' + esc(p.zh) + '</span><span class="sk">' + esc(p.sk) + '</span></span>' + lvl;
+    const list = (t, arr) => arr.length ? '<h4>' + t + '</h4><ul class="ben">' + arr.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '';
+    const body =
+      '<div class="caution">' + esc(p.cau) + '</div>' +
+      (p.info ? '<p class="br-info">' + esc(p.info) + '</p>' : '') +
+      (p.ratio ? '<h4>呼吸比例</h4>' + ratioBar(p.ratio) : '') + (p.ratioNote ? '<p class="br-rn">' + esc(p.ratioNote) + '（比例與時間是教學上的建議，不是唯一正確的方式）</p>' : '') +
+      '<h4>' + (p.add ? '練習方法' : '內容介紹') + '</h4><ol>' + p.how.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol>' +
+      p.vars.map((v, vi) => fold('brv:' + p.id + ':' + vi, '變化：' + esc(v.t), (v.ratio ? ratioBar(v.ratio) : '') + '<ul class="ben">' + v.how.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>', false, 'br-var')).join('') +
+      list('傳統說法', p.trad) + list('練習感受', p.feel) +
+      (p.sci.length ? '<h4>科學研究</h4><ul class="ben">' + p.sci.map(x => '<li>' + esc(x.t) + refTag(x.refs) + '</li>').join('') + '</ul>' : '') +
+      (p.add ? '<div class="ch-act br-add"><label class="br-min">練習時間 <select class="field" data-brmin="' + p.id + '" aria-label="' + esc(p.zh) + '的練習時間">' +
+        [...new Set(BR_MINS.concat(p.min))].sort((a, b) => a - b).map(m => '<option value="' + m + '"' + (m === p.min ? ' selected' : '') + '>' + m + ' 分鐘</option>').join('') +
+        '</select></label><button class="btn" type="button" data-pran="' + p.id + '">＋ 加入我的序列</button></div>'
+        : '<p class="br-info">這是知識介紹，沒有「加入我的序列」。</p>');
+    return '<article class="brc" data-br="' + p.id + '">' + fold('br:' + p.id, sum, body, false, 'br-item') + '</article>';
+  }
   function renderBreath() {
     $('#chantList').innerHTML = CHANTS.map(c => chantHTML(c)).join('');
-    $('#brTags').innerHTML = '<button class="chip" type="button" data-btag="" aria-pressed="true">全部</button>' +
-      Object.keys(BREATH_TAGS).map(k => '<button class="chip" type="button" data-btag="' + k + '" aria-pressed="false">' + BREATH_TAGS[k] + '</button>').join('') +
-      '<span class="br-div" aria-hidden="true"></span>' +
-      ['open', 'close'].map(k => '<button class="chip" type="button" data-btag="w:' + k + '" aria-pressed="false">適合' + BREATH_WHEN[k] + '</button>').join('');
-    $('#brList').innerHTML = PRANAYAMA.map(p =>
-      '<article class="brc" data-tags="' + p.tags.join(' ') + '" data-when="' + p.when + '">' +
-      '<header><div><h3>' + esc(p.zh) + '</h3><div class="sk">' + esc(p.sk) + '</div></div>' +
-      '<div class="brc-tags">' + p.tags.map(t => '<span class="pill">' + BREATH_TAGS[t] + '</span>').join('') + '</div></header>' +
-      '<div class="brc-rh"><b>節奏</b>' + esc(p.rhythm) + '<span class="brc-when">建議時機：' + BREATH_WHEN[p.when] + '・約 ' + p.min + ' 分鐘</span></div>' +
-      fold('br:' + p.id, '做法與益處',
-        '<h4>做法</h4><ol>' + p.how.map(s => '<li>' + esc(s) + '</li>').join('') + '</ol>' +
-        '<h4>益處</h4><ul class="ben">' + p.ben.map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>', false, 'br-fold') +
-      '<div class="caution">' + esc(p.cau) + '</div>' +
-      '<div class="ch-act"><button class="btn" type="button" data-pran="' + p.id + '">＋ 加入我的序列</button></div></article>').join('');
-    applyBrFilter();
+    const order = { beg: 0, mid: 1, adv: 2 };
+    $('#brList').innerHTML = BREATH_GROUPS.map((g, gi) => {
+      const items = PRANAYAMA.filter(p => p.grp === g.k).sort((a, b) => order[a.lvl] - order[b.lvl]);
+      return fold('brg:' + g.k, '<span class="br-gt">' + esc(g.t) + '</span><span class="br-gc">' + items.length + ' 項</span>',
+        '<p class="br-gd">' + esc(g.d) + '</p>' + items.map(breathCard).join(''), gi === 0, 'br-grp');
+    }).join('');
   }
-  function applyBrFilter() {
-    let n = 0;
-    document.querySelectorAll('#brList .brc').forEach(c => {
-      const f = brFilt.tag;
-      const ok = !f || (f.indexOf('w:') === 0 ? (c.dataset.when === f.slice(2) || c.dataset.when === 'any') : c.dataset.tags.split(' ').includes(f));
-      c.hidden = !ok; if (ok) n++;
-    });
-    $('#brEmpty').hidden = n > 0;
-  }
-  $('#brTags').addEventListener('click', e => {
-    const b = e.target.closest('[data-btag]'); if (!b) return;
-    brFilt.tag = b.dataset.btag;
-    document.querySelectorAll('#brTags .chip').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
-    applyBrFilter();
-  });
   $('#v-breath').addEventListener('click', e => {
     const c = e.target.closest('[data-chant]');
     if (c) { const ch = CHANT[c.dataset.chant]; addToSeq('sukhasana', c.dataset.mod || (ch.when === 'open' ? 'open' : 'rest'), { br: 4, note: ch.zh + '・' + ch.sk }); return; }
     const p = e.target.closest('[data-pran]');
-    if (p) { const pr = PRANAYAMA.find(x => x.id === p.dataset.pran); addToSeq('sukhasana', pr.when === 'close' ? 'rest' : 'open', { br: pr.br, note: (pr.zh + '・' + pr.rhythm).slice(0, 60) }); }
+    if (p) {
+      /* 以使用者選的「練習總時間」為準（存成秒數），不依每息秒數換算呼吸次數；
+         固定比例的呼吸法在備註寫出每輪秒數與大約輪數，避免把時間誤認為實際輪數 */
+      const pr = PRANAYAMA.find(x => x.id === p.dataset.pran); if (!pr || !pr.add) return;
+      const sel = $('#brList [data-brmin="' + pr.id + '"]'), mins = clampInt(sel ? sel.value : pr.min, 1, 15, pr.min || 3);
+      const sec = mins * 60;
+      const cyc = pr.ratio ? pr.ratio.reduce((a, x) => a + x[1], 0) : 0;
+      const cue = (pr.ratio ? ratioTxt(pr.ratio) + '（每輪 ' + cyc + ' 秒，' + mins + ' 分鐘約 ' + Math.floor(sec / cyc) + ' 輪）' : (pr.ratioNote || '')) + '。' + BREATH_LVL[pr.lvl] + '。';
+      addCustomToSeq({ n: pr.zh, src: 'breath', cue, sec }, { mod: pr.when === 'close' ? 'rest' : 'open' });
+    }
   });
 
   /* ---------- builder ---------- */
@@ -3244,7 +3647,7 @@ function createCloudSync(o) {
     fillSelects();
     d = d || {};
     const q = cur();
-    let src = { n: d.name || '' };
+    let src = { n: d.name || '', cat: own(CUSTOM_CATS, d.cat) ? d.cat : '' };   /* 只在開啟表單時帶入預設值 */
     if (mode === 'item') { const it = q.items[d.i]; if (!isC(it)) return; src = Object.assign({}, it.c, { sec: it.sec, br: it.br }); }
     if (mode === 'lib') { const en = (store.custom || []).find(x => x.id === d.id); if (!en) return; src = en; }
     if (mode === 'peak' && (q.peaks || []).length >= LIMITS.peaks) { toast('巔峰體式最多 ' + LIMITS.peaks + ' 個'); return; }
@@ -3339,7 +3742,7 @@ function createCloudSync(o) {
     '<button class="nm" type="button" data-open="' + p.id + '"><strong>' + esc(p.zh) + '</strong><span class="sk">' + esc(p.sk) + '</span></button>' +
     '<button class="add" type="button" data-add="' + p.id + '" aria-label="加入' + esc(p.zh) + '">＋</button></div>';
   const libTimeTxt = e => e.sec ? e.sec + ' 秒' : e.br ? e.br + ' 息' : '';
-  const libCRow = e => '<div class="lib-row lib-c" data-cid="' + esc(e.id) + '"><span class="mini c-ic" aria-hidden="true">' + IC_CUSTOM + '</span>' +
+  const libCRow = e => '<div class="lib-row lib-c" data-cid="' + esc(e.id) + '">' + cIcon(e) +
     '<div class="nm"><strong>' + esc(e.n) + '<span class="c-tag">我的</span></strong><span class="sk">' + esc([e.cat ? CUSTOM_CATS[e.cat] : '', libTimeTxt(e)].filter(Boolean).join('・') || '常用自訂體式') + '</span></div>' +
     '<span class="c-acts"><button class="ib" type="button" data-cledit="' + esc(e.id) + '" aria-label="編輯常用體式「' + esc(e.n) + '」">✎</button>' +
     '<button class="ib" type="button" data-cldel="' + esc(e.id) + '" aria-label="從常用體式庫刪除「' + esc(e.n) + '」">✕</button>' +
@@ -3383,7 +3786,7 @@ function createCloudSync(o) {
     const b = e.target.closest('[data-libmore]');
     if (b) { libShown = b.dataset.libmore === 'more' ? libShown + LIB_PAGE : LIB_PAGE; renderLib(); const nb = $('#libList [data-libmore]'); if (nb) nb.focus(); return; }
     const nw = e.target.closest('[data-cpnew]');
-    if (nw) { openCustomForm('add', { name: nw.dataset.cpnew }); return; }
+    if (nw) { const lc = $('#lcat').value; openCustomForm('add', { name: nw.dataset.cpnew, cat: own(CATS, lc) ? lc : '' }); return; }   /* 「全部」「我的常用體式」：不指定類型 */
     const ca = e.target.closest('[data-cladd]');
     if (ca) { const en = (store.custom || []).find(x => x.id === ca.dataset.cladd); if (en) addCustomToSeq(en); return; }
     const ced = e.target.closest('[data-cledit]');
@@ -3444,13 +3847,19 @@ function createCloudSync(o) {
     items.forEach((it, i) => { const last = out[out.length - 1]; if (last && last.mod === it.mod) last.idx.push(i); else out.push({ mod: it.mod, idx: [i] }); });
     return out;
   }
-  const IC_CUSTOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v7M8 10l4-1 4 1M9 21l3-7 3 7"/></svg>';
+  /* 自訂體式一律用品牌狗掌圖示（和頁尾 .bf-logo 同一個圖形）：只表示「這是你自己建立的體式」，不代表有解剖資料 */
+  const IC_PAW = '<svg class="paw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 12.6c-2.9 0-5.9 3-5.9 5.6 0 1.8 1.3 2.8 2.9 2.8 1.2 0 2-.7 3-.7s1.8.7 3 .7c1.6 0 2.9-1 2.9-2.8 0-2.6-3-5.6-5.9-5.6z"/><ellipse cx="4.9" cy="10.4" rx="1.75" ry="2.25" transform="rotate(-24 4.9 10.4)"/><ellipse cx="9" cy="5.6" rx="1.9" ry="2.45" transform="rotate(-8 9 5.6)"/><ellipse cx="15" cy="5.6" rx="1.9" ry="2.45" transform="rotate(8 15 5.6)"/><ellipse cx="19.1" cy="10.4" rx="1.75" ry="2.25" transform="rotate(24 19.1 10.4)"/></svg>';
+  /* 從「呼吸・唱誦」加入的呼吸法不是使用者自建的體式：用簡單的呼吸波紋圖示 */
+  const IC_BREATH = '<svg class="brw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0"/></svg>';
+  const cIcon = c => (c && c.src === 'breath')
+    ? '<span class="mini c-ic c-br" aria-hidden="true">' + IC_BREATH + '</span>'
+    : '<span class="mini c-ic c-paw" aria-hidden="true" title="自訂體式">' + IC_PAW + '</span>';
   /* 序列中的自訂體式：簡單圖示、名稱、口令摘要、時間；可以編輯這一個（不影響常用體式庫和其他序列） */
   function customRow(q, it, i) {
     const isPeak = (q.peaks || []).some(p => typeof p === 'object' && p.c === it.c.n);
     return '<div class="my my-c' + (isPeak ? ' peak' : '') + '" draggable="true" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
-      '<span class="mini c-ic" aria-hidden="true">' + IC_CUSTOM + '</span>' +
-      '<div class="nm"><strong>' + (isPeak ? '<span class="pk">巔峰</span>' : '') + esc(it.c.n) + '<span class="c-tag">自訂</span></strong><span>' + esc(it.c.cue || (it.c.cat ? CUSTOM_CATS[it.c.cat] : '自訂體式')) + '</span></div>' +
+      cIcon(it.c) +
+      '<div class="nm"><strong>' + (isPeak ? '<span class="pk">巔峰</span>' : '') + esc(it.c.n) + '<span class="c-tag">' + (it.c.src === 'breath' ? '呼吸法' : '自訂') + '</span></strong><span>' + esc(it.c.cue || (it.c.cat ? CUSTOM_CATS[it.c.cat] : '自訂體式')) + '</span></div>' +
       '<div class="ctrl"><span class="c-time">' + customTime(it) + '</span>' +
       '<button class="ib" type="button" data-cedit="' + i + '" aria-label="編輯自訂體式「' + esc(it.c.n) + '」">✎</button>' +
       '<span class="brs"><button type="button" data-rp="-1" data-i="' + i + '" aria-label="減少重複次數">−</button><span>×' + (Number(it.reps) || 1) + '</span><button type="button" data-rp="1" data-i="' + i + '" aria-label="增加重複次數">＋</button></span>' +
@@ -3566,6 +3975,10 @@ function createCloudSync(o) {
     const q = cur();
     $('#emptyHint').hidden = !(q && !q.example && !q.items.length);
   }
+  /* 手機：序列在前、體式庫在後，用按鈕在兩者之間移動 */
+  $('#openLib').addEventListener('click', () => { const p = $('#libPanel'); p.scrollIntoView({ block: 'start' }); });
+  $('#toSeq').addEventListener('click', () => $('#seqPanel').scrollIntoView({ block: 'start' }));
+  $('#toEx').addEventListener('click', () => { const d = $('#exPanel'); d.open = true; d.scrollIntoView({ block: 'center' }); });
   $('#exPanel').addEventListener('click', e => {
     const b = e.target.closest('[data-ex]'); if (!b) return;
     const x = PUBLIC_EXAMPLES.find(t => t.id === b.dataset.ex); if (!x) return;
@@ -3675,11 +4088,11 @@ function createCloudSync(o) {
     const inSeq = new Set(q.items.map(it => it.id));
     const byMod = {};
     cands.filter(c => !inSeq.has(c.id)).slice(0, 14).forEach(c => { (byMod[c.mod] = byMod[c.mod] || []).push(c); });
-    $('#peakBox').innerHTML =
-      '<div class="pk-head"><h3>巔峰體式</h3><span class="pk-sub">一堂課選 2–3 個希望學生完成的體式，其他動作都用來準備它們</span></div>' +
+    const pkBody =
+      '<p class="pk-sub pk-intro">一堂課選 2–3 個希望學生完成的體式，其他動作都用來準備它們</p>' +
       '<div class="pk-row">' + peaks.map(p => typeof p === 'string'
         ? '<span class="pk-chip"><span class="mini">' + fig(p, 'mini') + '</span><button type="button" class="pk-nm" data-open="' + p + '">' + esc(POSE[p].zh) + '</button><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(POSE[p].zh) + '">✕</button></span>'
-        : '<span class="pk-chip pk-c"><span class="mini c-ic" aria-hidden="true">' + IC_CUSTOM + '</span><span class="pk-nm">' + esc(p.c) + '<span class="c-tag">自訂</span>' + (p.ref ? '<span class="pk-ref">參考：' + esc(POSE[p.ref].zh) + '</span>' : '') + '</span><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(p.c) + '">✕</button></span>').join('') +
+        : '<span class="pk-chip pk-c">' + cIcon(null) + '<span class="pk-nm">' + esc(p.c) + '<span class="c-tag">自訂</span>' + (p.ref ? '<span class="pk-ref">參考：' + esc(POSE[p.ref].zh) + '</span>' : '') + '</span><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(p.c) + '">✕</button></span>').join('') +
       '</div>' + (peaks.length < LIMITS.peaks ? '<div class="pk-pick"><input id="peakQ" class="field search" type="search" placeholder="搜尋巔峰體式中文或梵文名稱" aria-label="搜尋巔峰體式（可以選所有內建體式）" autocomplete="off">' +
         '<div class="pk-opts" id="peakOpts" aria-live="polite">' + peakOptsHTML('', peaks) + '</div></div>' : '') +
       (noRef.length ? '<p class="pk-sub pk-note">' + noRef.map(p => '「' + esc(p.c) + '」').join('') + '是自訂巔峰體式、沒有選擇參考體式，網站不提供它的肌肉分析與準備動作，請自行編排。</p>' : '') +
@@ -3692,6 +4105,8 @@ function createCloudSync(o) {
           : '<p class="pk-sub" style="margin:4px 0 0">建議的準備動作都已經在序列裡了。</p>') + '</div>' +
         '<div class="pk-act"><button class="btn primary" type="button" id="draftBtn">依巔峰體式排出新序列</button><span class="pk-sub">會另存成新序列，不會改動目前這份</span></div>'
         : '');
+    /* 整個巔峰體式區塊可以收合（只影響顯示，記在記憶體，切換頁籤時保留）；收合時仍顯示目前的巔峰體式 */
+    $('#peakBox').innerHTML = fold('peak:box', '<span class="pk-sumt">巔峰體式</span><span class="pk-sumv">' + (peaks.length ? esc(peaks.map(peakName).join('・')) : '尚未選擇巔峰體式') + '</span>', pkBody, true, 'pk-fold');
   }
   $('#peakBox').addEventListener('input', e => {
     if (e.target.id !== 'peakQ') return;
@@ -3771,7 +4186,7 @@ function createCloudSync(o) {
     (allPeaks || []).filter(p => typeof p === 'object' && !allItems.some(it => isC(it) && it.c.n === p.c)).forEach(p => w.push('自訂巔峰體式「' + p.c + '」還沒有放進序列。'));
     const total = allItems.reduce((a, it) => a + itemDur(it), 0);
     const head = (allItems.length ? '<li class="ok">共 ' + allItems.length + ' 個體式，' + fmtMin(total) + '（每息 ' + breathSec() + ' 秒）</li>' : '') +
-      (nC ? '<li class="ok">序列分析只涵蓋有內建解剖資料的體式；' + nC + ' 個自訂體式不列入肌肉分析與編排提示（時間有計入）。</li>' : '');
+      (nC ? '<li class="ok">序列分析只涵蓋有內建解剖資料的體式；' + nC + ' 個自訂體式或呼吸法不列入肌肉分析與編排提示（時間有計入）。</li>' : '');
     $('#warns').innerHTML = head + ([...new Set(w)].slice(0, 8).map(x => '<li>' + esc(x) + '</li>').join('') || (allItems.length ? '<li class="ok">序列結構看起來很平衡。</li>' : '<li class="ok">加入體式後，這裡會提示編排上要注意的地方。</li>'));
     const load = {};
     for (const it of items) { const p = POSE[it.id]; for (const k in p.roles) { load[k] = load[k] || { s: 0, c: 0 }; load[k][p.roles[k] === 's' ? 's' : 'c'] += it.br * (it.reps || 1); } }
