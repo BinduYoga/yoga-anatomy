@@ -41,7 +41,7 @@ a { color: var(--accent); overflow-wrap: anywhere; }
     <h2>目前的運作方式</h2>
 
     <h3>你的序列存在哪裡</h3>
-    <p>序列、體式、呼吸數、巔峰體式、備註和少量設定（例如每息秒數），都存在你瀏覽器的本機儲存空間（localStorage）。資料只在<strong>這台裝置、這個瀏覽器、這個網址</strong>（https://binduyoga.github.io）內有效。</p>
+    <p>序列、體式、呼吸數、巔峰體式、備註、你自己新增的<strong>自訂體式</strong>（名稱、時間、教學口令與備註）和少量設定（例如每息秒數），都存在你瀏覽器的本機儲存空間（localStorage），也會包含在你下載的備份檔裡。自訂體式不會加入公開的體式圖譜，也不會上傳到任何伺服器。資料只在<strong>這台裝置、這個瀏覽器、這個網址</strong>（https://binduyoga.github.io）內有效。</p>
 
     <h3>公開範例和「我的序列」分開</h3>
     <ul>
@@ -62,6 +62,7 @@ a { color: var(--accent); overflow-wrap: anywhere; }
       <li>序列不會傳送到 GitHub、Supabase、Google 或任何第三方服務，也不會放進網址。</li>
       <li>網站的安全設定（Content Security Policy）只允許連線到網站本身，不載入第三方程式、字型或追蹤程式。</li>
       <li>連結到其他網站時不會傳送來源網址（Referrer Policy：no-referrer）。</li>
+      <li>「參考資料」連結到 NCCIH、PubMed 等外部網站，只有你點開時才會連線，之後適用該網站自己的隱私權政策。</li>
     </ul>
   </section>
 
@@ -96,7 +97,7 @@ a { color: var(--accent); overflow-wrap: anywhere; }
   <section>
     <h2>建議：加入主畫面＋定期備份</h2>
     <h3>定期下載 JSON 備份</h3>
-    <p>在「我的序列 → 匯出／匯入序列（JSON）」按「<strong>下載全部序列備份</strong>」，會下載一個 JSON 檔，裡面是你全部的序列。換裝置或資料遺失時，用「從備份檔匯入」就能還原。建議每次大幅修改後、或至少每個月備份一次，並存到你自己的雲端硬碟。</p>
+    <p>在「我的序列 → 匯出／匯入序列（JSON）」按「<strong>下載全部序列備份</strong>」，會下載一個 JSON 檔，裡面是你全部的序列，以及每息秒數等少量偏好設定。如果畫面上方出現「儲存失敗」的提醒，代表瀏覽器沒有存下最新的修改，請立刻用提醒旁的按鈕下載備份。換裝置或資料遺失時，用「從備份檔匯入」就能還原。建議每次大幅修改後、或至少每個月備份一次，並存到你自己的雲端硬碟。</p>
     <h3>加入手機主畫面</h3>
     <ul>
       <li>iPhone／iPad：用 Safari 打開本網站 → 分享按鈕 → 「加入主畫面」。</li>

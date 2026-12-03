@@ -259,12 +259,12 @@ function P(id, sk, zh, en, cat, ang, s, c, t, ben, cau, br) {
 P('surya-a', 'Surya Namaskara A', '拜日式 A', 'Sun Salutation A', 'sun',
   { t1: 45, t2: 42, hd: 35, a1: 40, a2: 40, ah: 90, l1: -36, l2: -36, lf: 65 },
   'ham calf lat pec rect', 'tri delt quad erec serr', 'obl',
-  '9 個 vinyasa 把呼吸和動作串在一起，讓全身暖起來|提高心率和體溫，為後面的體式做準備|建立呼吸、凝視（Drishti）和收束（Bandha）的節奏',
+  '一個動作配合一次呼吸，把呼吸和動作串在一起，讓全身暖起來|連續動作讓身體暖起來，為後面的體式做準備|建立呼吸、凝視（Drishti）和收束（Bandha）的節奏',
   '照自己的呼吸長度做，不要憋氣；手腕不適可先屈膝', 13);
 P('surya-b', 'Surya Namaskara B', '拜日式 B', 'Sun Salutation B', 'sun',
   { a1: 178, hd: 192, l1: 88, l2: 2, lf: 92, m1: -65, m2: -65, mf: 45 },
   'psoas ham calf lat pec', 'quad gmax tri delt erec', 'add obl',
-  '加入椅子式和戰士一式，進一步強化下肢|17 個 vinyasa，提升心肺耐力|反覆伸展髖屈肌，平衡久坐造成的緊繃',
+  '加入椅子式和戰士一式，進一步強化下肢|17 個連續動作，作為整堂課的暖身|反覆伸展髖屈肌，平衡久坐造成的緊繃',
   '戰士式前膝對齊腳尖；膝蓋不適時減少屈膝幅度', 21);
 P('vinyasa', 'Vinyasa', '串連（跳回・跳過）', 'Half Vinyasa', 'sun',
   { t1: 88, t2: 90, hd: 95, a1: -88, a2: 2, ah: 90, l1: -78, l2: -78, lf: -15 },
@@ -279,12 +279,12 @@ P('samasthiti', 'Samasthitih', '站立山式', 'Equal Standing', 'stand',
 P('urdhva-hastasana', 'Urdhva Hastasana', '上舉手臂式', 'Upward Salute', 'sun',
   { a1: 178, hd: 192 },
   'lat pec rect', 'delt trap tri', 'erec quad',
-  '伸展體側和背闊肌，打開肩關節|抬高胸廓，幫助深吸氣|喚醒全身，提振精神',
+  '伸展體側和背闊肌，打開肩關節|抬高胸廓，幫助深吸氣',
   '肩膀夾擠或受傷時，雙手可以打開與肩同寬', 1);
 P('uttanasana', 'Uttanasana', '站立前彎', 'Standing Forward Bend', 'fold',
   { t1: 22, t2: 2, hd: -8, a1: -26, l1: 3, a2: 70, ah: 90 },
   'ham calf erec gmax', 'quad psoas', 'tib',
-  '深度伸展膕旁肌和小腿後側|放鬆頸部和背部的緊張|頭低於心臟，讓神經系統平靜下來',
+  '深度伸展膕旁肌和小腿後側|放鬆頸部和背部的緊張|頭低於心臟；傳統上用來讓心情平靜',
   '腰椎間盤突出時屈膝，背部保持延長', 1);
 P('ardha-uttanasana', 'Ardha Uttanasana', '半站立前彎', 'Half Forward Bend', 'fold',
   { t1: 88, t2: 94, hd: 112, a1: 2, l1: 3 },
@@ -299,34 +299,34 @@ P('chaturanga', 'Chaturanga Dandasana', '四柱支撐', 'Four-Limbed Staff', 'ar
 P('urdhva-mukha', 'Urdhva Mukha Svanasana', '上犬式', 'Upward-Facing Dog', 'back',
   { t1: 118, t2: 150, hd: 168, a1: 4, a2: 4, ah: 90, l1: -82, l2: -82, lf: -25 },
   'rect psoas pec quad', 'erec tri gmax trap', 'delt serr',
-  '伸展胸腔、腹部和髖屈肌|強化背部和手臂，改善駝背|擴張胸廓，提升呼吸容量',
+  '伸展胸腔、腹部和髖屈肌|強化背部和手臂，改善駝背|擴張胸廓、打開胸口',
   '下背不適時收緊臀部和腹部；肩膀遠離耳朵', 1);
 P('adho-mukha', 'Adho Mukha Svanasana', '下犬式', 'Downward-Facing Dog', 'inv',
   { t1: 45, t2: 42, hd: 35, a1: 40, a2: 40, ah: 90, l1: -36, l2: -36, lf: 65 },
   'ham calf lat erec', 'delt tri quad serr', 'rect fore',
-  '同時伸展整條身體後側鏈|強化肩膀、手臂和手腕|輕度倒轉，幫助血液回流、安定心神',
+  '同時伸展整條身體後側鏈|強化肩膀、手臂和手腕|頭低於心臟的輕度倒轉姿勢',
   '高血壓或青光眼時不要停留太久；手腕痛時把重量分散到整個手掌', 5);
 
 /* ---------- 站立體式 ---------- */
 P('padangusthasana', 'Padangusthasana', '手抓大腳趾前彎', 'Big Toe Pose', 'fold',
   { t1: 16, t2: -4, hd: -12, a1: -30, a2: 70, l1: 3, ah: 90 },
   'ham calf erec gmax', 'bic quad psoas', 'fore',
-  '伸展大腿後側、小腿和整條背部|拉手的動作帶出更深的髖屈曲|安定心神，消除疲勞',
+  '伸展大腿後側、小腿和整條背部|拉手的動作帶出更深的髖屈曲',
   '腰背不適時屈膝；不要硬拉造成駝背');
 P('padahastasana', 'Padahastasana', '手墊腳下前彎', 'Hand Under Foot', 'fold',
   { t1: 8, t2: -14, hd: -20, a1: -66, a2: 12, ah: 90, l1: 3 },
   'ham calf erec fore', 'quad bic', 'tib',
-  '比手抓腳趾更深地伸展身體後側|伸展手腕屈肌|刺激消化，緩解腹脹',
+  '比手抓腳趾更深地伸展身體後側|伸展手腕屈肌|傳統上認為能刺激消化（尚未經充分研究證實）',
   '腕關節不適時改回手抓腳趾');
 P('utthita-trikonasana', 'Utthita Trikonasana', '三角式', 'Extended Triangle', 'stand',
   { v: 'f', t1: 108, t2: 104, hd: 112, a1: -2, b1: 182, l1: 32, l2: 32, lf: 120, m1: -32, m2: -32, mf: 60 },
   'ham add obl lat', 'quad delt', 'gmed erec obl',
-  '伸展大腿後側、內收肌和體側|強化腿部和核心側面的穩定|打開胸腔和肩膀，改善呼吸',
+  '伸展大腿後側、內收肌和體側|強化腿部和核心側面的穩定|打開胸腔和肩膀',
   '頸部不適時看前方或地面；前腿膝蓋不要過伸');
 P('parivrtta-trikonasana', 'Parivrtta Trikonasana', '扭轉三角式', 'Revolved Triangle', 'twist',
   { v: 'f', t1: 100, t2: 96, hd: 100, a1: 2, b1: 180, l1: 25, l2: 25, lf: 115, m1: -25, m2: -25, mf: 60 },
   'ham gmed obl erec', 'obl quad', 'add delt',
-  '扭轉脊椎，增加胸椎的活動度|伸展大腿後側和臀部外側|按摩腹部器官，幫助消化',
+  '扭轉脊椎，增加胸椎的活動度|伸展大腿後側和臀部外側|傳統上認為能刺激消化（尚未經充分研究證實）',
   '下背或骶髂關節不適時縮小步距，扭轉從胸椎開始');
 P('utthita-parsvakonasana', 'Utthita Parsvakonasana', '側角伸展式', 'Extended Side Angle', 'stand',
   { v: 'f', t1: 116, t2: 122, hd: 130, a1: 2, b1: 128, l1: 90, l2: 0, lf: 90, m1: -67, m2: -67, mf: 30 },
@@ -336,7 +336,7 @@ P('utthita-parsvakonasana', 'Utthita Parsvakonasana', '側角伸展式', 'Extend
 P('parivrtta-parsvakonasana', 'Parivrtta Parsvakonasana', '扭轉側角式', 'Revolved Side Angle', 'twist',
   { v: 'f', t1: 112, t2: 116, hd: 120, a1: 0, b1: 130, l1: 90, l2: 0, lf: 90, m1: -67, m2: -67, mf: 30 },
   'gmed obl erec psoas', 'obl quad gmax', 'add',
-  '深度扭轉，刺激腹部和消化系統|強化腿部，提升平衡感|伸展後腿的髖屈肌',
+  '深度扭轉胸椎與腰椎|強化腿部，提升平衡感|伸展後腿的髖屈肌',
   '平衡不穩時後膝可著地；不要用手臂硬扭');
 P('prasarita-padottanasana', 'Prasarita Padottanasana', '寬腿前彎', 'Wide-Legged Forward Bend', 'fold',
   { v: 'f', t1: 2, t2: -2, hd: -4, a1: -90, a2: -25, ah: 0, b1: 90, b2: 25, bh: 0, l1: 24, l2: 24, lf: 100, m1: -24, m2: -24, mf: 80 },
@@ -351,27 +351,27 @@ P('parsvottanasana', 'Parsvottanasana', '加強側伸展', 'Intense Side Stretch
 P('utthita-hasta-padangusthasana', 'Utthita Hasta Padangusthasana', '手抓腳趾單腿站立', 'Extended Hand-to-Big-Toe', 'stand',
   { a1: 84, a2: 88, b1: -35, b2: 55, l1: 90, l2: 90, lf: 170, m1: 0, m2: 0, mf: 90 },
   'ham calf add', 'psoas quad rect', 'gmed calf tib',
-  '強化支撐腿和腳踝，大幅提升平衡感|伸展抬起腿的大腿後側|訓練專注力，穩定凝視點',
+  '強化支撐腿和腳踝，大幅提升平衡感|伸展抬起腿的大腿後側|練習穩定凝視點（drishti）與單腳平衡',
   '抬腿那側的膝蓋可以微彎，或用瑜伽繩輔助');
 P('ardha-baddha-padmottanasana', 'Ardha Baddha Padmottanasana', '半蓮花站立前彎', 'Half-Bound Lotus Forward Bend', 'hip',
   { t1: 14, t2: -2, hd: -10, a1: 200, a2: 110, b1: -60, b2: 30, bh: 90, l1: 40, l2: 205, lf: 205, m1: 0, m2: 0, mf: 90 },
   'rot ham gmax pec delt', 'quad', 'gmed calf',
-  '打開髖關節外旋|伸展支撐腿的後側|蓮花腳跟壓在腹部，按摩消化器官',
+  '打開髖關節外旋|伸展支撐腿的後側|蓮花腳跟靠近下腹；傳統上認為能刺激消化（尚未經充分研究證實）',
   '膝蓋有任何刺痛就停止；髖外旋不足時不要硬做蓮花');
 P('utkatasana', 'Utkatasana', '椅子式', 'Chair', 'stand',
   { t1: 145, t2: 158, hd: 170, a1: 165, a2: 168, l1: 60, l2: -18, lf: 90 },
   'lat', 'quad gmax erec delt calf', 'rect add',
-  '強化大腿、臀部和小腿|鍛鍊背部伸展肌和肩膀的耐力|產生熱能，提升心肺耐力',
+  '強化大腿、臀部和小腿|鍛鍊背部伸展肌和肩膀的耐力|大腿與臀部持續用力，讓身體暖起來',
   '膝蓋不適時減少屈膝；保持下背自然弧度');
 P('virabhadrasana-a', 'Virabhadrasana A', '戰士一式', 'Warrior I', 'stand',
   { a1: 178, hd: 192, l1: 88, l2: 2, lf: 92, m1: -65, m2: -65, mf: 45 },
   'psoas quad lat calf', 'quad gmax delt erec', 'add obl',
-  '伸展後腿的髂腰肌和小腿|強化前腿的大腿和臀部|打開胸腔和肩膀，提升專注和耐力',
+  '伸展後腿的髂腰肌和小腿|強化前腿的大腿和臀部|打開胸腔和肩膀',
   '前膝對齊第二腳趾，不要內扣');
 P('virabhadrasana-b', 'Virabhadrasana B', '戰士二式', 'Warrior II', 'stand',
   { v: 'f', a1: 90, a2: 90, ah: 90, b1: -90, b2: -90, bh: -90, hd: 180, l1: 88, l2: 0, lf: 90, m1: -65, m2: -65, mf: 45 },
   'add psoas', 'quad gmax delt trap', 'gmed obl',
-  '強化大腿、臀部和肩膀的耐力|開展髖部和內收肌|培養穩定與專注',
+  '強化大腿、臀部和肩膀的耐力|開展髖部和內收肌|練習下盤的穩定',
   '肩膀放鬆遠離耳朵；前膝在腳踝正上方');
 
 /* ---------- 初級坐姿 ---------- */
@@ -383,7 +383,7 @@ P('dandasana', 'Dandasana', '手杖式', 'Staff', 'seat',
 P('paschimottanasana', 'Paschimottanasana', '坐姿前彎', 'Seated Forward Bend', 'fold',
   { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 85, l2: 85, lf: 175 },
   'ham calf erec gmax lat', 'psoas quad bic', 'rect',
-  '完整伸展身體後側，從腳跟到頭頂|安定神經系統，舒緩壓力|按摩腹部器官，促進消化',
+  '完整伸展身體後側，從腳跟到頭頂|傳統上用來讓身心安靜下來|傳統上認為能刺激消化（尚未經充分研究證實）',
   '腰椎間盤突出時保持背部平直，或微屈膝');
 P('purvottanasana', 'Purvottanasana', '反向棒式', 'Upward Plank', 'back',
   { t1: 241, t2: 245, hd: 300, a1: 0, a2: 0, ah: 90, l1: 61, l2: 61, lf: 50 },
@@ -393,7 +393,7 @@ P('purvottanasana', 'Purvottanasana', '反向棒式', 'Upward Plank', 'back',
 P('ardha-baddha-padma-paschimottanasana', 'Ardha Baddha Padma Paschimottanasana', '半蓮花坐姿前彎', 'Half-Bound Lotus Forward Bend', 'hip',
   { t1: 112, t2: 104, hd: 96, a1: -120, a2: 150, b1: 92, b2: 92, bh: 120, l1: 88, l2: -88, lf: -80, m1: 85, m2: 85, mf: 175 },
   'ham rot erec calf pec', 'psoas', 'rect',
-  '同時開展髖部外旋並伸展另一條腿|蓮花腳跟壓腹，刺激消化|背後綁手打開肩膀',
+  '同時開展髖部外旋並伸展另一條腿|蓮花腳跟靠近下腹；傳統上認為能刺激消化（尚未經充分研究證實）|背後綁手打開肩膀',
   '膝蓋有壓力就不要綁手，改用手抓腳');
 P('triang-mukhaikapada-paschimottanasana', 'Triang Mukhaikapada Paschimottanasana', '單腿跪伸展前彎', 'Three-Limbed Forward Bend', 'fold',
   { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 88, l2: -92, lf: -92, m1: 85, m2: 85, mf: 175 },
@@ -403,12 +403,12 @@ P('triang-mukhaikapada-paschimottanasana', 'Triang Mukhaikapada Paschimottanasan
 P('janu-sirsasana-a', 'Janu Sirsasana A', '頭碰膝前彎 A', 'Head-to-Knee A', 'fold',
   { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 78, l2: -92, lf: -60, m1: 82, m2: 82, mf: 175 },
   'ham erec add rot lat', 'psoas', 'obl',
-  '單側伸展大腿後側和下背|開展彎曲腿的髖部和內收肌|鎮定神經系統，舒緩焦慮',
+  '單側伸展大腿後側和下背|開展彎曲腿的髖部和內收肌|傳統上用來讓身心安靜下來',
   '彎曲腿的膝蓋不要懸空太高，可在下方墊支撐');
 P('janu-sirsasana-b', 'Janu Sirsasana B', '頭碰膝前彎 B（坐腳跟）', 'Head-to-Knee B', 'fold',
   { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 78, l2: -96, lf: -15, m1: 82, m2: 82, mf: 175 },
   'ham erec add rot', 'psoas', 'obl',
-  '會陰坐在腳跟上，啟動根鎖（Mula Bandha）|伸展大腿後側和背部|調理骨盆底和泌尿系統',
+  '會陰坐在腳跟上，啟動根鎖（Mula Bandha）|伸展大腿後側和背部',
   '腳踝不適時減少坐上去的重量');
 P('janu-sirsasana-c', 'Janu Sirsasana C', '頭碰膝前彎 C（腳趾著地）', 'Head-to-Knee C', 'fold',
   { t1: 112, t2: 104, hd: 96, a1: 92, a2: 92, ah: 120, l1: 78, l2: -120, lf: 0, m1: 82, m2: 82, mf: 175 },
@@ -418,22 +418,22 @@ P('janu-sirsasana-c', 'Janu Sirsasana C', '頭碰膝前彎 C（腳趾著地）',
 P('marichyasana-a', 'Marichyasana A', '聖哲馬里奇 A', 'Marichi A', 'fold',
   { t1: 112, t2: 104, hd: 96, a1: 10, a2: -90, b1: -70, b2: -140, l1: 140, l2: 2, lf: 92, m1: 82, m2: 82, mf: 175 },
   'ham gmax erec pec delt', 'psoas', 'add',
-  '伸展大腿後側和彎曲腿的臀部|綁手打開肩膀前側|按摩腹部，刺激消化',
+  '伸展大腿後側和彎曲腿的臀部|綁手打開肩膀前側|傳統上認為能刺激消化（尚未經充分研究證實）',
   '肩膀很緊時用瑜伽繩連接雙手');
 P('marichyasana-b', 'Marichyasana B', '聖哲馬里奇 B', 'Marichi B', 'hip',
   { t1: 112, t2: 104, hd: 96, a1: 20, a2: -130, b1: -70, b2: -140, l1: 140, l2: 2, lf: 92, m1: 88, m2: -88, mf: -80 },
   'rot gmax erec pec delt', 'psoas', 'add',
-  '結合半蓮花和前彎，深度開展髖部|蓮花腳跟壓腹，強化消化|綁手打開肩膀',
+  '結合半蓮花和前彎，深度開展髖部|蓮花腳跟靠近下腹；傳統上認為能刺激消化（尚未經充分研究證實）|綁手打開肩膀',
   '蓮花那側的膝蓋要有支撐，疼痛就停止');
 P('marichyasana-c', 'Marichyasana C', '聖哲馬里奇 C（扭轉）', 'Marichi C', 'twist',
   { a1: -40, a2: 90, b1: 70, b2: 200, l1: 140, l2: 2, lf: 92, m1: 90, m2: 90, mf: 175 },
   'obl erec gmax pec', 'obl erec', 'add rect',
-  '扭轉脊椎，維持椎間盤的活動|按摩腹部器官，幫助排毒和消化|打開胸口和肩膀',
+  '扭轉脊椎，維持椎間盤的活動|傳統上認為能刺激消化（尚未經充分研究證實）|打開胸口和肩膀',
   '先坐高延長脊椎再扭轉；不要用手臂撬');
 P('marichyasana-d', 'Marichyasana D', '聖哲馬里奇 D（蓮花扭轉）', 'Marichi D', 'twist',
   { a1: -40, a2: 90, b1: 70, b2: 200, l1: 140, l2: 2, lf: 92, m1: 88, m2: -88, mf: -80 },
   'obl erec rot gmax pec', 'obl', 'add rect',
-  '初級序列中最深的扭轉，結合髖外旋|強力按摩腹部器官|提升脊椎和髖部的整體活動度',
+  '初級序列中最深的扭轉，結合髖外旋|提升脊椎和髖部的整體活動度',
   '半蓮花不穩時先練 Marichyasana C');
 P('navasana', 'Navasana', '船式', 'Boat', 'core',
   { t1: 212, t2: 205, hd: 190, a1: 92, a2: 92, ah: 92, l1: 138, l2: 138, lf: 150 },
@@ -448,7 +448,7 @@ P('bhujapidasana', 'Bhujapidasana', '壓臂式', 'Shoulder-Pressing', 'arm',
 P('kurmasana', 'Kurmasana', '龜式', 'Tortoise', 'fold',
   { t1: 92, t2: 90, hd: 90, a1: -90, a2: -92, ah: -90, l1: 91, l2: 80, lf: 180 },
   'ham erec gmax add lat', 'quad psoas', 'rect',
-  '深度伸展背部和大腿後側|向內收攝感官（Pratyahara），安定心神|打開肩胛之間',
+  '深度伸展背部和大腿後側|傳統上視為收攝感官（pratyāhāra）的練習|打開肩胛之間',
   '腰背不適時不要強求胸口貼地');
 P('supta-kurmasana', 'Supta Kurmasana', '臥龜式', 'Sleeping Tortoise', 'hip',
   { t1: 95, t2: 92, hd: 92, a1: -100, a2: -170, l1: 120, l2: 60, lf: 60 },
@@ -458,22 +458,22 @@ P('supta-kurmasana', 'Supta Kurmasana', '臥龜式', 'Sleeping Tortoise', 'hip',
 P('garbha-pindasana', 'Garbha Pindasana', '胎兒式', 'Embryo in the Womb', 'hip',
   { t1: 205, t2: 180, hd: 150, a1: 100, a2: 172, l1: 140, l2: -50, lf: -50 },
   'rot add erec', 'rect psoas', 'obl',
-  '蓮花坐姿中按摩脊椎（前後滾 9 次）|強化腹部和核心控制|開展髖部，培養耐心',
+  '蓮花坐姿中沿著脊椎前後滾動（傳統做法滾 9 次）|強化腹部和核心控制|開展髖部，培養耐心',
   '沒有穩定的蓮花坐時不要穿手；在軟墊上滾動');
 P('kukkutasana', 'Kukkutasana', '公雞式', 'Rooster', 'arm',
   { t1: 175, t2: 175, hd: 175, a1: 2, a2: 2, ah: 90, l1: 125, l2: -50, lf: -50, seat: false },
   'rot', 'tri delt serr rect', 'fore psoas',
-  '強化手臂和手腕|蓮花加上雙手撐起，訓練核心收束|增強專注和平衡',
+  '強化手臂和手腕|蓮花加上雙手撐起，訓練核心收束|練習手臂支撐與平衡',
   '手腕受傷時避免');
 P('baddha-konasana', 'Baddha Konasana', '束角式', 'Bound Angle', 'hip',
   { t1: 120, t2: 110, hd: 100, a1: 80, a2: 20, ah: 90, l1: 84, l2: -92, lf: -60 },
   'add rot gmax erec', 'psoas', 'rect',
-  '伸展內收肌和腹股溝|促進骨盆區域的血液循環|有助月經和泌尿系統健康',
+  '伸展內收肌和腹股溝',
   '膝蓋不要用手往下壓；腹股溝受傷時不要做');
 P('upavistha-konasana', 'Upavistha Konasana', '坐角式', 'Wide-Angle Seated Forward Bend', 'fold',
   { t1: 95, t2: 92, hd: 90, a1: 92, a2: 92, ah: 120, l1: 85, l2: 85, lf: 180 },
   'add ham erec', 'psoas quad', 'rect',
-  '伸展內收肌和大腿後側|B 式在坐骨上平衡，強化核心|促進骨盆循環',
+  '伸展內收肌和大腿後側|B 式在坐骨上平衡，強化核心',
   '膝蓋骨朝上，避免腿往內轉造成膝蓋壓力');
 P('supta-konasana', 'Supta Konasana', '臥角式', 'Reclining Angle', 'inv',
   { t1: -14, t2: -8, hd: -92, a1: 88, a2: 88, ah: 90, l1: -58, l2: -58, lf: -30 },
@@ -493,7 +493,7 @@ P('ubhaya-padangusthasana', 'Ubhaya Padangusthasana', '雙手抓腳趾平衡', '
 P('urdhva-mukha-paschimottanasana', 'Urdhva Mukha Paschimottanasana', '上舉坐姿前彎', 'Upward-Facing Forward Bend', 'fold',
   { t1: 190, t2: 182, hd: 172, a1: 168, a2: 168, l1: 165, l2: 165, lf: 190 },
   'ham calf erec', 'psoas rect', 'obl',
-  '結合平衡和前彎|強化腹部，伸展身體後側|培養穩定和專注',
+  '結合平衡和前彎|強化腹部，伸展身體後側|練習在坐骨上保持平衡',
   '下背不適時屈膝');
 P('setu-bandhasana', 'Setu Bandhasana', '橋式（頭頂支撐）', 'Bridge (Crown Supported)', 'back',
   { t1: -55, t2: -55, hd: 0, a1: 120, a2: -120, l1: 50, l2: 20, lf: 100 },
@@ -505,7 +505,7 @@ P('setu-bandhasana', 'Setu Bandhasana', '橋式（頭頂支撐）', 'Bridge (Cro
 P('pasasana', 'Pasasana', '套索式', 'Noose', 'twist',
   { t1: 165, t2: 172, hd: 160, a1: 60, a2: -120, b1: -60, b2: 110, l1: 92, l2: -58, lf: 92, seat: false },
   'calf erec lat pec', 'obl quad', 'add tib',
-  '深蹲加扭轉，伸展小腿和腳踝|按摩腹部器官，促進消化|開啟中級序列的脊椎活動',
+  '深蹲加扭轉，伸展小腿和腳踝|傳統上認為能刺激消化（尚未經充分研究證實）|開啟中級序列的脊椎活動',
   '腳跟無法著地時在下方墊毯子');
 P('krounchasana', 'Krounchasana', '蒼鷺式', 'Heron', 'fold',
   { t1: 174, t2: 170, hd: 160, a1: 162, a2: 166, l1: 92, l2: -92, lf: -92, m1: 166, m2: 166, mf: 175 },
@@ -525,17 +525,17 @@ P('bhekasana', 'Bhekasana', '青蛙式', 'Frog', 'back',
 P('dhanurasana', 'Dhanurasana', '弓式', 'Bow', 'back',
   { t1: 100, t2: 118, hd: 125, a1: -127, a2: -127, ah: -127, l1: -125, l2: 140, lf: 150 },
   'quad psoas rect pec delt', 'erec gmax ham trap', 'add',
-  '同時伸展身體前側和強化背側|按摩腹部器官|打開胸腔，提升呼吸容量',
+  '同時伸展身體前側和強化背側|打開胸腔',
   '懷孕、腹部手術後避免');
 P('parsva-dhanurasana', 'Parsva Dhanurasana', '側弓式', 'Side Bow', 'back',
   { t1: 100, t2: 118, hd: 125, a1: -127, a2: -127, ah: -127, l1: -125, l2: 140, lf: 150 },
   'quad psoas rect pec obl', 'erec gmax ham', 'obl add',
-  '側滾維持弓形，強化核心整體控制|按摩腹部側面|左右各一次，平衡身體',
+  '側滾維持弓形，強化核心整體控制|左右各一次，平衡身體',
   '肩膀不穩時先熟練弓式');
 P('ustrasana', 'Ustrasana', '駱駝式', 'Camel', 'back',
   { t1: 205, t2: 252, hd: 305, a1: -15, a2: -15, ah: -15, l1: -15, l2: -90, lf: -90 },
   'rect psoas quad pec neck tib', 'erec gmax ham tri', 'add',
-  '深度伸展身體前側，從大腿到喉嚨|強化背部和臀部|打開胸腔，激勵精神',
+  '深度伸展身體前側，從大腿到喉嚨|強化背部和臀部|打開胸腔',
   '頸部不適時下巴微收；髖部保持在膝蓋正上方');
 P('laghu-vajrasana', 'Laghu Vajrasana', '小雷電式', 'Little Thunderbolt', 'back',
   { t1: 215, t2: 285, hd: 340, a1: -5, a2: -5, ah: -80, l1: 35, l2: -90, lf: -90 },
@@ -545,7 +545,7 @@ P('laghu-vajrasana', 'Laghu Vajrasana', '小雷電式', 'Little Thunderbolt', 'b
 P('kapotasana', 'Kapotasana', '鴿王式（跪姿）', 'Pigeon (Kneeling)', 'back',
   { t1: 218, t2: 300, hd: 355, a1: 10, a2: -80, ah: -90, l1: 15, l2: -90, lf: -90 },
   'rect psoas quad pec lat delt', 'erec gmax tri', 'add serr',
-  '中級序列的後彎高峰，打開整條身體前側|大幅增加胸椎和肩膀的活動度|刺激神經系統和內分泌',
+  '中級序列的後彎高峰，打開整條身體前側|大幅增加胸椎和肩膀的活動度',
   '需要老師指導；下背有壓迫感時退回');
 P('supta-vajrasana', 'Supta Vajrasana', '臥雷電式', 'Reclining Thunderbolt', 'back',
   { t1: 240, t2: 300, hd: 330, a1: -80, a2: 30, l1: 50, l2: -100, lf: -90, seat: false },
@@ -555,17 +555,17 @@ P('supta-vajrasana', 'Supta Vajrasana', '臥雷電式', 'Reclining Thunderbolt',
 P('bakasana', 'Bakasana', '鶴式', 'Crane', 'arm',
   { t1: 72, t2: 76, hd: 90, a1: 2, a2: 2, ah: 90, l1: 52, l2: -128, lf: -140, seat: false },
   'erec', 'tri serr rect delt fore add psoas', 'pec',
-  '強化手臂、手腕和核心|A 式從下犬跳入，B 式訓練跳躍控制|提升專注和勇氣',
+  '強化手臂、手腕和核心|A 式從下犬跳入，B 式訓練跳躍控制|練習手臂支撐與重心前移',
   '在前方放枕頭防止往前摔');
 P('bharadvajasana', 'Bharadvajasana', '巴拉瓦伽扭轉', "Bharadvaja's Twist", 'twist',
   { a1: -60, a2: 30, b1: 70, b2: 20, l1: 82, l2: -100, lf: -90, m1: 88, m2: -92, mf: -92 },
   'obl erec quad rot', 'obl', 'rect',
-  '溫和扭轉，緩解背部緊繃|伸展股四頭肌和髖部|後彎之後的中和',
+  '溫和扭轉脊椎|伸展股四頭肌和髖部|後彎之後的中和',
   '膝蓋不適時把半蓮花改成簡單盤腿');
 P('ardha-matsyendrasana', 'Ardha Matsyendrasana', '半魚王式', 'Half Lord of the Fishes', 'twist',
   { a1: -35, a2: 0, ah: 90, b1: 110, b2: 20, l1: 140, l2: 5, lf: 92, m1: 90, m2: -90, mf: -90 },
   'obl erec gmax rot', 'obl', 'add',
-  '扭轉脊椎，增加旋轉活動度|伸展臀部外側|刺激消化和排毒',
+  '扭轉脊椎，增加旋轉活動度|伸展臀部外側|傳統上認為能刺激消化（尚未經充分研究證實）',
   '保持坐骨著地，不要為了扭轉犧牲脊椎延長');
 P('eka-pada-sirsasana', 'Eka Pada Sirsasana', '單腿繞頭式', 'Foot-Behind-Head', 'hip',
   { t1: 168, t2: 165, hd: 170, a1: 60, a2: 150, ah: 170, l1: 185, l2: -95, lf: -80, m1: 90, m2: 90, mf: 175 },
@@ -580,7 +580,7 @@ P('dwi-pada-sirsasana', 'Dwi Pada Sirsasana', '雙腿繞頭式', 'Both Feet Behi
 P('yoganidrasana', 'Yoganidrasana', '瑜伽睡眠式', 'Yogic Sleep', 'hip',
   { t1: 270, t2: 270, hd: 265, a1: 120, a2: 200, l1: 246, l2: -60, lf: -15, seat: false },
   'ham gmax rot erec add', 'rect', 'neck',
-  '仰躺時深度開展髖部，背部有地面支撐|按摩腹部器官|安定心神',
+  '仰躺時深度開展髖部，背部有地面支撐',
   '頸部受傷時避免把雙腿壓在頭後');
 P('tittibhasana', 'Tittibhasana', '螢火蟲式', 'Firefly', 'arm',
   { t1: 110, t2: 105, hd: 100, a1: 2, a2: 2, ah: 90, l1: 100, l2: 100, lf: 160, seat: false },
@@ -590,7 +590,7 @@ P('tittibhasana', 'Tittibhasana', '螢火蟲式', 'Firefly', 'arm',
 P('pincha-mayurasana', 'Pincha Mayurasana', '前臂倒立', 'Forearm Balance', 'inv',
   { t1: -4, t2: 8, hd: -30, a1: 0, a2: -90, ah: -90, l1: 176, l2: 176, lf: 185, seat: false },
   'lat pec rect', 'delt trap tri serr erec', 'obl add',
-  '強化肩膀和上背|倒轉體式，增加大腦血流|培養平衡和信心',
+  '強化肩膀和上背|頭低於心臟的倒轉體式|培養平衡和信心',
   '靠牆練習；肩膀不穩或高血壓時避免');
 P('karandavasana', 'Karandavasana', '野鴨式', 'Duck', 'arm',
   { t1: -30, t2: -20, hd: -50, a1: 0, a2: -90, ah: -90, l1: -70, l2: 60, lf: 60, seat: false },
@@ -600,7 +600,7 @@ P('karandavasana', 'Karandavasana', '野鴨式', 'Duck', 'arm',
 P('mayurasana', 'Mayurasana', '孔雀式', 'Peacock', 'arm',
   { t1: 92, t2: 94, hd: 96, a1: -38, a2: 0, ah: -90, l1: -88, l2: -88, lf: -88, seat: false },
   'fore', 'rect erec gmax tri pec ham', 'delt serr',
-  '手肘壓在腹部，傳統上認為能強化消化（消化之火）|強化手臂、手腕和整條背側|鍛鍊全身水平平衡',
+  '手肘壓在腹部；傳統上認為能強化消化之火（尚未經充分研究證實）|強化手臂、手腕和整條背側|鍛鍊全身水平平衡',
   '懷孕、高血壓或腹部問題時避免');
 P('nakrasana', 'Nakrasana', '鱷魚式', 'Crocodile', 'arm',
   { t1: 88, t2: 90, hd: 95, a1: -88, a2: 2, ah: 90, l1: -88, l2: -89, lf: -5 },
@@ -662,7 +662,7 @@ P('bird-dog', 'Dandayamana Bharmanasana', '指針式', 'Bird Dog', 'core',
 P('uttana-shishosana', 'Uttana Shishosana', '延展小狗式（大貓）', 'Extended Puppy', 'rest',
   { t1: 50, t2: 66, hd: 60, a1: 98, a2: 98, ah: 98, l1: 0, l2: -90, lf: -90 },
   'lat pec delt erec', '', 'quad',
-  '深度伸展肩膀和背闊肌|打開胸椎，為後彎和倒立做準備|讓心跳緩和，可作為收尾放鬆',
+  '深度伸展肩膀和背闊肌|打開胸椎，為後彎和倒立做準備|可作為收尾的放鬆姿勢',
   '肩膀不適時雙手分開一點；可在胸口下墊枕頭');
 P('ashta-chandrasana', 'Ashta Chandrasana', '高弓步', 'High Lunge', 'stand',
   { t1: 176, t2: 180, hd: 186, a1: 176, a2: 178, l1: 86, l2: 2, lf: 92, m1: -65, m2: -65, mf: 20 },
@@ -672,7 +672,7 @@ P('ashta-chandrasana', 'Ashta Chandrasana', '高弓步', 'High Lunge', 'stand',
 P('parivrtta-ashta-chandrasana', 'Parivrtta Ashta Chandrasana', '高弓步扭轉', 'Revolved High Lunge', 'twist',
   { t1: 138, t2: 142, hd: 150, a1: 60, a2: 150, ah: 160, b1: 70, b2: 150, bh: 160, l1: 86, l2: 2, lf: 92, m1: -65, m2: -65, mf: 20 },
   'obl erec psoas', 'quad gmax obl', 'add gmed',
-  '扭轉脊椎，按摩腹部器官|強化腿部，同時考驗平衡|伸展後腿髂腰肌和背部',
+  '扭轉脊椎|強化腿部，同時考驗平衡|伸展後腿髂腰肌和背部',
   '從胸椎開始轉，不要只轉脖子；下背不適時後膝著地');
 P('anjaneyasana', 'Anjaneyasana', '低弓步後彎', 'Low Lunge Backbend', 'back',
   { t1: 192, t2: 214, hd: 236, a1: 200, a2: 206, l1: 92, l2: 0, lf: 90, m1: -20, m2: -94, mf: -94 },
@@ -697,12 +697,12 @@ P('utkata-konasana', 'Utkata Konasana', '女神式', 'Goddess', 'stand',
 P('malasana', 'Malasana', '花環式', 'Garland', 'hip',
   { t1: 164, t2: 170, hd: 176, a1: 66, a2: 150, ah: 160, l1: 100, l2: -16, lf: 90, seat: false },
   'add calf erec gmax', 'tib', 'rect',
-  '打開髖部和骨盆底|伸展小腿和下背|幫助消化，平衡久坐',
+  '打開髖部和骨盆底|伸展小腿和下背|和久坐相反的深蹲姿勢',
   '腳跟碰不到地時墊毯子；膝蓋不適時坐在磚上');
 P('virabhadrasana-c', 'Virabhadrasana C', '英雄三', 'Warrior III', 'bal',
   { t1: 90, t2: 90, hd: 96, a1: 92, a2: 92, ah: 92, l1: 0, l2: 0, lf: 90, m1: -90, m2: -90, mf: -4, seat: false },
   'ham', 'gmax erec ham quad delt', 'gmed calf rect',
-  '強化站立腿、臀部和整條背|訓練平衡和專注|讓身體成為一直線，建立核心控制',
+  '強化站立腿、臀部和整條背|訓練單腳平衡|讓身體成為一直線，建立核心控制',
   '骨盆保持水平；平衡不穩時手扶牆或磚');
 P('ardha-chandrasana', 'Ardha Chandrasana', '半月式', 'Half Moon', 'bal',
   { v: 'f', t1: 78, t2: 82, hd: 96, a1: 2, a2: 2, ah: 0, b1: 180, b2: 180, bh: 180, l1: -4, l2: -4, lf: 120, m1: -92, m2: -92, mf: -90, seat: false },
@@ -712,7 +712,7 @@ P('ardha-chandrasana', 'Ardha Chandrasana', '半月式', 'Half Moon', 'bal',
 P('garudasana', 'Garudasana', '老鷹式', 'Eagle', 'bal',
   { t1: 160, t2: 168, hd: 176, a1: 80, a2: 164, ah: 170, b1: 76, b2: 160, bh: 166, l1: 50, l2: -16, lf: 90, m1: 58, m2: -34, mf: 30, seat: false },
   'trap delt rot gmed', 'quad add', 'calf tib rect',
-  '伸展上背和肩胛之間|強化腳踝和大腿|收攏四肢，訓練專注',
+  '伸展上背和肩胛之間|強化腳踝和大腿|收攏四肢，訓練單腳平衡',
   '腳纏不住時，上方的腳尖點地即可；膝蓋不適時避免');
 P('natarajasana', 'Natarajasana', '舞王式', "Dancer's Pose", 'bal',
   { t1: 122, t2: 128, hd: 140, a1: 138, a2: 142, b1: -138, b2: -150, bh: -150, l1: 0, l2: 0, lf: 90, m1: -122, m2: 168, mf: 200, seat: false },
@@ -762,7 +762,7 @@ P('parivrtta-janu-sirsasana', 'Parivrtta Janu Sirsasana', '坐姿側彎', 'Revol
 P('ananda-balasana', 'Ananda Balasana', '快樂嬰兒', 'Happy Baby', 'hip',
   { t1: 270, t2: 270, hd: 270, a1: 140, a2: 160, ah: 160, l1: -148, l2: 180, lf: 90 },
   'add gmax ham erec', '', '',
-  '溫和打開髖部和大腿內側|放鬆下背和骶骨|讓神經系統平靜，適合收尾',
+  '溫和打開髖部和大腿內側|放鬆下背和骶骨|安靜的仰臥姿勢，適合收尾',
   '頭和肩膀留在地上；懷孕後期避免');
 P('setu-bandha-sarvangasana', 'Setu Bandha Sarvangasana', '仰臥橋式', 'Bridge', 'back',
   { t1: -50, t2: -76, hd: -90, a1: 92, a2: 92, ah: 92, l1: 96, l2: 0, lf: 90 },
@@ -772,7 +772,7 @@ P('setu-bandha-sarvangasana', 'Setu Bandha Sarvangasana', '仰臥橋式', 'Bridg
 P('sukhasana', 'Sukhasana', '簡易坐（呼吸・冥想）', 'Easy Seat', 'seat',
   { a1: 14, a2: 60, ah: 80, l1: 82, l2: -100, lf: -90 },
   'rot add', '', 'erec',
-  '舒適坐姿，適合呼吸法和冥想|讓脊椎延伸、心神安定|在大休息前整合練習',
+  '舒適坐姿，適合呼吸法和冥想|讓脊椎自然延伸|在大休息前整合練習',
   '膝蓋高於髖部時坐在毯子或磚上', 10);
 
 P('vajrasana', 'Vajrasana', '金剛跪', 'Thunderbolt', 'seat',
@@ -793,43 +793,43 @@ P('ardha-hanumanasana', 'Ardha Hanumanasana', '半神猴', 'Half Splits', 'fold'
 P('apanasana', 'Apanasana', '雙膝抱胸', 'Knees to Chest', 'rest',
   { t1: 270, t2: 270, hd: 264, a1: 150, a2: 120, ah: 110, l1: -140, l2: 70, lf: 160 },
   'erec gmax', '', '',
-  '放鬆下背和骶骨|溫和按摩腹部|收操時讓身體回到中立、安靜下來',
+  '放鬆下背和骶骨|收操時讓身體回到中立、安靜下來',
   '頸部放鬆；頭找膝蓋時用腹部捲起，不要拉扯脖子');
 /* ---------- 結束體式 ---------- */
 P('urdhva-dhanurasana', 'Urdhva Dhanurasana', '上弓式（輪式）', 'Wheel', 'back',
   { t1: 250, t2: 320, hd: 0, a1: 0, a2: 0, ah: 90, l1: 45, l2: -15, lf: 90 },
   'rect psoas pec quad lat delt', 'erec gmax ham tri trap', 'add serr',
-  '全面打開身體前側和肩膀|強化手臂、背部、臀部和腿|激勵精神，提升能量',
+  '全面打開身體前側和肩膀|強化手臂、背部、臀部和腿',
   '腕、肩或下背有傷時避免；雙腳不要外八', 10);
 P('salamba-sarvangasana', 'Salamba Sarvangasana', '肩立式', 'Supported Shoulderstand', 'inv',
   { t1: 2, t2: 0, hd: -92, a1: 92, a2: 178, ah: 180, l1: 180, l2: 180, lf: 200 },
   'neck trap erec', 'rect gmax quad tri', 'delt add',
-  '倒轉體式之母，幫助靜脈回流|鎮定神經系統|傳統認為能調節甲狀腺',
+  '傳統上稱為「倒立之母」；雙腿高於心臟',
   '頸部受傷、高血壓、生理期避免；肩下可墊毯子', 10);
 P('halasana', 'Halasana', '犁式', 'Plow', 'inv',
   { t1: -14, t2: -8, hd: -92, a1: 88, a2: 88, ah: 90, l1: -58, l2: -58, lf: -30 },
   'ham erec neck trap calf', 'rect psoas quad', 'tri delt',
-  '伸展整條脊椎和頸後|伸展大腿後側|安定心神',
+  '伸展整條脊椎和頸後|伸展大腿後側',
   '頸部受傷時避免；腳碰不到地時用磚支撐', 10);
 P('karnapidasana', 'Karnapidasana', '膝碰耳犁式', 'Ear-Pressure', 'inv',
   { t1: -40, t2: -30, hd: -95, a1: 88, a2: 88, ah: 90, l1: -20, l2: -90, lf: -90 },
   'erec neck trap gmax', 'rect', 'delt',
-  '最大程度彎曲脊椎|膝蓋蓋住耳朵，向內收攝感官|放鬆背部',
+  '最大程度彎曲脊椎|膝蓋靠近耳朵；傳統上視為收攝感官的練習|放鬆背部',
   '頸部受傷時避免', 10);
 P('urdhva-padmasana', 'Urdhva Padmasana', '肩立蓮花式', 'Upward Lotus', 'inv',
   { t1: 5, t2: 0, hd: -92, a1: 195, a2: 195, l1: 210, l2: 80, lf: 80 },
   'rot add neck trap', 'rect tri delt', 'erec',
-  '在倒轉中開展髖部|強化手臂和核心平衡|按摩腹部',
+  '在倒轉中開展髖部|強化手臂和核心平衡',
   '沒有穩定的蓮花坐時不要做', 10);
 P('pindasana', 'Pindasana', '肩立胎兒式', 'Embryo in Shoulderstand', 'inv',
   { t1: -20, t2: -10, hd: -92, a1: -70, a2: 20, l1: -40, l2: 60, lf: 60 },
   'erec neck trap rot', 'rect', 'add',
-  '把蓮花帶向胸口，深度彎曲脊椎|按摩腹部器官|收攝感官',
+  '把蓮花帶向胸口，深度彎曲脊椎|傳統上視為收攝感官的練習',
   '頸部受傷時避免', 10);
 P('matsyasana', 'Matsyasana', '魚式', 'Fish', 'back',
   { t1: 255, t2: 245, hd: -15, a1: 70, a2: 80, ah: 90, l1: 90, l2: -90, lf: -80 },
   'rect psoas pec neck quad', 'erec trap tri', 'rot',
-  '中和肩立式對頸部的彎曲|打開胸口和喉嚨|擴張肺部',
+  '中和肩立式對頸部的彎曲|打開胸口和喉嚨|打開胸口',
   '頭頂只放少量重量；頸部受傷時避免', 10);
 P('uttana-padasana', 'Uttana Padasana', '伸展腿式', 'Extended Leg', 'core',
   { t1: 255, t2: 245, hd: -15, a1: 135, a2: 135, l1: 135, l2: 135, lf: 150 },
@@ -839,7 +839,7 @@ P('uttana-padasana', 'Uttana Padasana', '伸展腿式', 'Extended Leg', 'core',
 P('sirsasana', 'Sirsasana', '頭倒立', 'Headstand', 'inv',
   { t1: 0, t2: 0, hd: 0, a1: -28, a2: 88, ah: 88, l1: 180, l2: 180, lf: 190, seat: false },
   '', 'delt trap tri serr rect', 'erec quad add neck',
-  '體式之王：增加大腦血流，提升專注|強化肩膀、手臂和核心|培養平衡和冷靜',
+  '傳統上稱為「體式之王」|強化肩膀、手臂和核心|培養平衡和冷靜',
   '頸部受傷、高血壓、青光眼避免；重量主要放在前臂', 10);
 P('sirsasana-b', 'Ardha Sirsasana', '半頭倒立（腿平舉）', 'Half Headstand', 'inv',
   { t1: 0, t2: 0, hd: 0, a1: -28, a2: 88, ah: 88, l1: -90, l2: -90, lf: -100, seat: false },
@@ -849,22 +849,22 @@ P('sirsasana-b', 'Ardha Sirsasana', '半頭倒立（腿平舉）', 'Half Headsta
 P('balasana', 'Balasana', '嬰兒式', "Child's Pose", 'rest',
   { t1: 78, t2: 98, hd: 60, a1: -80, a2: -85, ah: -90, l1: 70, l2: -92, lf: -92, seat: false },
   'erec gmax quad tib lat', '', '',
-  '倒立之後讓血液回流平衡|溫和伸展背部和腳踝|休息和恢復',
+  '倒立之後休息、讓呼吸回穩|溫和伸展背部和腳踝|休息和恢復',
   '膝蓋不適時在膝後墊毯子', 10);
 P('baddha-padmasana', 'Baddha Padmasana', '束縛蓮花式', 'Bound Lotus', 'hip',
   { a1: -30, a2: 40, l1: 82, l2: -100, lf: -90 },
   'rot add pec delt quad', 'erec trap', 'rect',
-  '背後抓腳趾，深度打開肩膀|蓮花坐開展髖部|收束能量',
+  '背後抓腳趾，深度打開肩膀|蓮花坐開展髖部',
   '沒有穩定的蓮花坐時不要做', 10);
 P('yoga-mudra', 'Yoga Mudra', '瑜伽身印', 'Sealed Yoga Pose', 'fold',
   { t1: 86, t2: 94, hd: 84, a1: 284, a2: 261, l1: 82, l2: -100, lf: -90, ah: 261 },
   'erec rot pec delt', 'rect', 'add',
-  '在束縛蓮花中前彎，額頭碰地|刺激腹部和消化|向內收攝，準備靜坐',
+  '在束縛蓮花中前彎，額頭碰地|傳統上認為能刺激消化（尚未經充分研究證實）|傳統上用來向內收攝、準備靜坐',
   '同束縛蓮花式', 10);
 P('padmasana', 'Padmasana', '蓮花坐', 'Lotus', 'hip',
   { a1: 14, a2: 60, ah: 80, l1: 82, l2: -100, lf: -90 },
   'rot add quad tib', 'erec', 'rect',
-  '穩定的冥想坐姿|開展髖部，強化脊椎延長|安定心神，練習呼吸',
+  '傳統的冥想坐姿|開展髖部，強化脊椎延長|適合練習呼吸法',
   '膝蓋有任何刺痛就改成半蓮花或簡單盤腿', 10);
 P('utpluthih', 'Utpluthih', '提升式', 'Scale', 'arm',
   { a1: 0, a2: 0, ah: 90, l1: 100, l2: -100, lf: -90, seat: false },
@@ -874,11 +874,67 @@ P('utpluthih', 'Utpluthih', '提升式', 'Scale', 'arm',
 P('savasana', 'Savasana', '大休息', 'Corpse', 'rest',
   { t1: 270, t2: 270, hd: 270, a1: 95, a2: 95, ah: 95, l1: 85, l2: 85, lf: 160 },
   '', '', '',
-  '讓身體吸收練習的效果|深度放鬆神經系統|降低心率和血壓',
+  '傳統上認為讓身體吸收練習的效果|全身放鬆休息，讓練習告一段落',
   '下背不適時在膝蓋下墊捲起的毯子', 10);
 
+/* ===== 參考資料（2026-12-03 查證） =====
+   只列實際讀過或確認過內容的來源；use 說明「這個來源支持網站上的哪一點」，不代表整個網站的內容都出自這些來源。
+   肌肉作用、梵文名稱、阿斯坦加序列、唱誦翻譯尚未逐條和教材或原典核對，網站上會標示「尚未核對」。 */
+const REFS = Object.assign(Object.create(null), {
+  nccih: { t: 'NCCIH（美國國家輔助與整合健康中心）：Yoga: Effectiveness and Safety', u: 'https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety',
+    use: '安全建議：初學者避免頭倒立、肩立、蓮花坐和用力的呼吸法；懷孕、青光眼、嚴重高血壓、舊傷或平衡問題可能需要調整或避免部分體式。也說明瑜伽研究的證據多半有限，而且研究中的瑜伽形式差異很大。' },
+  cramer2015: { t: 'Cramer H, et al. The Safety of Yoga: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. American Journal of Epidemiology, 2015.', u: 'https://pubmed.ncbi.nlm.nih.gov/26116216/',
+    use: '94 個隨機對照試驗的統合分析：瑜伽的不良事件和一般照護或運動相近；作者也指出試驗對安全資料的報告不足。' },
+  jasien2015: { t: 'Jasien JV, et al. Intraocular Pressure Rise in Subjects with and without Glaucoma during Four Common Yoga Positions. PLoS One, 2015.', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4689525/',
+    use: '下犬式等頭低的姿勢會讓眼壓在 1 分鐘內上升、2 分鐘內恢復；樣本小（青光眼與一般受試者各 10 人），是否造成青光眼惡化仍未知。' },
+  zaccaro2018: { t: 'Zaccaro A, et al. How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing. Frontiers in Human Neuroscience, 2018.', u: 'https://pubmed.ncbi.nlm.nih.gov/30245619/',
+    use: '慢呼吸（每分鐘少於 10 次）與心率變異度增加、放鬆感、焦慮感降低有關；只納入 15 篇研究，作用機制仍有爭議。' },
+});
+const CONTENT_NOTES = {
+  anatomy: '解剖圖是程式繪製的簡化教學示意圖，不是醫學解剖模型。標示的伸展、收縮、穩定肌群是依一般動作分析整理的教學簡化，尚未逐條和解剖學教材核對；實際用到的肌肉會因個人體態、柔軟度和施力方式而不同。',
+  benefits: '「益處」主要描述動作本身（伸展或用力的部位）。寫「傳統上」的是瑜伽傳統的說法，不是研究結論。瑜伽的健康研究多半針對整體練習，不能直接套用到單一體式。',
+  caution: '注意事項是一般的安全建議，不是醫療評估。有傷病、懷孕或其他健康狀況時，請先諮詢醫療專業人員或合格的瑜伽老師。',
+  ashtanga: '序列順序依阿斯坦加傳統整理，尚未以原書（例如 K. Pattabhi Jois《Yoga Mala》）逐一核對；不同傳承略有差異。1 級／2 級「簡單版」是本網站的教學編排，不是傳統序列。',
+  breath: '呼吸法的做法依瑜伽傳統教學整理，尚未逐條和原典核對。寫「傳統上」的是傳統說法；有研究的部分列在參考資料，目前科學證據有限。',
+  chant: '梵文原文依傳統唸誦整理，中文是意譯，尚未和原典逐字核對。',
+  builder: '編排提示是依一般教學原則提供的建議，不是安全評估。',
+};
+
+/* 參考資料對應的內容（頁尾列出時標明「適用於」）。pose: 體式 id；breath: 呼吸法 id；topic: 其他知識內容 */
+const REF_APPLIES = Object.assign(Object.create(null), {
+  nccih: { topic: ['全站的一般安全建議'], pose: ['sirsasana', 'salamba-sarvangasana', 'padmasana'], breath: ['kapalabhati', 'bhastrika', 'svana'] },
+  cramer2015: { topic: ['瑜伽整體的安全性（不是針對單一體式）'] },
+  jasien2015: { pose: ['adho-mukha'], topic: ['下犬式注意事項中的青光眼與眼壓'] },
+  zaccaro2018: { breath: ['ujjayi', 'dirga', 'sama-vritti'], topic: ['慢呼吸與放鬆感'] },
+});
+
+/* 搜尋別名：常見的中文簡稱、其他譯名、英文俗稱（只用來搜尋，不顯示、不改變體式 id） */
+const ALIASES = Object.assign(Object.create(null), {
+  'adho-mukha': '下犬 downward dog down dog', 'urdhva-mukha': '上犬 upward dog up dog', 'urdhva-dhanurasana': '輪式 上弓 wheel',
+  bakasana: '烏鴉 烏鴉式 crow', 'parsva-bakasana': '側烏鴉式 side crow', 'virabhadrasana-a': '英雄一 英雄一式 戰士1 warrior 1',
+  'virabhadrasana-b': '英雄二 英雄二式 戰士2 warrior 2', 'virabhadrasana-c': '戰士三 戰士三式 英雄三式 warrior 3', 'viparita-virabhadrasana': '反轉英雄',
+  utkatasana: '幻椅式 幻椅 椅子', 'eka-pada-rajakapotasana': '鴿子式 單腿鴿王', kapotasana: '鴿王', phalakasana: '平板 高棒式 plank',
+  balasana: '嬰兒 child', savasana: '攤屍 大休息式 corpse', sukhasana: '盤腿', padmasana: '全蓮花', 'salamba-sarvangasana': '肩倒立',
+  sirsasana: '頭立', 'pincha-mayurasana': '手肘倒立 孔雀起舞', vrksasana: '樹', malasana: '深蹲 花環', 'utthan-pristhasana': '蜥蜴',
+  'ardha-hanumanasana': '半劈腿', 'setu-bandha-sarvangasana': '橋式', 'uttana-shishosana': '小狗式', navasana: '船', 'ananda-balasana': '快樂嬰兒式',
+  'utthita-trikonasana': '三角', dolphin: '海豚', gomukhasana: '牛面', marjaryasana: '貓牛式', bitilasana: '貓牛式', chaturanga: '四柱',
+});
+
+/* 體式庫預設顯示的常用體式（其餘按「顯示更多體式」或搜尋） */
+const LIB_COMMON = ['adho-mukha', 'utkatasana', 'virabhadrasana-b', 'utthita-trikonasana', 'balasana', 'phalakasana', 'vrksasana', 'savasana'];
+
+/* 推薦的巔峰體式（需要較多準備、力量、柔軟度或平衡）。仍可搜尋所有內建體式 */
+const PEAK_GROUPS = [
+  { t: '後彎', ids: ['urdhva-dhanurasana', 'kapotasana', 'ustrasana', 'dhanurasana'] },
+  { t: '手平衡', ids: ['bakasana', 'parsva-bakasana', 'tittibhasana', 'bhujapidasana'] },
+  { t: '倒立', ids: ['sirsasana', 'pincha-mayurasana', 'salamba-sarvangasana', 'mukta-hasta-sirsasana'] },
+  { t: '站姿平衡', ids: ['natarajasana', 'ardha-chandrasana', 'virabhadrasana-c', 'utthita-hasta-padangusthasana'] },
+  { t: '深度開髖', ids: ['eka-pada-rajakapotasana', 'eka-pada-sirsasana', 'kurmasana', 'ardha-hanumanasana'] },
+  { t: '核心與力量', ids: ['navasana', 'utpluthih', 'mayurasana', 'ubhaya-padangusthasana'] },
+];
+
 /* ===== Ashtanga fixed sequences =====
-   Item: {id, br?, v? (variant), side? (true = right & left), reps?, cnt? (vinyasa count name), bt? ('吸'|'吐'), vc? (total vinyasa count)}
+   Item: {id, br?, v? (variant), side? (true = right & left), reps?, cnt? (傳統計數名稱，網站不顯示), bt? ('吸'|'吐'), vc? (傳統 vinyasa 總數，網站不顯示)}
    Group: {group:'title', reps, items:[...]} */
 
 const SUN_A_STEPS = [
@@ -1085,8 +1141,7 @@ const SEQUENCES = {
   },
   l1: {
     code: 'Level 1', name: '阿斯坦加 1 級完整序列', sk: 'Primary Series・Full Vinyasa',
-    blurb: '阿斯坦加 1 級的完整版：拜日式 A、B 各做 5 次，並把每個動作完整展開——拜日式拆成每一個 vinyasa 的梵文計數和吸吐，左右兩側分開，坐姿體式之間加入半拜日串連，並標出傳統的 vinyasa 總數。適合想對照計數練習或帶課的人。',
-    note: 'Vinyasa 總數參考 Pattabhi Jois《Yoga Mala》的傳統計數，不同傳承略有差異。',
+    blurb: '阿斯坦加 1 級的完整版：拜日式 A、B 各做 5 次，並把每個動作完整展開——拜日式拆成每一個動作並標出吸吐，左右兩側分開，坐姿體式之間加入半拜日串連。適合想完整練習或帶課的人。',
     sections: [
       { title: '拜日式 A', reps: 5, items: SUN_A_STEPS, group: true },
       { title: '拜日式 B', reps: 5, items: SUN_B_STEPS, group: true },
@@ -1185,62 +1240,62 @@ const PRANAYAMA = [
   { id: 'ujjayi', zh: '烏加依呼吸', sk: 'Ujjāyī', tags: ['focus', 'warm', 'calm'], when: 'open', min: 2,
     rhythm: '吸 4–5 秒・吐 4–5 秒，整堂課持續',
     how: ['舒服坐姿，脊椎延伸，嘴巴閉上用鼻子呼吸。', '喉嚨後方微微收窄，像對鏡子哈氣但嘴巴閉著，呼吸會發出輕柔的海浪聲。', '吸氣和吐氣一樣長、一樣平穩。', '可以把手放在肋骨兩側，感覺吸氣時肋骨往外打開。'],
-    ben: ['讓呼吸變慢、變長，穩定心神|產生內在熱能，是阿斯坦加和流動瑜伽的基礎呼吸|聲音可以當成專注的錨點，幫助動作與呼吸同步'],
+    ben: ['讓呼吸變慢、變長；慢呼吸與放鬆感有關，但目前科學證據有限（見頁尾參考資料）|傳統上認為能產生內在熱能，是阿斯坦加和流動瑜伽的基礎呼吸|聲音可以當成專注的錨點，幫助動作與呼吸同步'],
     cau: '不要用力擠壓喉嚨；覺得頭暈或喉嚨緊時先回到自然呼吸。' },
   { id: 'dirga', zh: '三段式呼吸', sk: 'Dīrgha Prāṇāyāma', tags: ['calm', 'sleep'], when: 'any', min: 3,
     rhythm: '吸氣依序腹部→肋骨→胸口，吐氣反過來，約 10 輪',
     how: ['仰躺或舒服坐，一手放肚子、一手放胸口。', '吸氣先讓腹部鼓起，接著肋骨往兩側打開，最後胸口微微上提。', '吐氣從胸口、肋骨到腹部依序放鬆。', '每個段落都不要勉強，讓呼吸自然變深。'],
-    ben: ['完整使用橫膈膜和胸腔，增加換氣量|啟動副交感神經，緩和焦慮和緊張|適合初學者學習覺察呼吸'],
+    ben: ['練習完整使用橫膈膜和胸腔的呼吸|慢而深的呼吸，多數人會感到放鬆（目前科學證據有限，見頁尾參考資料）|適合初學者學習覺察呼吸'],
     cau: '吸氣不要吸到滿到不舒服；有氣喘的人放慢節奏。' },
   { id: 'sama-vritti', zh: '等長呼吸／方塊呼吸', sk: 'Sama Vṛtti', tags: ['calm', 'focus'], when: 'any', min: 3,
     rhythm: '吸 4・停 4・吐 4・停 4，5–8 輪（初學可省略停息）',
     how: ['舒服坐姿，用鼻子呼吸。', '吸氣數 4 拍，停 4 拍，吐氣 4 拍，再停 4 拍。', '熟練後可以把每一段拉長到 5 或 6 拍。', '保持輕鬆，停息時肩膀和臉放鬆。'],
-    ben: ['規律的節奏讓思緒安定，提升專注|平衡交感與副交感神經，降低壓力反應|簡單易學，課前、考試前、睡前都適用'],
+    ben: ['規律的節奏讓注意力放在呼吸上|節奏放慢時，多數人會感到平靜（目前科學證據有限）|簡單易學，課前、睡前都適用'],
     cau: '懷孕、高血壓或心血管疾病者不要做停息，只做等長的吸與吐。' },
   { id: 'nadi-shodhana', zh: '左右鼻孔交替呼吸', sk: 'Nāḍī Śodhana', tags: ['calm', 'focus', 'sleep'], when: 'close', min: 4,
     rhythm: '左吸 4・右吐 4・右吸 4・左吐 4 為一輪，9–12 輪',
     how: ['舒服坐姿，右手食指和中指彎曲（毗濕奴手印），用拇指和無名指控制鼻孔。', '關右鼻孔，從左鼻孔吸氣。', '關左鼻孔、打開右鼻孔吐氣，再從右鼻孔吸氣。', '關右鼻孔、從左鼻孔吐氣，完成一輪。', '結束在左鼻孔吐氣，放下手自然呼吸幾次。'],
-    ben: ['平衡左右腦與神經系統，讓情緒穩定|清理鼻腔通道，呼吸更順暢|很適合放在大休息前後或冥想之前'],
+    ben: ['傳統上用來平衡左右脈（nāḍī）、讓心情穩定（「平衡左右腦」的說法尚未經充分研究證實）|呼吸節奏放慢，很適合放在大休息前後或冥想之前'],
     cau: '鼻塞或感冒時不適合；手臂痠可以用另一手托住手肘。' },
   { id: 'kapalabhati', zh: '光明頭顱呼吸', sk: 'Kapālabhāti', tags: ['energy', 'warm'], when: 'open', min: 2,
     rhythm: '每輪 15–30 下快速吐氣，1–3 輪，輪間自然呼吸',
     how: ['坐直，雙手放膝上。先深吸一口氣，吐掉一半。', '用下腹部快速往內收，把氣從鼻子短促有力地吐出。', '吸氣是腹部放鬆後自然流入的，不需要刻意吸。', '每秒約 1 下，做完一輪後自然呼吸、感受身體。'],
-    ben: ['強化腹部核心，按摩腹腔器官|提振精神、清醒頭腦，適合早晨或課程開頭|清理呼吸道，讓身體快速暖起來'],
+    ben: ['練習下腹部快速收縮的控制|傳統上用來提振精神、清醒頭腦，適合早晨或課程開頭|傳統上認為能清理呼吸道（尚未經充分研究證實）'],
     cau: '孕期、生理期、高血壓、心臟病、癲癇、疝氣、剛吃飽時不要做；頭暈就停下來。' },
   { id: 'bhastrika', zh: '風箱式呼吸', sk: 'Bhastrikā', tags: ['energy', 'warm'], when: 'open', min: 2,
     rhythm: '每輪 10–20 下有力吸吐，1–3 輪',
     how: ['坐直，肩膀放鬆。', '用鼻子有力地吸氣，再同樣有力地吐氣，吸吐一樣長。', '動作來自橫膈膜，胸口和肩膀不要聳動。', '一輪結束後深吸一口氣，慢慢吐掉，休息幾個呼吸。'],
-    ben: ['大幅提升能量與體溫|增加肺活量，強化橫膈膜|讓頭腦清醒，適合精神不濟時'],
+    ben: ['傳統上用來提升能量與體溫|練習有力而均勻的橫膈膜呼吸|傳統上用來讓頭腦清醒'],
     cau: '孕期、高血壓、心臟病、癲癇、眼壓高、最近動過手術時不要做；初學從慢速開始。' },
   { id: 'svana', zh: '狗呼吸法', sk: 'Śvāna Prāṇāyāma', tags: ['energy', 'warm'], when: 'open', min: 1,
     rhythm: '用嘴快速短促地喘氣 20–30 下為一輪，1–3 輪，輪間用鼻子深呼吸',
     how: ['金剛跪坐或四足跪，雙手放在膝上或地上，脊椎延伸。', '嘴巴張開、舌頭自然伸出，像小狗散熱一樣。', '用腹部帶動，快速短促地從嘴巴吸、吐，吸吐一樣短。', '一輪結束後閉上嘴，用鼻子慢慢深吸、長吐幾次，感受身體的變化。'],
-    ben: ['快速提振精神、讓身體暖起來|強化橫膈膜和腹部肌群|放鬆下顎、舌頭和喉嚨的緊繃，釋放壓力'],
+    ben: ['傳統上用來提振精神、讓身體暖起來|練習橫膈膜和腹部肌群的快速收縮|放鬆下顎、舌頭和喉嚨'],
     cau: '孕期、高血壓、心臟病、癲癇、疝氣、剛吃飽時不要做；口乾或頭暈就停下來，回到鼻子呼吸。' },
   { id: 'bhramari', zh: '蜂鳴呼吸', sk: 'Bhrāmarī', tags: ['calm', 'sleep'], when: 'close', min: 2,
     rhythm: '吸氣 4 拍，吐氣時發出「嗯——」6–8 拍，5–7 輪',
     how: ['舒服坐姿，閉眼。可以用拇指輕輕按住耳屏，其他手指輕放在眼睛上（六頭手印）。', '用鼻子吸氣。', '嘴巴閉著，吐氣時從喉嚨發出像蜜蜂一樣的「嗯——」聲。', '感受聲音在頭部和臉部的振動。'],
-    ben: ['快速平息焦躁和憤怒，降低心率|振動能放鬆臉部、喉嚨和頭部的緊繃|很適合睡前或大休息前'],
+    ben: ['吐氣拉長並發出聲音，多數人會感到平靜|聲音的振動讓注意力放在臉部和喉嚨|很適合睡前或大休息前'],
     cau: '耳朵發炎時不要按耳朵；聲音不需要大，舒服就好。' },
   { id: 'sitali', zh: '清涼呼吸／齒縫呼吸', sk: 'Śītalī / Sītkārī', tags: ['cool', 'calm'], when: 'close', min: 2,
     rhythm: '從捲舌或齒縫吸氣 4 拍，鼻子吐氣 6 拍，8–10 輪',
     how: ['舒服坐姿。', '清涼呼吸：舌頭兩側捲成管狀伸出嘴外，從舌管吸氣；捲不起來就用齒縫呼吸：上下牙齒輕咬，嘴唇打開，從齒縫吸氣。', '閉上嘴巴，從鼻子慢慢吐氣。', '感受吸進來的空氣是涼的。'],
-    ben: ['降低體溫，適合熱瑜伽或高強度練習之後|讓情緒冷靜，緩和煩躁|帶來清爽、放鬆的感覺'],
+    ben: ['傳統上用來讓身體涼爽，適合高強度練習之後（「降低體溫」尚未經充分研究證實）|傳統上用來緩和煩躁|吸入的空氣帶來清涼感'],
     cau: '天氣寒冷、感冒、氣喘或低血壓時不要做；牙齒敏感者選清涼呼吸。' },
   { id: 'viloma', zh: '分段呼吸', sk: 'Viloma', tags: ['calm', 'focus'], when: 'any', min: 3,
     rhythm: '吸氣分 3 段、每段停 2 拍，再一口氣慢慢吐完，6–8 輪',
     how: ['仰躺或坐姿。', '吸三分之一的氣，停 2 拍；再吸三分之一，停 2 拍；吸滿後停 2 拍。', '然後一口氣慢慢、平穩地吐完。', '熟練後可以反過來練：一口氣吸滿，分 3 段吐氣。'],
-    ben: ['訓練對呼吸的控制與覺察|增加肺部的伸展與容量|讓心安定，是學習停息前的好練習'],
+    ben: ['訓練對呼吸的控制與覺察|學習停息前的準備練習'],
     cau: '停的時候喉嚨和肩膀放鬆，不要憋氣；心血管疾病者不要停太久。' },
   { id: 'surya-bhedana', zh: '右鼻孔呼吸（太陽脈）', sk: 'Sūrya Bhedana', tags: ['energy', 'warm'], when: 'open', min: 2,
     rhythm: '右吸 4・左吐 6，10 輪',
     how: ['舒服坐姿，用右手關住左鼻孔。', '從右鼻孔慢慢吸氣。', '關右鼻孔、從左鼻孔慢慢吐氣。', '每一輪都從右邊吸、左邊吐。'],
-    ben: ['活化交感神經，提振精神|讓身體溫暖，適合寒冷或低能量的早晨|提升專注和行動力'],
+    ben: ['傳統上用來提振精神、讓身體溫暖（「活化交感神經」的說法尚未經充分研究證實）|適合寒冷或低能量的早晨'],
     cau: '高血壓、焦慮或失眠時不建議；晚上睡前不要做。' },
   { id: 'chandra-bhedana', zh: '左鼻孔呼吸（月亮脈）', sk: 'Chandra Bhedana', tags: ['calm', 'cool', 'sleep'], when: 'close', min: 2,
     rhythm: '左吸 4・右吐 6，10 輪',
     how: ['舒服坐姿，用右手關住右鼻孔。', '從左鼻孔慢慢吸氣。', '關左鼻孔、從右鼻孔慢慢吐氣。', '每一輪都從左邊吸、右邊吐。'],
-    ben: ['活化副交感神經，讓身心放鬆|降溫、緩和情緒|適合睡前或課程最後的收尾'],
+    ben: ['傳統上用來讓身心放鬆、降溫（「活化副交感神經」的說法尚未經充分研究證實）|適合睡前或課程最後的收尾'],
     cau: '低血壓、情緒低落或感冒時不建議。' },
 ];
 PRANAYAMA.forEach(p => { p.ben = p.ben.join('|').split('|'); p.br = Math.max(4, Math.round(p.min * 60 / 8)); });
@@ -1286,6 +1341,8 @@ function inferMods(items) {
   let last = null;
   for (const it of items) {
     if (it.mod && MOD[it.mod]) { last = it.mod; continue; }
+    if (it.id === '_c') { it.mod = (it.c && CAT_MOD[it.c.cat]) || last || 'stand'; last = it.mod; continue; }   /* 自訂體式 */
+    if (!POSE[it.id]) { it.mod = last || 'stand'; continue; }
     const cat = POSE[it.id].cat;
     it.mod = (cat === 'sun' && last && last !== 'sun') ? last : modOf(it.id);
     last = it.mod;
@@ -1841,9 +1898,17 @@ function createCloudSync(o) {
     return '<div class="sun-strip">' + SUN_STEPS[id].map((s, i) => {
       const p = POSE[s.id];
       return '<button class="sun-step" type="button" data-open="' + s.id + '"><span class="sun-fig' + (s.sd === '左' ? ' mir' : '') + '">' + fig(s.id, 'mini') + '</span>' +
-        '<span class="sun-n">' + (i + 1) + '・' + esc(s.cnt) + '</span><strong>' + esc(p.zh) + (s.sd ? '（' + s.sd + '）' : '') + '</strong>' +
+        '<span class="sun-n">' + (i + 1) + '</span><strong>' + esc(p.zh) + (s.sd ? '（' + s.sd + '）' : '') + '</strong>' +
         '<span class="pill ' + (s.bt === '吸' ? 'in' : 'ex') + '">' + s.bt + (s.br > 1 ? '・停 ' + s.br + ' 息' : '') + '</span></button>';
     }).join('') + '</div>';
+  }
+
+  /* 參考資料一項：連結、支持的內容、適用於哪些體式／呼吸法／主題（只列實際查證過的來源） */
+  function refItem(id) {
+    const r = REFS[id], a = REF_APPLIES[id] || {};
+    const applies = [].concat((a.pose || []).map(x => POSE[x].zh), (a.breath || []).map(x => (PRANAYAMA.find(b => b.id === x) || {}).zh).filter(Boolean), a.topic || []);
+    return '<li><a href="' + esc(r.u) + '" target="_blank" rel="noopener noreferrer">' + esc(r.t) + '</a><span class="src-use">' + esc(r.use) + '</span>' +
+      (applies.length ? '<span class="src-applies">適用於：' + esc(applies.join('、')) + '</span>' : '') + '</li>';
   }
 
   /* ---------- toast ---------- */
@@ -1852,6 +1917,35 @@ function createCloudSync(o) {
     const t = $('#toast'); t.textContent = msg; t.hidden = false;
     clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 2200);
   }
+
+  /* ---------- 展開／收合（只記在記憶體裡，影響顯示，不寫入任何資料） ---------- */
+  const foldOpen = new Map();
+  function fold(key, sum, body, dflt, cls) {
+    const open = foldOpen.has(key) ? foldOpen.get(key) : dflt;
+    return '<details class="fold' + (cls ? ' ' + cls : '') + '" data-fold="' + esc(key) + '"' + (open ? ' open' : '') + '><summary>' + sum + '</summary>' + body + '</details>';
+  }
+  document.addEventListener('toggle', e => { const d = e.target; if (d && d.dataset && d.dataset.fold) foldOpen.set(d.dataset.fold, d.open); }, true);
+
+  /* ---------- 回到頂部：捲到一定距離、而且往上捲時才出現 ---------- */
+  (function () {
+    const btn = $('#toTop'); if (!btn) return;
+    let lastY = window.scrollY, quietUntil = 0;
+    const upd = () => {
+      const y = window.scrollY, dy = y - lastY;
+      if (Date.now() < quietUntil) { lastY = y; return; }       /* 按下按鈕後的捲動動畫期間不重新顯示 */
+      if (y < 600 || !$('#detail').hidden) btn.hidden = true;
+      else if (dy < -4) btn.hidden = false;
+      else if (dy > 4) btn.hidden = true;
+      if (Math.abs(dy) > 4) lastY = y;
+    };
+    window.addEventListener('scroll', upd, { passive: true });   /* 只比較數字、切換 hidden，不需要節流 */
+    btn.addEventListener('click', () => {
+      quietUntil = Date.now() + 1500;
+      btn.hidden = true;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+      const t = document.querySelector('.tabs a[aria-current="page"]') || document.querySelector('.tabs a'); if (t) t.focus({ preventScroll: true });
+    });
+  })();
 
   /* ---------- storage ---------- */
   const KEY = 'yoga-anatomy-v1';
@@ -1869,12 +1963,77 @@ function createCloudSync(o) {
   /* ---------- 輸入驗證：所有外部或儲存的資料都經過白名單重建（不信任任何來源） ---------- */
   const own = (o, k) => typeof k === 'string' && Object.prototype.hasOwnProperty.call(o, k);
   const SEQ_ID_RE = /^[A-Za-z0-9_-]{1,64}$/, POSE_ID_RE = /^[a-z0-9-]{1,64}$/;
-  const LIMITS = { name: 120, note: 60, memo: 4000, items: 300, seqs: 300, importBytes: 2 * 1024 * 1024 };
+  /* 使用者新增或匯入時的上限。importBytes 必須大於「localStorage 存得下的最大合法資料」匯出成備份檔後的大小
+     （中文 UTF-8 每字 3 bytes、備份檔有縮排），由 test/run-storage-tests.js 以最大測試資料實測確認。 */
+  const LIMITS = { name: 120, note: 60, memo: 4000, items: 300, seqs: 300, peaks: 3, importBytes: 40 * 1024 * 1024, cname: 60, cue: 300, sec: 600, custom: 200 };
+  /* LIMITS.items／seqs 只限制「使用者新增」：讀取本機已儲存的資料、還原自己的備份時都不截斷
+     （多分頁合併的衝突副本可能讓序列超過 300 份；資料量本身受 localStorage 容量與 importBytes 限制）。 */
   let idSeq = 0;
   const newSeqId = () => 's' + Date.now().toString(36) + (idSeq++).toString(36);
   const clampInt = (v, lo, hi, dflt) => { const n = Math.round(Number(v)); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : dflt; };
+  /* ---------- 自訂體式（私人資料，只存在使用者自己的瀏覽器，不會加入公開體式資料庫） ----------
+     序列裡的自訂體式是完整副本：{ id: '_c', c: { n 名稱, cat? 類型, cue? 口令與備註 }, sec? 停留秒數, br? 呼吸次數, mod, reps? }。
+     常用體式庫 store.custom：[{ id, n, cat?, sec?, br?, cue? }]，最多 200 個；序列不連結到常用體式庫，
+     所以修改或刪除常用體式庫的項目，不會改變已建立的序列。
+     時間規則：有停留秒數就用秒數；沒有就用「呼吸次數 × 每息秒數」；兩個都沒填，以 5 次呼吸估算。兩者不會相加。 */
+  const CID = '_c';
+  const isC = it => !!it && it.id === CID;
+  const CUSTOM_CATS = Object.assign(Object.create(null), CATS, { flow: '動態串聯', other: '其他' });
+  const CUSTOM_DEFAULT_BR = 5;
+  function cleanCustom(c) {
+    if (!c || typeof c !== 'object') return null;
+    const n = typeof c.n === 'string' ? c.n.trim().slice(0, LIMITS.cname) : '';
+    if (!n) return null;
+    const o = { n };
+    if (own(CUSTOM_CATS, c.cat)) o.cat = c.cat;
+    if (typeof c.cue === 'string' && c.cue.trim()) o.cue = c.cue.trim().slice(0, LIMITS.cue);
+    return o;
+  }
+  function cleanTiming(src, o) {
+    if (src.sec != null && src.sec !== '') { const v = clampInt(src.sec, 1, LIMITS.sec, 0); if (v) o.sec = v; }
+    if (src.br != null && src.br !== '') { const v = clampInt(src.br, 1, 60, 0); if (v) o.br = v; }
+    return o;
+  }
+  function sanitizeLibEntry(e) {
+    if (!e || typeof e !== 'object') return null;
+    const c = cleanCustom(e); if (!c) return null;
+    return cleanTiming(e, Object.assign({ id: typeof e.id === 'string' && SEQ_ID_RE.test(e.id) ? e.id : newCustomId() }, c));
+  }
+  function sanitizeCustomLib(arr) {
+    const seen = new Set(), out = [];
+    for (const raw of Array.isArray(arr) ? arr : []) { const e = sanitizeLibEntry(raw); if (!e) continue; if (seen.has(e.id)) e.id = newCustomId(); seen.add(e.id); out.push(e); }
+    return out;
+  }
+  let cidSeq = 0;
+  function newCustomId() { return 'cp' + Date.now().toString(36) + (cidSeq++).toString(36); }
+  /* 巔峰體式：內建體式 id（字串），或自訂巔峰體式 { c: 名稱, ref?: 參考的內建體式 id } */
+  function cleanPeaks(arr) {
+    const out = [], seen = new Set();
+    for (const p of Array.isArray(arr) ? arr : []) {
+      if (typeof p === 'string') { if (own(POSE, p) && !seen.has(p)) { seen.add(p); out.push(p); } continue; }
+      if (!p || typeof p !== 'object') continue;
+      const n = typeof p.c === 'string' ? p.c.trim().slice(0, LIMITS.cname) : '';
+      if (!n || seen.has('c:' + n)) continue;
+      seen.add('c:' + n);
+      const o = { c: n }; if (own(POSE, p.ref)) o.ref = p.ref;
+      out.push(o);
+    }
+    return out.slice(0, LIMITS.peaks);
+  }
+  /* 內建解剖資料可以分析的巔峰體式 id（自訂巔峰體式只用使用者選的參考體式） */
+  const peakIds = peaks => [...new Set((peaks || []).map(p => typeof p === 'string' ? p : p.ref).filter(Boolean))];
+  const peakName = p => typeof p === 'string' ? POSE[p].zh : p.c;
+  const peakKey = p => typeof p === 'string' ? p : 'c:' + p.c;
+
   function sanitizeItem(it, keepUnknown) {
     if (!it || typeof it !== 'object' || typeof it.id !== 'string') return null;
+    if (it.id === CID) {
+      const c = cleanCustom(it.c); if (!c) return null;
+      const o = cleanTiming(it, { id: CID, c });
+      if (own(MOD, it.mod)) o.mod = it.mod;
+      const r = clampInt(it.reps, 1, 10, 1); if (r > 1) o.reps = r;
+      return o;
+    }
     const known = own(POSE, it.id);
     if (!known && !(keepUnknown && POSE_ID_RE.test(it.id))) return null;
     const o = { id: it.id, br: clampInt(it.br, 1, 60, known ? POSE[it.id].br : 5) };
@@ -1889,8 +2048,8 @@ function createCloudSync(o) {
     const s = {
       id: typeof q.id === 'string' && SEQ_ID_RE.test(q.id) ? q.id : newSeqId(),
       name: (typeof q.name === 'string' ? q.name : '').slice(0, LIMITS.name) || '未命名序列',
-      items: (Array.isArray(q.items) ? q.items : []).slice(0, LIMITS.items).map(it => sanitizeItem(it, keepUnknown)).filter(Boolean),
-      peaks: [...new Set((Array.isArray(q.peaks) ? q.peaks : []).filter(id => own(POSE, id)))].slice(0, 3),
+      items: (Array.isArray(q.items) ? q.items : []).map(it => sanitizeItem(it, keepUnknown)).filter(Boolean),
+      peaks: cleanPeaks(q.peaks),
     };
     inferMods(s.items);
     if (typeof q.memo === 'string' && q.memo) s.memo = q.memo.slice(0, LIMITS.memo);
@@ -1900,7 +2059,7 @@ function createCloudSync(o) {
   }
   function sanitizeList(list, keepUnknown) {
     const seen = new Set(), out = [];
-    for (const raw of (Array.isArray(list) ? list : []).slice(0, LIMITS.seqs)) {
+    for (const raw of (Array.isArray(list) ? list : [])) {
       const s = sanitizeSeq(raw, keepUnknown); if (!s) continue;
       if (seen.has(s.id)) s.id = newSeqId();
       seen.add(s.id); out.push(s);
@@ -1915,25 +2074,366 @@ function createCloudSync(o) {
     if (s.flowAdded === true) o.flowAdded = true;
     if (s.mixedAdded === true) o.mixedAdded = true;
     if (Array.isArray(s.seeded)) o.seeded = s.seeded.filter(id => typeof id === 'string' && SEQ_ID_RE.test(id)).slice(0, 50);
+    if (Array.isArray(s.custom)) o.custom = sanitizeCustomLib(s.custom);
     return o;
   }
+  /* 匯入（外來資料）的嚴格檢查：超過上限就整份拒絕並說明原因，不偷偷截斷。回傳錯誤訊息，或 '' 表示可以匯入 */
+  function checkIncoming(list) {
+    if (!Array.isArray(list)) return '格式不正確';
+    for (const q of list) {
+      if (!q || typeof q !== 'object') continue;
+      const nm = typeof q.name === 'string' ? q.name : '';
+      const label = '「' + (nm.slice(0, 20) || '未命名序列') + '」';
+      if (nm.length > LIMITS.name) return label + '的名稱超過 ' + LIMITS.name + ' 字';
+      if (Array.isArray(q.items) && q.items.length > LIMITS.items) return label + '有 ' + q.items.length + ' 個體式，超過每份 ' + LIMITS.items + ' 個的上限';
+      if (typeof q.memo === 'string' && q.memo.length > LIMITS.memo) return label + '的課堂筆記超過 ' + LIMITS.memo + ' 字';
+      if (Array.isArray(q.peaks) && q.peaks.length > LIMITS.peaks) return label + '的巔峰體式超過 ' + LIMITS.peaks + ' 個';
+      if (Array.isArray(q.items) && q.items.some(it => it && typeof it.note === 'string' && it.note.length > LIMITS.note)) return label + '有體式備註超過 ' + LIMITS.note + ' 字';
+      if (Array.isArray(q.items) && q.items.some(it => it && it.id === CID && it.c && ((typeof it.c.n === 'string' && it.c.n.trim().length > LIMITS.cname) || (typeof it.c.cue === 'string' && it.c.cue.trim().length > LIMITS.cue)))) return label + '有自訂體式的名稱超過 ' + LIMITS.cname + ' 字或口令備註超過 ' + LIMITS.cue + ' 字';
+      if (Array.isArray(q.peaks) && q.peaks.some(p => p && typeof p === 'object' && typeof p.c === 'string' && p.c.trim().length > LIMITS.cname)) return label + '的自訂巔峰體式名稱超過 ' + LIMITS.cname + ' 字';
+    }
+    return '';
+  }
+  /* 匯入的常用自訂體式：檢查長度；數量在合併後檢查（最多 200 個） */
+  function checkCustomLib(arr) {
+    if (arr == null) return '';
+    if (!Array.isArray(arr)) return '常用自訂體式的格式不正確';
+    for (const e of arr) {
+      if (!e || typeof e !== 'object') continue;
+      if (typeof e.n === 'string' && e.n.trim().length > LIMITS.cname) return '常用自訂體式「' + e.n.slice(0, 20) + '」的名稱超過 ' + LIMITS.cname + ' 字';
+      if (typeof e.cue === 'string' && e.cue.trim().length > LIMITS.cue) return '常用自訂體式「' + String(e.n).slice(0, 20) + '」的口令備註超過 ' + LIMITS.cue + ' 字';
+    }
+    return '';
+  }
+  const byteSize = text => new Blob([text]).size;
 
   /* 訪客資料存在 KEY；登入後每個帳號各自存在 'yoga-anatomy-u-<id>'，互不相通 */
   var storeKey = KEY, supa = null;
+  /* lastSeen：這個分頁最後一次從 localStorage 讀到、或成功寫入的原始字串（用來偵測其他分頁的修改）。
+     baseStore：lastSeen 解析後的內容，三方合併的共同基準。unsaved：記憶體裡有還沒成功寫入的修改。 */
+  var lastSeen = null, baseStore = null, unsaved = false;
+  /* 寫入標記：1.2 起每次寫入都帶 _w（儲存協定世代）。舊版程式讀取時會丟掉不認得的欄位，
+     所以舊版分頁寫回的資料沒有 _w，可以從這點辨認「舊版分頁剛剛寫入」。每次發布需要提醒舊分頁時加一（sw.js 要同步）。 */
+  const APP_GEN = 3;   /* 3：加入自訂體式（1.2 以前的版本看不懂自訂體式，會把它刪掉，所以視為舊版） */
+  var lastSeenGen = 0;
+  const rawGen = raw => { try { const o = JSON.parse(raw); return o && Number.isFinite(+o._w) ? +o._w : 0; } catch (e) { return 0; } };
+  const parseStore = (raw, k) => { try { return sanitizeStore(JSON.parse(raw), k !== KEY); } catch (e) { return null; } };
+  function readRaw(k) { try { return { raw: localStorage.getItem(k) }; } catch (e) { return { err: e }; } }
   function loadKey(k, filterUnknown) {
-    try { return sanitizeStore(JSON.parse(localStorage.getItem(k)), !filterUnknown); } catch (e) { /* storage unavailable */ }
+    const r = readRaw(k); if (r.err) return null;
+    try { return sanitizeStore(JSON.parse(r.raw), !filterUnknown); } catch (e) { /* storage unavailable */ }
     return null;
   }
-  function load() { const s = loadKey(KEY, true); return s && s.list.length ? s : null; }
+  function load() {
+    const r = readRaw(KEY);
+    if (r.err) { storageReadErr = r.err; return null; }
+    lastSeen = r.raw; baseStore = r.raw == null ? null : parseStore(r.raw, KEY); lastSeenGen = r.raw == null ? 0 : rawGen(r.raw);
+    const s = baseStore && JSON.parse(JSON.stringify(baseStore));
+    return s && s.list.length ? s : null;
+  }
+  var storageReadErr = null;
   /* 公開範例序列：網站內建、任何人都看得到；和使用者自己的序列分開顯示 */
   const PUBLIC_EXAMPLES = [EXAMPLE, FLOW_TEMPLATE];
   const tmpSeq = () => ({ id: 's' + Date.now().toString(36), name: '我的序列 1', items: [], peaks: [], _tmp: true });
   /* 新使用者：「我的序列」只有一份空白序列。公開範例只在使用者按「載入」時才加入，網站更新也不會自動補回。 */
   const store = load() || (() => { const t = tmpSeq(); return { cur: t.id, breath: 8, list: [t] }; })();
   if (!store.breath) store.breath = 8;
+  if (!Array.isArray(store.custom)) store.custom = [];
   store.list.forEach(q => { inferMods(q.items); if (!q.peaks) q.peaks = []; });
   if (!store.target || (store.target !== 'auto' && !MOD[store.target])) store.target = 'auto';
-  function save() { try { localStorage.setItem(storeKey, JSON.stringify(store)); } catch (e) { /* ignore */ } recordHist(); cloudSave(); if (supa) supa.changed(); }
+  function save() { recordHist(); cloudSave(); if (supa) supa.changed(); persist(); }
+
+  /* ---------- 寫入 localStorage：失敗要讓使用者知道、多個分頁不互相覆蓋 ----------
+     - 每次修改先標記 unsaved，再排入一次寫入；寫入時才把「當下最新」的 store 轉成字串，所以較舊的請求不會蓋掉新資料。
+     - 同一時間只有一個寫入在跑；跑的期間又有修改，就在結束後再寫一次（合併成一次）。
+     - 有 Web Locks 時，「讀取 → 比較 → 合併 → 寫入」整段在同一個 lock 裡（同一個瀏覽器的所有分頁共用）；
+       沒有 Web Locks 時，寫入前一樣先讀一次比較，但兩個分頁在同一瞬間寫入仍有極短的競爭空間。
+     - 寫入請求綁定當時的 storeKey 與 keyGen；切換帳號（storeKey 改變）後，舊請求直接丟棄。 */
+  var keyGen = 0, saveGen = 0, persistPending = false, persistRunning = false;
+  const hasLocks = () => !!(navigator.locks && typeof navigator.locks.request === 'function');
+  function withLock(key, fn) {
+    if (hasLocks()) return navigator.locks.request('yoga-anatomy-store:' + key, () => fn());
+    return Promise.resolve().then(fn);
+  }
+  function persist() {
+    unsaved = true; saveGen++;
+    persistPending = true;
+    if (!persistRunning) runPersist();
+  }
+  async function runPersist() {
+    persistRunning = true;
+    try {
+      while (persistPending) {
+        persistPending = false;
+        const key = storeKey, kg = keyGen, gen = saveGen;
+        await withLock(key, () => {
+          if (kg !== keyGen || key !== storeKey) return;          /* 帳號已切換：這個請求屬於舊的 key，丟棄 */
+          if (gen !== saveGen && persistPending) return;          /* 等待期間又有更新：交給下一輪，一次寫入最新的 */
+          commitStore();
+        });
+      }
+    } finally { persistRunning = false; }
+  }
+  /* 同步執行：吸收其他分頁的修改，再寫入目前的 store。回傳是否成功 */
+  function commitStore() {
+    if (hold) { renderHold(); return false; }                  /* 暫停儲存中（有舊版或新版分頁）：修改留在記憶體，稍後再寫 */
+    const ab = absorbExternal();
+    if (ab.err) { saveFailed(ab.err); return false; }
+    if (ab.changed) afterExternal(ab);
+    const w = writeNow(store);
+    if (!w.ok) { saveFailed(w.err); return false; }
+    unsaved = false; saveOk(); return true;
+  }
+  function writeNow(obj) {
+    const json = JSON.stringify(Object.assign({}, obj, { _w: APP_GEN }));
+    try { localStorage.setItem(storeKey, json); } catch (e) { return { ok: false, err: e }; }
+    lastSeen = json; baseStore = parseStore(json, storeKey); lastSeenGen = APP_GEN;
+    return { ok: true };
+  }
+  /* 讀取 localStorage；如果和這個分頁最後看到的不一樣（其他分頁寫過），併入記憶體中的 store */
+  function absorbExternal() {
+    const r = readRaw(storeKey);
+    if (r.err) return { err: r.err };
+    if (r.raw === lastSeen) return { changed: false };
+    if (r.raw == null) { lastSeen = null; baseStore = null; return { changed: false }; }   /* 被清除：記憶體的資料就是最新的 */
+    const theirs = parseStore(r.raw, storeKey);
+    if (!theirs) return { changed: false };                     /* 內容壞掉：保留記憶體中的資料，下一次寫入會覆蓋壞資料 */
+    let res = { changed: true, conflicts: 0, setConflict: false, adopted: false };
+    const gen = rawGen(r.raw);
+    if (gen > APP_GEN) {
+      /* 更新版本的網站寫入的資料：這個分頁可能看不懂新欄位，暫停儲存並提示重新整理 */
+      if (unsaved) Object.assign(res, merge3(baseStore, theirs)); else { adoptStore(theirs); res.adopted = true; }
+      setHold('newer');
+    } else if (gen < APP_GEN) {
+      /* 舊版分頁寫入（沒有 _w 或世代較小）：舊版沒有多分頁合併、也看不懂自訂體式，寫入的可能是它開啟時的舊資料。
+         如果儲存空間裡原本是新版寫的資料，就用保守合併（不接受刪除、內容不同就兩份都留），並暫停這裡的儲存。 */
+      if (lastSeenGen >= APP_GEN) { Object.assign(res, merge3(baseStore, theirs, true)); unsaved = true; res.oldWriter = true; }
+      else if (unsaved) Object.assign(res, merge3(baseStore, theirs));
+      else { adoptStore(theirs); res.adopted = true; }
+      setHold('old', 0);
+    } else if (unsaved) Object.assign(res, merge3(baseStore, theirs));
+    else { adoptStore(theirs); res.adopted = true; }
+    lastSeen = r.raw; baseStore = theirs; lastSeenGen = gen;
+    return res;
+  }
+  /* 沒有未儲存的修改：直接採用其他分頁的版本（目前選取的序列與「加入到」是各分頁自己的狀態，保留） */
+  function adoptStore(theirs) {
+    const keep = { cur: store.cur, target: store.target, custom: store.custom };
+    const t = JSON.parse(JSON.stringify(theirs));
+    for (const k of Object.keys(store)) delete store[k];
+    Object.assign(store, t);
+    store.target = keep.target || store.target || 'auto';
+    if (!store.breath) store.breath = 8;
+    if (!Array.isArray(store.custom)) store.custom = keep.custom || [];   /* 沒有 custom 欄位（舊版寫入）：保留這裡的常用自訂體式 */
+    if (!store.list.length) store.list.push(tmpSeq());
+    store.cur = store.list.some(q => q.id === keep.cur) ? keep.cur : store.list[0].id;
+  }
+  /* 三方合併：base（兩邊共同的上一版）、mine（這個分頁的記憶體）、theirs（其他分頁剛寫入的）。
+     - 只有一方改過：採用改過的那一方（新增、修改、刪除都一樣）。
+     - 兩邊都改了同一份序列：兩份都保留，對方的版本另存「（另一分頁版本）」。
+     - 一方刪除、另一方修改：保留修改後的版本（不讓刪除吃掉別人的修改）。
+     - 設定（每息秒數等）逐項比較；兩邊都改成不同的值時，以這個分頁為準（較晚寫入的一方）並提示。 */
+  const sig = q => q ? JSON.stringify([q.name, q.items, q.peaks || [], q.memo || '', !!q.example, !!q._tmp]) : '';
+  function merge3(base, theirs, oldWriter) {
+    const B = new Map(((base && base.list) || []).map(q => [q.id, q]));
+    const M = new Map(store.list.map(q => [q.id, q]));
+    const T = new Map(theirs.list.map(q => [q.id, q]));
+    const out = [], extra = [];
+    let conflicts = 0;
+    const clone = q => JSON.parse(JSON.stringify(q));
+    const ids = [...theirs.list.map(q => q.id), ...store.list.map(q => q.id).filter(id => !T.has(id))];
+    for (const id of ids) {
+      const b = B.get(id), m = M.get(id), t = T.get(id);
+      if (oldWriter) {
+        /* 舊版分頁：分不出它是「真的修改」還是「開啟時的舊資料」，所以什麼都不丟 */
+        const same = (x, y) => x && y && sig(x) === sig(y);
+        if (m) out.push(m);                                                  /* 這個分頁的版本一律保留（不接受刪除） */
+        if (!t || same(t, m) || same(t, b)) continue;                        /* 舊分頁沒有這份、內容相同、或和上一版相同（沒改）：不用再加 */
+        if (!m) { out.push(clone(t)); continue; }                            /* 只有舊分頁有、而且和上一版不同：保留 */
+        if ([...M.values(), ...extra].some(x => same(x, t))) continue;      /* 已經有一樣的副本 */
+        const c = clone(t); c.id = newSeqId(); delete c._tmp; c.name = c.name + '（舊版分頁）';
+        extra.push(c); conflicts++;                                          /* 兩邊不同：兩份都留 */
+        continue;
+      }
+      if (m && t) {
+        if (sig(m) === sig(t)) out.push(m);
+        else if (b && sig(b) === sig(m)) out.push(clone(t));                 /* 只有對方改了 */
+        else if (b && sig(b) === sig(t)) out.push(m);                        /* 只有這個分頁改了 */
+        else {                                                               /* 兩邊都改了：兩份都留 */
+          out.push(m);
+          const c = clone(t); c.id = newSeqId(); delete c._tmp;
+          c.name = (c.name + '（另一分頁版本）');
+          extra.push(c); conflicts++;
+        }
+      } else if (m) {
+        if (!b) out.push(m);                                                 /* 這個分頁新增的 */
+        else if (sig(b) !== sig(m)) { out.push(m); conflicts++; }            /* 對方刪除、這裡修改過：保留 */
+        /* 對方刪除、這裡沒改：接受刪除 */
+      } else if (t) {
+        if (!b) out.push(clone(t));                                          /* 對方新增的 */
+        else if (sig(b) !== sig(t)) { out.push(clone(t)); conflicts++; }     /* 這裡刪除、對方修改過：保留 */
+      }
+    }
+    store.list = out.concat(extra);
+    let list = store.list;
+    if (list.some(q => !(q._tmp && !q.items.length))) store.list = list = list.filter(q => !(q._tmp && !q.items.length));
+    if (!list.length) list.push(tmpSeq());
+    if (!list.some(q => q.id === store.cur)) store.cur = list[0].id;
+    /* 設定 */
+    let setConflict = false;
+    const bs = base || {};
+    for (const k of ['breath']) {
+      const bv = bs[k], mv = store[k], tv = theirs[k];
+      if (mv === tv) continue;
+      if (oldWriter) { if (bv !== tv && bv !== mv) setConflict = true; continue; }   /* 舊版分頁：設定保留這個分頁的值 */
+      if (bv === mv) store[k] = tv;
+      else if (bv !== tv) setConflict = true;                                /* 兩邊都改：保留這個分頁的值 */
+    }
+    ['flowAdded', 'mixedAdded'].forEach(k => { if (theirs[k] === true) store[k] = true; });
+    if (Array.isArray(theirs.seeded)) store.seeded = [...new Set((store.seeded || []).concat(theirs.seeded))].slice(0, 50);
+    conflicts += mergeCustomLib(base, theirs, oldWriter);
+    return { conflicts, setConflict };
+  }
+  /* 常用自訂體式庫的三方合併（規則和序列相同）；對方沒有 custom 欄位（舊版寫入）就保留這裡的，不當成刪除 */
+  function libSig(e) { return e ? JSON.stringify([e.n, e.cat || '', e.sec || 0, e.br || 0, e.cue || '']) : ''; }
+  function mergeCustomLib(base, theirs, oldWriter) {
+    if (!Array.isArray(theirs.custom)) return 0;
+    const cs = libSig;
+    const B = new Map(((base && base.custom) || []).map(e => [e.id, e])), M = new Map((store.custom || []).map(e => [e.id, e])), T = new Map(theirs.custom.map(e => [e.id, e]));
+    const out = [], extra = []; let conflicts = 0;
+    const ids = [...theirs.custom.map(e => e.id), ...(store.custom || []).map(e => e.id).filter(id => !T.has(id))];
+    for (const id of ids) {
+      const b = B.get(id), m = M.get(id), t = T.get(id);
+      if (m && t) {
+        if (cs(m) === cs(t)) out.push(m);
+        else if (!oldWriter && b && cs(b) === cs(m)) out.push(Object.assign({}, t));
+        else if (b && cs(b) === cs(t)) out.push(m);
+        else { out.push(m); if (![...M.values(), ...extra].some(x => cs(x) === cs(t))) { extra.push(Object.assign({}, t, { id: newCustomId(), n: (t.n + '（另一分頁版本）').slice(0, LIMITS.cname) })); conflicts++; } }
+      } else if (m) {
+        if (oldWriter || !b || cs(b) !== cs(m)) out.push(m);           /* 對方刪除、這裡沒改：接受刪除（舊版分頁的寫入不算刪除） */
+      } else if (t) {
+        if (!b || cs(b) !== cs(t)) out.push(Object.assign({}, t));
+      }
+    }
+    store.custom = out.concat(extra);
+    return conflicts;
+  }
+  function afterExternal(ab) {
+    /* 其他分頁的修改不進入這個分頁的「上一步」：清空上一步／重做，避免按上一步時把別人的修改蓋掉 */
+    if (hist) { hist.undo = []; hist.redo = []; histBase = histSnap(); updHistBtns(); }
+    if ($('#tabCount')) $('#tabCount').textContent = cur().items.length;
+    if (lastTab === 'builder') {
+      const typing = document.activeElement && document.activeElement.id === 'seqName';
+      if (typing) renderMine(); else renderBuilder();
+    }
+    /* 衝突用不會自動消失的提示（使用者按「知道了」才關閉），一般的同步用 toast */
+    const notes = [];
+    if (ab.conflicts) notes.push('另一個分頁也修改了序列：有 ' + ab.conflicts + ' 份兩邊都改過或被刪除，兩邊的版本都已保留（對方的版本名稱後面標示「另一分頁版本」）。');
+    if (ab.setConflict) notes.push('另一個分頁也改了設定，這裡保留目前分頁的設定。');
+    if (ab.oldWriter && !ab.conflicts) notes.push('一個舊版分頁剛剛寫入了資料；為避免覆蓋，這個分頁的資料都已保留。');
+    if (notes.length) showMergeNote(notes.join(''));
+    else toast(ab.adopted ? '其他分頁已更新序列，已載入最新內容' : '已合併其他分頁的修改');
+  }
+  /* 其他分頁寫入 localStorage 時（同一個瀏覽器） */
+  window.addEventListener('storage', e => {
+    if (e.key !== storeKey) return;                            /* 只處理目前帳號的 key；其他帳號、上一步紀錄不相干 */
+    const ab = absorbExternal();
+    if (ab.err || !ab.changed) return;
+    afterExternal(ab);
+    if (unsaved) persist();                                    /* 合併後的結果（包含這裡還沒存的修改）要寫回去 */
+  });
+
+  /* 儲存失敗：顯示固定的警告列（不是會消失的 toast），可以直接下載記憶體中的完整備份 */
+  function errName(e) { return (e && (e.name || e.code)) || 'Error'; }
+  function saveFailed(err) {
+    const bar = $('#saveWarn'); if (!bar) return;
+    const full = /quota/i.test(errName(err)) || (err && (err.code === 22 || err.code === 1014));
+    $('#saveWarnMsg').textContent = full
+      ? '儲存失敗：瀏覽器的儲存空間已滿。剛才的修改還在這個畫面，但重新整理就會消失，請先下載備份。'
+      : '儲存失敗：瀏覽器不允許這個網站儲存資料（可能是隱私設定或無痕模式）。請先下載備份，避免資料遺失。';
+    bar.hidden = false;
+  }
+  function showMergeNote(msg) {
+    const box = $('#mergeNote'); if (!box) return;
+    const m = $('#mergeNoteMsg');
+    m.textContent = box.hidden ? msg : m.textContent + ' ' + msg;   /* 還沒關掉又有新的衝突：接在後面，不覆蓋 */
+    box.hidden = false;
+  }
+  function saveOk() { const bar = $('#saveWarn'); if (bar) bar.hidden = true; }
+  window.addEventListener('beforeunload', e => { if (unsaved) { e.preventDefault(); e.returnValue = ''; } });
+
+  /* ---------- 版本過渡：避免新舊版本的分頁同時寫入 ----------
+     hold：'' 正常；'checking' 開啟時確認其他分頁的版本（不顯示提示）；'old' 有舊版分頁；'newer' 有更新版本。
+     暫停期間修改只留在記憶體（unsaved），不寫入 localStorage、不清除任何資料；可以隨時下載備份。
+     確認舊版分頁都關閉後，自動和其他分頁的修改合併再寫入。 */
+  var hold = '', holdOld = 0, swPeers = false, peerChecking = false;
+  function setHold(kind, n) {
+    if (hold === 'newer' && kind !== 'newer') return;           /* 更新版本的提示優先，直到重新整理 */
+    hold = kind; if (kind === 'old') holdOld = n || holdOld; renderHold();
+  }
+  function releaseHold() {
+    if (!hold || hold === 'newer') return;
+    hold = ''; holdOld = 0; renderHold();
+    if (unsaved) persist();
+  }
+  function renderHold() {
+    const box = $('#holdNote'); if (!box) return;
+    if (!hold || hold === 'checking') { box.hidden = true; return; }
+    const pending = unsaved ? '你在這個分頁的修改都還在畫面上，但還沒有存到瀏覽器；' : '';
+    $('#holdMsg').textContent = hold === 'newer'
+      ? '網站已有新版本（可能在另一個分頁開啟）。為了避免新舊版本互相覆蓋，這個分頁已暫停儲存。' + pending + '請先下載備份，再重新整理這個分頁。'
+      : '偵測到' + (holdOld ? ' ' + holdOld + ' 個' : '有') + '分頁還開著舊版網站。舊版沒有多分頁合併，為了避免互相覆蓋，這個分頁先暫停儲存。' + pending +
+        '請把其他分頁重新整理或關閉（舊分頁裡的修改都已存在瀏覽器，不會遺失）。' + (swPeers ? '確認舊分頁都關閉後會自動儲存。' : '');
+    $('#holdReload').hidden = hold !== 'newer';
+    $('#holdCheck').hidden = hold !== 'old';
+    $('#holdCheck').textContent = swPeers ? '重新檢查' : '我已關閉舊分頁，繼續儲存';
+    box.hidden = false;
+  }
+  const holdText = () => hold === 'newer' ? '網站已有新版本，請重新整理後再匯入' : '還有舊版分頁開著，請先關閉或重新整理其他分頁再匯入';
+  $('#holdDl').addEventListener('click', backupAll);
+  $('#holdReload').addEventListener('click', () => location.reload());   /* 有未儲存修改時，瀏覽器會先詢問是否離開 */
+  $('#holdCheck').addEventListener('click', () => { if (swPeers) checkPeers(false); else releaseHold(); });
+
+  /* 透過 Service Worker 詢問其他分頁的版本：SW 會傳 ping 給同網站的每個分頁，1.2 起的分頁回覆自己的世代；舊版分頁不會回覆 */
+  const swAsks = new Map();
+  function swAsk(ms) {
+    return new Promise(res => {
+      const c = navigator.serviceWorker && navigator.serviceWorker.controller; if (!c) { res(null); return; }
+      const id = Math.random().toString(36).slice(2);
+      const t = setTimeout(() => { swAsks.delete(id); res(null); }, ms || 2500);
+      swAsks.set(id, r => { clearTimeout(t); swAsks.delete(id); res(r); });
+      try { c.postMessage({ type: 'who', id, gen: APP_GEN }); } catch (e) { clearTimeout(t); swAsks.delete(id); res(null); }
+    });
+  }
+  function onSwMessage(e) {
+    const d = e.data || {};
+    if (d.type === 'ping') {
+      try { e.source && e.source.postMessage({ type: 'pong', nonce: d.nonce, gen: APP_GEN }); } catch (er) { /* */ }
+      if (+d.gen > APP_GEN) setHold('newer');                   /* 更新版本的分頁在詢問：這個分頁比較舊 */
+    } else if (d.type === 'who-result' && swAsks.has(d.id)) swAsks.get(d.id)(d);
+  }
+  const waitCtl = ms => new Promise(res => { const t = setTimeout(res, ms); navigator.serviceWorker.addEventListener('controllerchange', () => { clearTimeout(t); res(); }, { once: true }); });
+  async function checkPeers(initial) {
+    if (peerChecking) return; peerChecking = true;
+    try {
+      let r = await swAsk(2000);
+      if (!r && initial) { await waitCtl(8000); r = await swAsk(2000); }     /* 第一次升級：舊版 SW 不會回答，等新版 SW 接手 */
+      if (!r) { swPeers = false; if (hold === 'checking') releaseHold(); renderHold(); return; }   /* 無法確認：只靠寫入標記偵測 */
+      swPeers = true;
+      const older = r.tabs.filter(t => t.gen < APP_GEN).length;
+      if (+r.swGen > APP_GEN || r.tabs.some(t => t.gen > APP_GEN)) setHold('newer');
+      else if (older) setHold('old', older);
+      else releaseHold();
+    } finally { peerChecking = false; }
+  }
+  function initPeerGuard() {
+    navigator.serviceWorker.addEventListener('message', onSwMessage);
+    navigator.serviceWorker.startMessages();
+    setInterval(() => { if (document.visibilityState === 'visible' && (hold === 'old' || !hold)) checkPeers(false); }, 5000);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkPeers(false); });
+    /* 之後的版本更新：新版 SW 接手時詢問它的版本，比這個分頁新就顯示更新提示並暫停儲存 */
+    navigator.serviceWorker.addEventListener('controllerchange', () => { setTimeout(() => { if (!peerChecking) checkPeers(false); }, 300); });
+  }
 
   /* ---------- undo / redo (whole sequence list, per device) ---------- */
   var HIST_KEY = 'yoga-anatomy-history', HIST_MAX = 30;
@@ -1942,13 +2442,13 @@ function createCloudSync(o) {
   function initHist() {
     hist = { undo: [], redo: [], t: 0 };
     try { const h = JSON.parse(localStorage.getItem(histKey())); if (h && Array.isArray(h.undo) && Array.isArray(h.redo)) { hist.undo = h.undo.slice(-HIST_MAX); hist.redo = h.redo.slice(-HIST_MAX); } } catch (e) { /* */ }
-    histBase = JSON.stringify(store.list);
+    histBase = histSnap();
     updHistBtns();
   }
   function persistHist() { try { localStorage.setItem(histKey(), JSON.stringify({ undo: hist.undo, redo: hist.redo })); } catch (e) { /* storage full: keep in memory */ } }
   function recordHist() {
     if (!hist || histMute) return;
-    const now = JSON.stringify(store.list);
+    const now = histSnap();
     if (now === histBase) return;
     const t = Date.now();
     if (t - hist.t > 800 || !hist.undo.length) { hist.undo.push(histBase); if (hist.undo.length > HIST_MAX) hist.undo.shift(); }
@@ -1959,9 +2459,17 @@ function createCloudSync(o) {
     const u = $('#undoBtn'), r = $('#redoBtn'); if (!u || !hist) return;
     u.disabled = !hist.undo.length; r.disabled = !hist.redo.length;
   }
+  /* 上一步的快照：序列＋常用自訂體式庫（舊版紀錄只有序列陣列，也可以讀） */
+  function histSnap() { return JSON.stringify({ l: store.list, c: store.custom || [] }); }
   function setList(json, msg) {
+    const d = JSON.parse(json);
+    const next = Array.isArray(d) ? d : d.l;
+    if (!Array.isArray(next)) return false;
+    /* 上一步／重做也不能讓資料超過上限 */
+    if (next.some(q => q.items.length > LIMITS.items)) { toast('這一步的序列超過上限，無法回復'); return false; }
     const before = new Set(store.list.map(q => q.id));
-    store.list = JSON.parse(json);
+    store.list = next;
+    if (!Array.isArray(d) && Array.isArray(d.c)) store.custom = d.c;
     const back = store.list.find(q => !before.has(q.id));
     if (back) store.cur = back.id;
     else if (!store.list.some(q => q.id === store.cur)) store.cur = store.list[0].id;
@@ -1970,9 +2478,10 @@ function createCloudSync(o) {
     $('#tabCount').textContent = cur().items.length;
     if (lastTab === 'builder') renderBuilder();
     toast(msg);
+    return true;
   }
-  function undo() { if (!hist || !hist.undo.length) return; hist.redo.push(JSON.stringify(store.list)); setList(hist.undo.pop(), '已回到上一步'); }
-  function redo() { if (!hist || !hist.redo.length) return; hist.undo.push(JSON.stringify(store.list)); setList(hist.redo.pop(), '已重做下一步'); }
+  function undo() { if (!hist || !hist.undo.length) return; const cur0 = histSnap(), j = hist.undo.pop(); if (setList(j, '已回到上一步')) hist.redo.push(cur0); else hist.undo.push(j); persistHist(); updHistBtns(); }
+  function redo() { if (!hist || !hist.redo.length) return; const cur0 = histSnap(), j = hist.redo.pop(); if (setList(j, '已重做下一步')) hist.undo.push(cur0); else hist.redo.push(j); persistHist(); updHistBtns(); }
   document.addEventListener('keydown', e => {
     if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
     const t = e.target, tag = t && t.tagName;
@@ -2019,8 +2528,8 @@ function createCloudSync(o) {
     if (d.breath !== undefined) store.breath = clampInt(d.breath, 3, 20, 8);
     ['flowAdded', 'mixedAdded'].forEach(k => { if (d[k] === true) store[k] = true; });
     if (!store.list.some(q => q.id === store.cur)) store.cur = store.list[0].id;
-    try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* ignore */ }
-    if (hist) histBase = JSON.stringify(store.list);
+    persist();
+    if (hist) histBase = histSnap();
     cloud.lastJson = JSON.stringify(cloudBody());
     $('#tabCount').textContent = cur().items.length;
     if (lastTab === 'builder') {
@@ -2057,28 +2566,89 @@ function createCloudSync(o) {
     setTimeout(() => URL.revokeObjectURL(url), 4000);
   }
   const today = () => new Date().toISOString().slice(0, 10);
-  function backupAll() {
+  /* 備份一律從記憶體中的 store 產生（就算儲存失敗，也能下載到畫面上最新的完整資料） */
+  function backupData() {
     const list = store.list.filter(q => !(q._tmp && !q.items.length)).map(q => { const c = JSON.parse(JSON.stringify(q)); delete c._tmp; return c; });
-    downloadJSON('瑜伽序列備份-' + today() + '.json', { app: 'yoga-anatomy', format: 1, exportedAt: new Date().toISOString(), sequences: list });
-    toast('已下載 ' + list.length + ' 份序列的備份檔');
+    return { app: 'yoga-anatomy', format: 1, exportedAt: new Date().toISOString(), settings: { breath: store.breath || 8, target: store.target || 'auto' }, sequences: list,
+      custom: JSON.parse(JSON.stringify(store.custom || [])) };   /* 常用自訂體式庫（私人資料，只放在使用者自己的備份檔） */
   }
-  /* 把外來的序列併入目前的序列（同 id 同內容略過；同 id 不同內容另存一份），回傳加入幾份 */
-  function mergeSeqs(incoming, suffix) {
+  /* 下載備份。一般只有一個檔案；萬一超過匯入上限，就自動拆成幾個檔案（每個都是完整、可單獨匯入的備份），
+     依序匯入就能分批還原，不必先刪除任何序列。 */
+  function backupParts(d) {
+    const whole = JSON.stringify(d, null, 2);
+    if (byteSize(whole) <= LIMITS.importBytes) return [d];
+    const parts = []; let cur0 = [], size = 4096;
+    for (const q of d.sequences) {
+      const sz = byteSize(JSON.stringify(q, null, 2)) + 16;
+      if (cur0.length && size + sz > LIMITS.importBytes * 0.9) { parts.push(cur0); cur0 = []; size = 4096; }
+      cur0.push(q); size += sz;
+    }
+    if (cur0.length) parts.push(cur0);
+    return parts.map((list, i) => Object.assign({}, d, { part: i + 1, parts: parts.length, sequences: list }));
+  }
+  function backupAll() {
+    const parts = backupParts(backupData());
+    const n = parts.reduce((a, p) => a + p.sequences.length, 0);
+    parts.forEach((p, i) => downloadJSON('瑜伽序列備份-' + today() + (parts.length > 1 ? '-第' + (i + 1) + '之' + parts.length + '份' : '') + '.json', p));
+    toast(parts.length > 1
+      ? '資料較多，已分成 ' + parts.length + ' 個備份檔（共 ' + n + ' 份序列），還原時依序匯入即可'
+      : '已下載 ' + n + ' 份序列的備份檔');
+  }
+  /* 把外來的序列併入目前的序列（同 id 同內容略過；同 id 不同內容另存一份）。
+     全部在副本上完成並檢查：超過上限或寫入失敗時，記憶體和 localStorage 都維持原狀。
+     回傳 { n: 加入幾份, err: 失敗原因 }。opts.settings：備份檔裡的設定（沒有就保留目前設定） */
+  function mergeSeqs(incoming, suffix, opts) {
+    if (hold) return { n: 0, err: holdText() };
+    const bad = checkIncoming(incoming);
+    if (bad) return { n: 0, err: bad };
+    /* 先吸收其他分頁剛寫入的修改，避免以舊資料為基礎寫回去 */
+    const ab = absorbExternal();
+    if (ab.err) return { n: 0, err: storageErrText(ab.err) };
+    if (ab.changed) afterExternal(ab);
+    const list = JSON.parse(JSON.stringify(store.list));
     let n = 0;
     for (const raw of incoming || []) {
       if (!raw || !Array.isArray(raw.items)) continue;
-      if (store.list.length >= LIMITS.seqs) { toast('序列數量已達上限 ' + LIMITS.seqs + ' 份，其餘未匯入'); break; }
       const g = sanitizeSeq(raw, false); if (!g) continue;
       delete g.example; delete g._tmp;
-      const ex = store.list.find(x => x.id === g.id);
+      const ex = list.find(x => x.id === g.id);
       if (ex && seqHash(ex) === seqHash(g)) continue;
       if (ex) { g.id = newSeqId(); g.name = (g.name + suffix).slice(0, LIMITS.name); }
-      if (ex && store.list.some(x => seqHash(x) === seqHash(g))) continue;   /* 同樣內容的副本已經存在：重複匯入不再多存一份 */
-      store.list.push(g); n++;
+      if (ex && list.some(x => seqHash(x) === seqHash(g))) continue;   /* 同樣內容的副本已經存在：重複匯入不再多存一份 */
+      list.push(g); n++;
     }
-    if (n) { store.list = store.list.filter(q => !(q._tmp && !q.items.length)); if (!store.list.some(q => q.id === store.cur)) store.cur = store.list[0].id; save(); if (lastTab === 'builder') renderBuilder(); $('#tabCount').textContent = cur().items.length; }
-    return n;
+    const st = opts && opts.settings;
+    const set = {};
+    if (st && typeof st === 'object') {
+      if (st.breath !== undefined) set.breath = clampInt(st.breath, 3, 20, store.breath || 8);
+      if (st.target === 'auto' || own(MOD, st.target)) set.target = st.target;
+    }
+    /* 常用自訂體式：備份裡有才合併（同樣內容略過，同 id 不同內容另存）；舊備份沒有 custom 欄位就保留現有的 */
+    const cbad = checkCustomLib(opts && opts.custom);
+    if (cbad) return { n: 0, err: cbad };
+    const lib = JSON.parse(JSON.stringify(store.custom || []));
+    let addC = 0;
+    for (const raw of (opts && Array.isArray(opts.custom)) ? opts.custom : []) {
+      const e = sanitizeLibEntry(raw); if (!e) continue;
+      if (lib.some(x => libSig(x) === libSig(e))) continue;
+      if (lib.some(x => x.id === e.id)) e.id = newCustomId();
+      lib.push(e); addC++;
+    }
+    if (lib.length > LIMITS.custom) return { n: 0, err: '常用自訂體式會超過 ' + LIMITS.custom + ' 個的上限，沒有匯入任何資料' };
+    if (!n && !Object.keys(set).length && !addC) return { n: 0 };
+    const kept = list.filter(q => !(q._tmp && !q.items.length));
+    const cand = Object.assign(JSON.parse(JSON.stringify(store)), set, { list: kept.length ? kept : list, custom: lib });
+    if (!cand.list.some(q => q.id === cand.cur)) cand.cur = cand.list[0].id;
+    const w = writeNow(cand);
+    if (!w.ok) return { n: 0, err: storageErrText(w.err) + '，沒有匯入任何序列，原本的序列不受影響' };
+    for (const k of Object.keys(store)) delete store[k];
+    Object.assign(store, cand);
+    unsaved = false; saveOk(); recordHist(); cloudSave(); if (supa) supa.changed();
+    if (lastTab === 'builder') renderBuilder();
+    $('#tabCount').textContent = cur().items.length;
+    return { n, c: addC };
   }
+  function storageErrText(e) { return /quota/i.test(errName(e)) ? '瀏覽器儲存空間不足' : '瀏覽器不允許儲存資料'; }
 
   /* ---------- 舊版 GitHub Gist 同步：已移除 ----------
      品牌網址從來沒有提供輸入 GitHub token 的地方，這段功能已無用途。
@@ -2088,7 +2658,13 @@ function createCloudSync(o) {
   /* ---------- Supabase：Google 登入，跨裝置同步（只在 GitHub Pages 版執行） ---------- */
   function switchStore(key) {
     const target = store.target;
+    /* 舊帳號還有沒寫入的修改：切換前先同步寫一次（寫不進去就留下警告列，資料仍可下載備份） */
+    if (unsaved && key !== storeKey) commitStore();
+    keyGen++;                                                   /* 舊 key 的寫入請求全部作廢 */
     storeKey = key;
+    const rr = readRaw(key);
+    lastSeen = rr.err ? null : rr.raw; baseStore = lastSeen == null ? null : parseStore(lastSeen, key);
+    unsaved = false;
     const s = loadKey(key, key === KEY);
     for (const k of Object.keys(store)) delete store[k];
     Object.assign(store, s || { list: [], breath: 8 });
@@ -2096,7 +2672,7 @@ function createCloudSync(o) {
     if (!store.breath) store.breath = 8;
     if (!store.list.length) store.list.push(tmpSeq());
     if (!store.list.some(q => q.id === store.cur)) store.cur = store.list[0].id;
-    try { localStorage.setItem(key, JSON.stringify(store)); } catch (e) { /* */ }
+    persist();
     initHist();
     $('#tabCount').textContent = cur().items.length;
     if (lastTab === 'builder') renderBuilder();
@@ -2114,8 +2690,8 @@ function createCloudSync(o) {
     if (!out.length) out = [tmpSeq()];
     store.list = out;
     if (!store.list.some(q => q.id === store.cur)) store.cur = store.list[0].id;
-    try { localStorage.setItem(storeKey, JSON.stringify(store)); } catch (e) { /* */ }
-    if (hist) histBase = JSON.stringify(store.list);           // 雲端來的變更不進入上一步
+    persist();
+    if (hist) histBase = histSnap();           // 雲端來的變更不進入上一步
     if (reason !== 'remote' && supa) supa.changed();           // 衝突副本、搬移、範本都要上傳
     $('#tabCount').textContent = cur().items.length;
     if (lastTab === 'builder') {
@@ -2160,7 +2736,7 @@ function createCloudSync(o) {
       : '<div class="acct-me"><span class="acct-guest">未登入</span><button class="btn primary sm acct-g" type="button" id="acctIn"><svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M17.6 9.2c0-.6-.1-1.2-.2-1.8H9v3.4h4.8a4.1 4.1 0 0 1-1.8 2.7v2.2h2.9c1.7-1.6 2.7-3.9 2.7-6.5z"/><path fill="#34A853" d="M9 18c2.4 0 4.5-.8 6-2.2l-2.9-2.2c-.8.5-1.8.9-3.1.9-2.4 0-4.4-1.6-5.1-3.8H.9v2.3A9 9 0 0 0 9 18z"/><path fill="#FBBC05" d="M3.9 10.7a5.4 5.4 0 0 1 0-3.4V5H.9a9 9 0 0 0 0 8z"/><path fill="#EA4335" d="M9 3.6c1.3 0 2.5.5 3.5 1.4l2.6-2.6A9 9 0 0 0 .9 5l3 2.3C4.6 5.2 6.6 3.6 9 3.6z"/></svg>以 Google 登入</button></div>') +
       '<div class="acct-row">' + (hasGuest ? '<button class="btn ghost sm" type="button" id="acctMigrate">把未登入時的序列搬到帳號</button>' : '') +
       '<button class="btn ghost sm" type="button" id="acctBackup">下載全部序列備份</button></div>' +
-      '<details class="acct-priv"><summary>隱私權說明與資料管理</summary>' +
+      '<details class="fold acct-priv"><summary>隱私權說明與資料管理</summary>' +
       '<p>未登入時，序列只存在你這台裝置的瀏覽器。用 Google 登入後，本網站透過 Supabase 保存：你的 Google 帳號 email 與顯示名稱（只用來辨識登入身分），以及你建立的序列內容和少量設定。網站不載入你的 Google 頭像。</p>' +
       '<p>資料庫設定成每個人只能讀寫自己的序列，其他使用者看不到。網站管理者可以從資料庫後台看到儲存的內容，但不會用於其他用途、不會提供給第三方。網站不使用廣告或追蹤程式。</p>' +
       '<p>你可以隨時下載全部序列備份；登入後也可以永久刪除自己的雲端資料與帳號。<a href="privacy.html" target="_blank" rel="noopener">完整隱私權政策</a></p>' +
@@ -2213,7 +2789,7 @@ function createCloudSync(o) {
       try {
         await supa.deleteAccount();
         try { localStorage.removeItem(key); localStorage.removeItem(HIST_KEY + '-' + key.slice(15)); } catch (er) { /* */ }
-        if (keep.length) mergeSeqs(keep, '（原帳號副本）');
+        if (keep.length) { const r = await withLock(storeKey, () => mergeSeqs(keep, '（原帳號副本）')); if (r.err) toast('副本沒有存下來：' + r.err); }
         toast('已永久刪除你的雲端資料與帳號');
       } catch (er) { toast('刪除失敗：' + (classifySyncError(er) === 'offline' ? '目前離線' : '請稍後再試') + '，資料沒有被刪除'); }
     }
@@ -2229,7 +2805,7 @@ function createCloudSync(o) {
       getList: () => store.list,
       setList: applySync,
       getSettings: () => ({ breath: store.breath || 8, seeded: store.seeded || [] }),
-      setSettings: s => { if (s.breath) store.breath = s.breath; store.seeded = s.seeded || []; try { localStorage.setItem(storeKey, JSON.stringify(store)); } catch (e) { /* */ } },
+      setSettings: s => { if (s.breath) store.breath = s.breath; store.seeded = s.seeded || []; persist(); },
       status: (kind, text) => { acctState = { kind, text }; setSync(kind === 'busy' ? 'busy' : kind === 'ok' ? 'ok' : kind === 'guest' ? 'off' : 'err', text); if (acctUser !== undefined && !$('#acctBox').querySelector('#acctOutWrap .acct-warn, #acctDelYes')) renderAcct();   /* 確認對話進行中不重畫，避免使用者的選擇被清掉 */ },
       toast,
       onUser: (user, prev) => { acctUser = user; switchStore(user ? 'yoga-anatomy-u-' + user.id : KEY); renderAcct(); },
@@ -2254,16 +2830,16 @@ function createCloudSync(o) {
       const d = e.data;
       if (!d || typeof d !== 'object' || d.type !== 'bindu-move' || d.app !== 'yoga-anatomy') return;
       done = true;
-      let n = 0, ok = true;
-      try {
-        const size = JSON.stringify(d.sequences || []).length;
-        if (!Array.isArray(d.sequences) || size > LIMITS.importBytes) throw new Error('bad payload');
-        n = mergeSeqs(d.sequences, '（舊網址）');
-      } catch (er) { ok = false; }
-      try { e.source.postMessage({ type: 'bindu-move-done', app: 'yoga-anatomy', ok, count: n }, OLD_ORIGIN); } catch (er) { /* */ }
-      toast(ok ? (n ? '已從舊網址搬來 ' + n + ' 份序列' : '舊網址的序列這裡都已經有了') : '搬家資料格式不正確，沒有匯入');
-      try { history.replaceState(null, '', location.pathname + location.search + '#builder'); } catch (er) { /* */ }
-      route();
+      const src = e.source;
+      const finish = (ok, n, why) => {
+        try { src.postMessage({ type: 'bindu-move-done', app: 'yoga-anatomy', ok, count: n }, OLD_ORIGIN); } catch (er) { /* */ }
+        toast(ok ? (n ? '已從舊網址搬來 ' + n + ' 份序列' : '舊網址的序列這裡都已經有了') : (why ? '沒有匯入：' + why : '搬家資料格式不正確，沒有匯入'));
+        try { history.replaceState(null, '', location.pathname + location.search + '#builder'); } catch (er) { /* */ }
+        route();
+      };
+      let size = Infinity; try { size = byteSize(JSON.stringify(d.sequences || [])); } catch (er) { /* */ }
+      if (!Array.isArray(d.sequences) || size > LIMITS.importBytes) { finish(false, 0); return; }
+      withLock(storeKey, () => mergeSeqs(d.sequences, '（舊網址）')).then(r => finish(!r.err, r.n, r.err), () => finish(false, 0));
     });
     try { window.opener.postMessage({ type: 'bindu-move-ready', app: 'yoga-anatomy' }, OLD_ORIGIN); } catch (e) { /* */ }
   }
@@ -2271,9 +2847,12 @@ function createCloudSync(o) {
   function registerSW() {
     if (!('serviceWorker' in navigator) || window.claude) return;
     if (!/github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) return;
-    let had = !!navigator.serviceWorker.controller;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) toast('網站已更新到最新版本，你的序列不受影響'); had = true; });
-    navigator.serviceWorker.register('sw.js').catch(() => { /* 不影響使用 */ });
+    initPeerGuard();
+    navigator.serviceWorker.register('sw.js').then(() => {
+      /* 開啟時先確認沒有舊版分頁再開始儲存（通常不到 1 秒；第一次升級時最多約 12 秒），期間的修改留在記憶體 */
+      if (!hold) setHold('checking');
+      checkPeers(true);
+    }).catch(() => { /* 不影響使用；沒有 SW 時只靠寫入標記偵測舊版分頁 */ });
   }
 
   /* ---------- 分享網址（與梵文測驗相同的操作方式） ----------
@@ -2285,7 +2864,7 @@ function createCloudSync(o) {
     const url = SITE_URL;
     const SHARE = { title: '瑜伽體式解剖圖譜｜Bindu Yoga・一點瑜伽', text: 'Bindu Yoga・一點瑜伽｜瑜伽體式解剖圖譜\nA little practice, a lifetime of change.', url };
     /* 單一檔案版（Claude Artifact、本機預覽）旁邊沒有 qr.png，就不顯示下載 */
-    if (!document.querySelector('script[src="app.js"]')) { $('#shareDl').hidden = true; $('#shareRow').classList.add('no-dl'); }
+    if (!document.querySelector('script[src="app.js"], script[src^="app.js?"]')) { $('#shareDl').hidden = true; $('#shareRow').classList.add('no-dl'); }
     let opener = null;
     const open = btn => { opener = btn; sheet.hidden = false; $('#shareNative').focus(); };
     const close = () => { sheet.hidden = true; if (opener) opener.focus(); };
@@ -2346,7 +2925,9 @@ function createCloudSync(o) {
   }
   function cur() { return store.list.find(q => q.id === store.cur) || store.list[0]; }
   const breathSec = () => store.breath || 8;
-  const stepDur = s => (s.bt && s.br === 1) ? breathSec() / 2 : s.br * breathSec();
+  /* 自訂體式：有停留秒數就用秒數，否則用呼吸次數（沒填以 5 次估算）；兩者不相加。每個動作和內建體式一樣另加 3 秒轉換 */
+  const stepDur = s => isC(s) ? (s.sec || (s.br || CUSTOM_DEFAULT_BR) * breathSec()) : (s.bt && s.br === 1) ? breathSec() / 2 : s.br * breathSec();
+  const customTime = it => it.sec ? it.sec + ' 秒' : it.br ? it.br + ' 息' : '約 ' + CUSTOM_DEFAULT_BR + ' 息（未設定）';
   const itemDur = it => (stepDur(it) + (it.bt ? 0 : 3)) * (it.reps || 1);
   function fmtMin(sec) { const m = Math.round(sec / 60); return m < 1 ? '不到 1 分鐘' : '約 ' + m + ' 分鐘'; }
 
@@ -2362,8 +2943,10 @@ function createCloudSync(o) {
     if (t === 'builder') renderBuilder();
     if (t === 'breath' && !rendered.breath) { renderBreath(); rendered.breath = 1; }
   }
+  /* 網址 # 後面的內容可能被竄改或編碼不完整（例如 #%E0%A4）：解碼失敗就當作空字串，回到首頁分頁 */
+  function safeHash(h) { try { return decodeURIComponent(h); } catch (e) { return ''; } }
   function route() {
-    const h = decodeURIComponent(location.hash.slice(1)) || 'poses';
+    const h = safeHash(location.hash.slice(1)) || 'poses';
     if (h.indexOf('pose-') === 0) {
       const id = h.slice(5);
       if (!POSE[id]) { location.hash = '#poses'; return; }
@@ -2377,9 +2960,9 @@ function createCloudSync(o) {
   /* ---------- pose grid ---------- */
   const filt = { cat: '', reg: '', q: '' };
   function renderPoses() {
-    $('#catChips').innerHTML = '<button class="chip" type="button" data-cat="" aria-pressed="true">全部</button>' +
+    $('#catChips').innerHTML = '<span class="filter-lbl" aria-hidden="true">體式類型</span><button class="chip" type="button" data-cat="" aria-pressed="true">全部</button>' +
       Object.keys(CATS).map(k => '<button class="chip" type="button" data-cat="' + k + '" aria-pressed="false">' + CATS[k] + '</button>').join('');
-    $('#reg').innerHTML = '<option value="">全部身體部位</option>' + Object.keys(REGIONS).map(k => '<option value="' + k + '">' + REGIONS[k] + '</option>').join('');
+    $('#reg').innerHTML = '<option value="">練到的部位：全部</option>' + Object.keys(REGIONS).map(k => '<option value="' + k + '">練到' + REGIONS[k] + '</option>').join('');
     $('#poseGrid').innerHTML = POSES.map(p =>
       '<article class="card" data-id="' + p.id + '" data-cat="' + p.cat + '" data-reg="' + regionsOf(p).join(' ') + '" data-q="' + esc((p.zh + ' ' + p.sk + ' ' + p.en).toLowerCase()) + '">' +
       '<button class="card-open" type="button" data-open="' + p.id + '"><span class="thumb">' + fig(p.id, 'card') + '</span>' +
@@ -2389,7 +2972,7 @@ function createCloudSync(o) {
   function applyFilter() {
     let n = 0;
     document.querySelectorAll('#poseGrid .card').forEach(c => {
-      const ok = (!filt.cat || c.dataset.cat === filt.cat) && (!filt.reg || c.dataset.reg.split(' ').includes(filt.reg)) && (!filt.q || c.dataset.q.includes(filt.q));
+      const ok = (!filt.cat || c.dataset.cat === filt.cat) && (!filt.reg || c.dataset.reg.split(' ').includes(filt.reg)) && (!filt.q || poseScore(POSE[c.dataset.id], filt.q) >= 0);
       c.hidden = !ok; if (ok) n++;
     });
     $('#poseEmpty').hidden = n > 0;
@@ -2401,7 +2984,7 @@ function createCloudSync(o) {
     applyFilter();
   });
   $('#reg').addEventListener('change', e => { filt.reg = e.target.value; applyFilter(); });
-  $('#q').addEventListener('input', e => { filt.q = e.target.value.trim().toLowerCase(); applyFilter(); });
+  $('#q').addEventListener('input', e => { filt.q = normQ(e.target.value.trim()); applyFilter(); });
 
   /* ---------- detail ---------- */
   const detail = $('#detail');
@@ -2419,17 +3002,20 @@ function createCloudSync(o) {
     detail.innerHTML =
       '<div class="ov-bar"><button class="btn ghost" type="button" data-close>← 返回</button>' +
       '<div style="display:flex;gap:6px"><button class="btn ghost" type="button" data-open="' + prev + '">‹ 上一個</button><button class="btn ghost" type="button" data-open="' + next + '">下一個 ›</button></div></div>' +
-      '<div class="detail"><div><div class="plate-big" id="bigPlate">' + fig(id, 'big') +
+      '<div class="detail">' +
+      '<div class="d-info d-head"><div class="eyebrow">' + CATS[p.cat] + '</div><h2 id="dTitle">' + esc(p.zh) + '</h2><div class="sk">' + esc(p.sk) + '</div><div class="en">' + esc(p.en) + '</div>' +
+      '<div class="tags"><span class="tag">建議停留 ' + p.br + ' 次呼吸</span>' + regionsOf(p).map(r => '<span class="tag">' + REGIONS[r] + '</span>').join('') + '</div></div>' +
+      /* 主要作用肌群放在解剖圖上方：手機上可以同時看到肌肉名稱與圖，點名稱就會在圖上標出 */
+      '<div class="d-info d-mus"><h3>主要作用肌群</h3>' + (mus ? '<div class="mgroup">' + mus + '</div>' : '<p style="color:var(--muted);margin:0">這個體式以全身放鬆為主，沒有特定的作用肌群。</p>') + '</div>' +
+      '<div class="d-fig"><div class="plate-big" id="bigPlate">' + fig(id, 'big') +
       '<div class="plate-cap"><span>' + (p.ang.v === 'f' ? '正面視角' : '側面視角') + '・顏色較深的肢體在遠側・虛線為深層肌</span><span>指向肌肉可看名稱</span></div></div>' +
       '<div class="legend" style="margin-top:10px"><span><i class="sw s"></i>伸展</span><span><i class="sw c"></i>收縮・強化</span><span><i class="sw t"></i>穩定</span></div>' +
       (SUN_STEPS[id] ? '<h3>動作分解（' + SUN_STEPS[id].length + ' 個動作・一個動作配合一次呼吸）</h3>' + sunStrip(id) : '') + '</div>' +
-      '<div class="d-info"><div class="eyebrow">' + CATS[p.cat] + '</div><h2 id="dTitle">' + esc(p.zh) + '</h2><div class="sk">' + esc(p.sk) + '</div><div class="en">' + esc(p.en) + '</div>' +
-      '<div class="tags"><span class="tag">建議停留 ' + p.br + ' 次呼吸</span>' + regionsOf(p).map(r => '<span class="tag">' + REGIONS[r] + '</span>').join('') + '</div>' +
-      '<h3>對身體的益處</h3><ul class="ben">' + p.ben.map(b => '<li>' + esc(b) + '</li>').join('') + '</ul>' +
-      '<h3>主要作用肌群</h3>' + (mus ? '<div class="mgroup">' + mus + '</div>' : '<p style="color:var(--muted);margin:0">這個體式以全身放鬆為主，沒有特定的作用肌群。</p>') +
+      '<div class="d-info d-rest"><h3>對身體的益處</h3><ul class="ben">' + p.ben.map(b => '<li>' + esc(b) + '</li>').join('') + '</ul>' +
       '<h3>注意事項</h3><div class="caution">' + esc(p.cau) + '</div>' +
       '<div class="d-actions"><button class="btn primary" type="button" data-add="' + id + '">＋ 加入我的序列</button></div></div></div>';
     detail.hidden = false; detail.scrollTop = 0;
+    $('#toTop').hidden = true;                                  /* 體式詳細頁有自己的捲動，不顯示回到頂部 */
     document.documentElement.style.overflow = 'hidden';
     const c = detail.querySelector('[data-close]'); if (c) c.focus({ preventScroll: true });
   }
@@ -2450,7 +3036,7 @@ function createCloudSync(o) {
   let tipTimer = 0;
   function showTip(path, x, y) {
     const k = path.dataset.m, m = MUSCLES[k];
-    const id = decodeURIComponent(location.hash.slice(6));
+    const id = safeHash(location.hash.slice(6));
     const p = POSE[id];
     const r = p && p.roles[k];
     tip.innerHTML = '<strong>' + m.zh + '</strong><small>' + m.en + '</small><small>' + (r ? '這個體式中：' + ROLE_TXT[r] : '這個體式中不是主要作用肌') + '</small>';
@@ -2487,7 +3073,7 @@ function createCloudSync(o) {
   const CHANT = Object.create(null); CHANTS.forEach(c => { CHANT[c.id] = c; });
   function chantHTML(c, opts) {
     opts = opts || {};
-    return '<details class="chant"' + (opts.open ? ' open' : '') + '><summary><span class="ch-t">' + esc(c.zh) + '</span><span class="ch-sk">' + esc(c.sk) + '</span>' +
+    return '<details class="fold chant"' + (opts.open ? ' open' : '') + '><summary><span class="ch-t">' + esc(c.zh) + '</span><span class="ch-sk">' + esc(c.sk) + '</span>' +
       '<span class="pill">' + (c.when === 'open' ? '開課' : c.when === 'close' ? '閉課' : '課前・課後皆可') + '</span></summary>' +
       '<p class="ch-use">' + esc(c.use) + '</p><p class="ch-how">' + esc(c.how) + '</p>' +
       '<div class="ch-lines">' + c.lines.map(l => '<div class="ch-l"><span class="ch-sa">' + esc(l[0]) + '</span><span class="ch-zh">' + esc(l[1]) + '</span></div>').join('') + '</div>' +
@@ -2511,21 +3097,21 @@ function createCloudSync(o) {
     const seq = SEQUENCES[ashSel];
     const st = seqStats(flattenSeq(seq));
     let n = 0;
-    const secs = seq.sections.map(sec => {
+    const secs = seq.sections.map((sec, si) => {
       const rows = sec.items.map(it => {
         n++;
         const p = POSE[it.id];
         const label = esc(p.zh) + (it.v ? ' ' + esc(it.v) : '') + (it.sd ? '（' + it.sd + '）' : '');
         const right = [];
-        if (it.cnt) right.push('<span class="mono">' + esc(it.cnt) + '</span>');
         if (it.bt) right.push('<span class="pill ' + (it.bt === '吸' ? 'in' : 'ex') + '">' + it.bt + '</span>' + (it.br > 1 ? ' <span>' + it.br + ' 息</span>' : ''));
         else right.push('<span>' + (it.br != null ? it.br : p.br) + ' 次呼吸' + (it.side ? '・左右' : '') + (it.reps ? ' ×' + it.reps : '') + '</span>');
-        if (it.vc) right.push('<span class="pill">Vinyasa ' + it.vc + '</span>');
         const row = '<button class="step" type="button" data-open="' + it.id + '"><span class="n">' + n + '</span><span class="mini' + (it.sd === '左' ? ' mir' : '') + '">' + fig(it.id, 'mini') + '</span>' +
           '<span class="nm"><strong>' + label + '</strong><span class="sk">' + esc(p.sk) + '</span></span><span class="rt">' + right.join('') + '</span></button>';
-        return SUN_STEPS[it.id] ? '<div class="sun-block">' + row + sunStrip(it.id) + '</div>' : row;
+        return SUN_STEPS[it.id] ? '<div class="sun-block">' + row +
+          fold('sun:' + ashSel + ':' + n, '動作分解（' + SUN_STEPS[it.id].length + ' 個動作・一個動作一次呼吸）', sunStrip(it.id), false, 'sun-fold') + '</div>' : row;
       }).join('');
-      return '<div class="sec-title"><h3>' + sec.title + '</h3>' + (sec.group ? '<span>重複 ' + sec.reps + ' 輪</span>' : '<span>' + sec.items.length + ' 項</span>') + '</div><div class="steps">' + rows + '</div>';
+      return fold('ash:' + ashSel + ':' + si, '<h3>' + sec.title + '</h3>' + (sec.group ? '<span>重複 ' + sec.reps + ' 輪</span>' : '<span>' + sec.items.length + ' 項</span>'),
+        '<div class="steps">' + rows + '</div>', true, 'sec-fold');
     }).join('');
     $('#seqView').innerHTML =
       '<div class="seq-head"><div><h2 style="font-size:24px">' + seq.name + '</h2><p>' + seq.blurb + '</p>' +
@@ -2534,19 +3120,20 @@ function createCloudSync(o) {
       '<div class="ash-chant">' + chantHTML(CHANT['ashtanga-open'], { add: false }) + '</div>' +
       secs + '<div class="ash-chant">' + chantHTML(CHANT['ashtanga-close'], { add: false }) + '</div>' +
       (seq.note ? '<p class="note">' + seq.note + '</p>' : '') +
-      '<p class="note">每個體式停留 5 次呼吸，結束體式停留 10 次呼吸。點任一列可查看解剖圖。</p>';
+      '<p class="note">每個體式停留 5 次呼吸，結束體式停留 10 次呼吸。點任一列可查看解剖圖。</p>' +
+      '';
   }
   $('#seqSwitch').addEventListener('click', e => { const b = e.target.closest('[data-seq]'); if (b) { ashSel = b.dataset.seq; renderAsh(); } });
   $('#seqView').addEventListener('click', e => {
     const seq = SEQUENCES[ashSel];
     if (e.target.closest('#ashCopy')) {
       const items = flattenSeq(seq).map(s => {
-        const note = [s.v, s.sd && s.sd + '側', s.cnt, s.bt && s.bt + '氣'].filter(Boolean).join(' ');
+        const note = [s.v, s.sd && s.sd + '側', s.bt && s.bt + '氣'].filter(Boolean).join(' ');
         const o = { id: s.id, br: s.br, mod: modForSection(s.sec || '') }; if (note) o.note = note; if (s.bt) o.bt = s.bt; return o;
       });
       items.unshift({ id: 'sukhasana', br: 4, mod: 'open', note: '阿斯坦加開課頌 Vande Gurūṇāṁ' });
       items.push({ id: 'sukhasana', br: 4, mod: 'rest', note: '阿斯坦加閉課頌 Maṅgala Mantra' });
-      createSeq(seq.code + ' ' + seq.name + '（副本）', items);
+      if (!createSeq(seq.code + ' ' + seq.name + '（副本）', items)) return;
       cur().memo = chantText(CHANT['ashtanga-open']) + '\n\n' + chantText(CHANT['ashtanga-close']); save();
       location.hash = '#builder';
       toast('已複製成「' + cur().name + '」，可以自由修改');
@@ -2566,8 +3153,9 @@ function createCloudSync(o) {
       '<header><div><h3>' + esc(p.zh) + '</h3><div class="sk">' + esc(p.sk) + '</div></div>' +
       '<div class="brc-tags">' + p.tags.map(t => '<span class="pill">' + BREATH_TAGS[t] + '</span>').join('') + '</div></header>' +
       '<div class="brc-rh"><b>節奏</b>' + esc(p.rhythm) + '<span class="brc-when">建議時機：' + BREATH_WHEN[p.when] + '・約 ' + p.min + ' 分鐘</span></div>' +
-      '<h4>做法</h4><ol>' + p.how.map(s => '<li>' + esc(s) + '</li>').join('') + '</ol>' +
-      '<h4>益處</h4><ul class="ben">' + p.ben.map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>' +
+      fold('br:' + p.id, '做法與益處',
+        '<h4>做法</h4><ol>' + p.how.map(s => '<li>' + esc(s) + '</li>').join('') + '</ol>' +
+        '<h4>益處</h4><ul class="ben">' + p.ben.map(s => '<li>' + esc(s) + '</li>').join('') + '</ul>', false, 'br-fold') +
       '<div class="caution">' + esc(p.cau) + '</div>' +
       '<div class="ch-act"><button class="btn" type="button" data-pran="' + p.id + '">＋ 加入我的序列</button></div></article>').join('');
     applyBrFilter();
@@ -2595,10 +3183,18 @@ function createCloudSync(o) {
   });
 
   /* ---------- builder ---------- */
+  /* 新增序列前檢查上限；超過就提示並且完全不新增（不會只加入一部分） */
+  function canCreate(items) {
+    if (store.list.filter(q => !(q._tmp && !q.items.length)).length >= LIMITS.seqs) { toast('序列數量已達上限 ' + LIMITS.seqs + ' 份，請先刪除不需要的序列'); return false; }
+    if ((items || []).length > LIMITS.items) { toast('這份序列有 ' + items.length + ' 個體式，超過每份 ' + LIMITS.items + ' 個的上限，沒有建立'); return false; }
+    return true;
+  }
   function createSeq(name, items) {
-    const id = 's' + Date.now().toString(36);
-    store.list.push({ id, name, items: items || [], peaks: [] });
+    if (!canCreate(items)) return false;
+    const id = newSeqId();
+    store.list.push({ id, name: String(name).slice(0, LIMITS.name), items: items || [], peaks: [] });
     store.cur = id; save();
+    return true;
   }
   function touched() { const q = cur(); if (q.example) q.example = false; if (q._tmp) delete q._tmp; save(); }
   function insertAt(items, mod) {
@@ -2611,6 +3207,7 @@ function createCloudSync(o) {
   }
   function addToSeq(id, mod, extra) {
     const q = cur();
+    if (q.items.length >= LIMITS.items) { toast('這份序列已有 ' + LIMITS.items + ' 個體式（上限），請先移除一些或建立新序列'); return; }
     const m = mod || (store.target !== 'auto' ? store.target : modOf(id));
     const br = MOD[m].br && POSE[id].br < MOD[m].br && POSE[id].cat !== 'sun' ? MOD[m].br : POSE[id].br;
     const at = insertAt(q.items, m);
@@ -2620,19 +3217,195 @@ function createCloudSync(o) {
     if (lastTab === 'builder' && detail.hidden) { renderMine(); const r = $('#myList').querySelector('.my[data-i="' + at + '"]'); if (r) { r.classList.add('flash'); } }
     toast('已把「' + (extra && extra.note ? extra.note.split('・')[0] : POSE[id].zh) + '」加入「' + MOD[m].zh + '」');
   }
-  let libDone = false;
+  /* ---------- 自訂體式：加入序列、表單 ---------- */
+  function addCustomToSeq(src, opts) {
+    const q = cur();
+    if (q.items.length >= LIMITS.items) { toast('這份序列已有 ' + LIMITS.items + ' 個體式（上限），請先移除一些或建立新序列'); return false; }
+    const c = cleanCustom(src); if (!c) return false;
+    const it = cleanTiming(src, { id: CID, c });
+    const m = (opts && own(MOD, opts.mod)) ? opts.mod : (store.target !== 'auto' ? store.target : (CAT_MOD[c.cat] || 'stand'));
+    it.mod = m;
+    const at = insertAt(q.items, m);
+    q.items.splice(at, 0, it);
+    touched();
+    $('#tabCount').textContent = q.items.length;
+    if (lastTab === 'builder') { renderMine(); const r = $('#myList').querySelector('.my[data-i="' + at + '"]'); if (r) r.classList.add('flash'); }
+    toast('已把「' + c.n + '」加入「' + MOD[m].zh + '」');
+    return true;
+  }
+  let cpf = null;   /* 目前表單的模式：add 加入序列、peak 自訂巔峰體式、item 編輯序列中的一個、lib 編輯常用體式 */
+  function fillSelects() {
+    if ($('#cpCat').options.length) return;
+    $('#cpCat').innerHTML = '<option value="">不指定</option>' + Object.keys(CUSTOM_CATS).map(k => '<option value="' + k + '">' + CUSTOM_CATS[k] + '</option>').join('');
+    $('#cpRef').innerHTML = '<option value="">不選擇（自行編排）</option>' + Object.keys(CATS).filter(c => !['sun', 'rest'].includes(c)).map(c => '<optgroup label="' + CATS[c] + '">' +
+      PEAK_OPTS.filter(p => p.cat === c).map(p => '<option value="' + p.id + '">' + esc(p.zh) + '</option>').join('') + '</optgroup>').join('');
+  }
+  function openCustomForm(mode, d) {
+    fillSelects();
+    d = d || {};
+    const q = cur();
+    let src = { n: d.name || '' };
+    if (mode === 'item') { const it = q.items[d.i]; if (!isC(it)) return; src = Object.assign({}, it.c, { sec: it.sec, br: it.br }); }
+    if (mode === 'lib') { const en = (store.custom || []).find(x => x.id === d.id); if (!en) return; src = en; }
+    if (mode === 'peak' && (q.peaks || []).length >= LIMITS.peaks) { toast('巔峰體式最多 ' + LIMITS.peaks + ' 個'); return; }
+    cpf = { mode, i: d.i, id: d.id };
+    $('#cpTitle').textContent = { add: '新增自訂體式', peak: '自訂巔峰體式', item: '編輯這個自訂體式', lib: '編輯常用自訂體式' }[mode];
+    $('#cpName').value = src.n || '';
+    $('#cpCat').value = src.cat || '';
+    $('#cpSec').value = src.sec || '';
+    $('#cpBr').value = src.br || '';
+    $('#cpCue').value = src.cue || '';
+    $('#cpRef').value = '';
+    $('#cpRefWrap').hidden = mode !== 'peak';
+    $('#cpAddWrap').hidden = mode !== 'peak'; $('#cpAdd').checked = true;
+    $('#cpSaveWrap').hidden = !(mode === 'add' || mode === 'peak'); $('#cpSave').checked = false;
+    $('#cpSubmit').textContent = { add: '加入目前序列', peak: '設為巔峰體式', item: '儲存這個體式（不影響常用體式庫和其他序列）', lib: '儲存常用體式（已建立的序列不受影響）' }[mode];
+    $('#cpErr').hidden = true;
+    const f = $('#cpForm'); f.hidden = false;
+    f.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
+    $('#cpName').focus({ preventScroll: true });
+  }
+  function closeCustomForm() { $('#cpForm').hidden = true; cpf = null; }
+  $('#cpClose').addEventListener('click', closeCustomForm);
+  $('#cpCancel').addEventListener('click', closeCustomForm);
+  $('#cpForm').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!cpf) return;
+    const err = m => { $('#cpErr').textContent = m; $('#cpErr').hidden = false; };
+    const name = $('#cpName').value.trim();
+    if (!name) { err('請輸入體式名稱'); $('#cpName').focus(); return; }
+    const secV = $('#cpSec').value.trim(), brV = $('#cpBr').value.trim();
+    if (secV && !(/^\d+$/.test(secV) && +secV >= 1 && +secV <= LIMITS.sec)) { err('停留秒數請填 1–' + LIMITS.sec + ' 的整數，或留空'); return; }
+    if (brV && !(/^\d+$/.test(brV) && +brV >= 1 && +brV <= 60)) { err('呼吸次數請填 1–60 的整數，或留空'); return; }
+    const src = { n: name, cat: $('#cpCat').value || undefined, sec: secV, br: brV, cue: $('#cpCue').value };
+    const q = cur();
+    const wantSave = !$('#cpSaveWrap').hidden && $('#cpSave').checked;
+    if (wantSave && (store.custom || []).length >= LIMITS.custom) { err('常用體式庫已有 ' + LIMITS.custom + ' 個（上限），請先刪除不需要的，或取消勾選「同時儲存」'); return; }
+    const saveLib = () => { if (wantSave) { store.custom = (store.custom || []).concat(sanitizeLibEntry(Object.assign({ id: newCustomId() }, src))); } };
+    if (cpf.mode === 'add') {
+      if (!addCustomToSeq(src)) { err('無法加入：這份序列已達上限'); return; }
+      if (wantSave) { saveLib(); save(); }
+    } else if (cpf.mode === 'peak') {
+      if ((q.peaks || []).length >= LIMITS.peaks) { err('巔峰體式最多 ' + LIMITS.peaks + ' 個'); return; }
+      if ((q.peaks || []).some(p => typeof p === 'object' && p.c === name)) { err('已經有同名的自訂巔峰體式'); return; }
+      const ref = $('#cpRef').value;
+      const pk = { c: name.slice(0, LIMITS.cname) }; if (own(POSE, ref)) pk.ref = ref;
+      if ($('#cpAdd').checked && q.items.length >= LIMITS.items) { err('這份序列已達上限，請取消勾選「同時加入目前序列」'); return; }
+      q.peaks = (q.peaks || []).concat(pk);
+      saveLib();
+      if ($('#cpAdd').checked) addCustomToSeq(src, { mod: pk.ref ? modOf(pk.ref) : undefined }); else { touched(); renderMine(); }
+      toast('已設定自訂巔峰體式「' + pk.c + '」');
+    } else if (cpf.mode === 'item') {
+      const it = q.items[cpf.i]; if (!isC(it)) { closeCustomForm(); return; }
+      const old = it.c.n;
+      it.c = cleanCustom(src); delete it.sec; delete it.br; cleanTiming(src, it);
+      (q.peaks || []).forEach(p => { if (typeof p === 'object' && p.c === old) p.c = it.c.n; });   /* 同名的自訂巔峰體式一起改名 */
+      touched(); renderMine(); toast('已更新「' + it.c.n + '」（只改這份序列裡的這一個）');
+    } else if (cpf.mode === 'lib') {
+      const idx = (store.custom || []).findIndex(x => x.id === cpf.id); if (idx < 0) { closeCustomForm(); return; }
+      store.custom[idx] = sanitizeLibEntry(Object.assign({ id: cpf.id }, src));
+      save(); toast('已更新常用體式「' + name + '」；已建立的序列不受影響');
+    }
+    closeCustomForm(); renderLib();
+  });
+
+  /* ---------- 體式搜尋：中文、梵文（不分變音符號，Śvānāsana = svanasana）、英文、常見別名 ---------- */
+  const normQ = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\s\-_'’·・（）()]/g, '');
+  const poseKeys = Object.create(null);
+  function keysOf(p) {
+    return poseKeys[p.id] || (poseKeys[p.id] = { zh: normQ(p.zh), sk: normQ(p.sk), en: normQ(p.en), al: normQ(ALIASES[p.id] || '') });
+  }
+  /* 回傳相符程度（數字越小越相符），不相符回傳 -1 */
+  function poseScore(p, q) {
+    if (!q) return 0;
+    const k = keysOf(p);
+    if (k.zh === q || k.sk === q) return 0;
+    if (k.zh.startsWith(q) || k.sk.startsWith(q)) return 1;
+    if (k.al.includes(q)) return 2;
+    if (k.zh.includes(q) || k.sk.includes(q)) return 3;
+    if (k.en.includes(q)) return 4;
+    return -1;
+  }
+  function searchPoses(q, list) {
+    const n = normQ(q);
+    return (list || POSES).map(p => ({ p, s: poseScore(p, n) })).filter(x => x.s >= 0).sort((a, b) => a.s - b.s || POSES.indexOf(a.p) - POSES.indexOf(b.p)).map(x => x.p);
+  }
+
+  /* ---------- 體式庫：每個類別、搜尋結果都先顯示 8 個，每按一次「顯示更多」再多 8 個 ----------
+     切換類別或重新搜尋時回到 8 個。只影響顯示，不寫入任何資料。 */
+  const LIB_PAGE = 8;
+  let libDone = false, libShown = LIB_PAGE, libKey = '';
+  const libRow = p => '<div class="lib-row" data-cat="' + p.cat + '"><span class="mini">' + fig(p.id, 'mini') + '</span>' +
+    '<button class="nm" type="button" data-open="' + p.id + '"><strong>' + esc(p.zh) + '</strong><span class="sk">' + esc(p.sk) + '</span></button>' +
+    '<button class="add" type="button" data-add="' + p.id + '" aria-label="加入' + esc(p.zh) + '">＋</button></div>';
+  const libTimeTxt = e => e.sec ? e.sec + ' 秒' : e.br ? e.br + ' 息' : '';
+  const libCRow = e => '<div class="lib-row lib-c" data-cid="' + esc(e.id) + '"><span class="mini c-ic" aria-hidden="true">' + IC_CUSTOM + '</span>' +
+    '<div class="nm"><strong>' + esc(e.n) + '<span class="c-tag">我的</span></strong><span class="sk">' + esc([e.cat ? CUSTOM_CATS[e.cat] : '', libTimeTxt(e)].filter(Boolean).join('・') || '常用自訂體式') + '</span></div>' +
+    '<span class="c-acts"><button class="ib" type="button" data-cledit="' + esc(e.id) + '" aria-label="編輯常用體式「' + esc(e.n) + '」">✎</button>' +
+    '<button class="ib" type="button" data-cldel="' + esc(e.id) + '" aria-label="從常用體式庫刪除「' + esc(e.n) + '」">✕</button>' +
+    '<button class="add" type="button" data-cladd="' + esc(e.id) + '" aria-label="加入' + esc(e.n) + '">＋</button></span></div>';
+  function libEntries(q, c) {
+    const mine = store.custom || [];
+    if (c === 'mine') {
+      if (!q) return mine.map(e => ({ e }));
+      const n = normQ(q); return mine.filter(e => normQ(e.n).includes(n)).map(e => ({ e }));
+    }
+    const base = c ? POSES.filter(p => p.cat === c) : POSES;
+    const cs = c ? mine.filter(e => e.cat === c) : mine;
+    if (q) {
+      const n = normQ(q);
+      const a = base.map(p => ({ p, s: poseScore(p, n) })).filter(x => x.s >= 0);
+      const b = cs.map(e => { const k = normQ(e.n); return { e, s: k === n ? 0 : k.startsWith(n) ? 1 : k.includes(n) ? 3 : -1 }; }).filter(x => x.s >= 0);
+      return a.concat(b).sort((x, y) => x.s - y.s || (x.p && y.p ? POSES.indexOf(x.p) - POSES.indexOf(y.p) : x.p ? -1 : y.p ? 1 : 0));
+    }
+    const order = c ? base : LIB_COMMON.map(id => POSE[id]).concat(POSES.filter(p => !LIB_COMMON.includes(p.id)));
+    return order.map(p => ({ p })).concat(cs.map(e => ({ e })));
+  }
   function renderLib() {
     if (!libDone) {
-      $('#lcat').innerHTML = '<option value="">全部類別</option>' + Object.keys(CATS).map(k => '<option value="' + k + '">' + CATS[k] + '</option>').join('');
-      $('#libList').innerHTML = POSES.map(p =>
-        '<div class="lib-row" data-cat="' + p.cat + '" data-q="' + esc((p.zh + ' ' + p.sk + ' ' + p.en).toLowerCase()) + '"><span class="mini">' + fig(p.id, 'mini') + '</span>' +
-        '<button class="nm" type="button" data-open="' + p.id + '"><strong>' + esc(p.zh) + '</strong><span class="sk">' + esc(p.sk) + '</span></button>' +
-        '<button class="add" type="button" data-add="' + p.id + '" aria-label="加入' + esc(p.zh) + '">＋</button></div>').join('');
+      $('#lcat').innerHTML = '<option value="">全部類別</option>' + Object.keys(CATS).map(k => '<option value="' + k + '">' + CATS[k] + '</option>').join('') + '<option value="mine">我的常用體式</option>';
       libDone = true;
     }
-    const q = $('#lq').value.trim().toLowerCase(), c = $('#lcat').value;
-    document.querySelectorAll('#libList .lib-row').forEach(r => { r.hidden = !((!c || r.dataset.cat === c) && (!q || r.dataset.q.includes(q))); });
+    const q = $('#lq').value.trim(), c = $('#lcat').value;
+    if (q + '|' + c !== libKey) { libKey = q + '|' + c; libShown = LIB_PAGE; }
+    const all = libEntries(q, c), shown = all.slice(0, libShown);
+    let foot = '';
+    if (all.length > LIB_PAGE) {
+      foot += '<div class="lib-more-row">' + (all.length > libShown ? '<button class="btn ghost sm" type="button" data-libmore="more">顯示更多（再 ' + Math.min(LIB_PAGE, all.length - libShown) + ' 個）</button>' : '') +
+        (libShown > LIB_PAGE ? '<button class="btn ghost sm" type="button" data-libmore="less">收合</button>' : '') + '</div>';
+    }
+    if (!all.length) foot += '<p class="lib-empty">' + (q ? '找不到「' + esc(q) + '」。' : (c === 'mine' ? '還沒有常用自訂體式。' : '')) + '</p>';
+    foot += '<button class="btn ghost sm lib-new" type="button" data-cpnew="' + esc(q) + '">＋ 新增自訂體式' + (q && !all.length ? '「' + esc(q) + '」' : '') + '</button>';
+    $('#libCount').textContent = all.length ? '顯示 ' + shown.length + ' / ' + all.length + ' 個體式' : '';
+    $('#libList').innerHTML = shown.map(x => x.p ? libRow(x.p) : libCRow(x.e)).join('') + foot;
   }
+  $('#libList').addEventListener('click', e => {
+    const b = e.target.closest('[data-libmore]');
+    if (b) { libShown = b.dataset.libmore === 'more' ? libShown + LIB_PAGE : LIB_PAGE; renderLib(); const nb = $('#libList [data-libmore]'); if (nb) nb.focus(); return; }
+    const nw = e.target.closest('[data-cpnew]');
+    if (nw) { openCustomForm('add', { name: nw.dataset.cpnew }); return; }
+    const ca = e.target.closest('[data-cladd]');
+    if (ca) { const en = (store.custom || []).find(x => x.id === ca.dataset.cladd); if (en) addCustomToSeq(en); return; }
+    const ced = e.target.closest('[data-cledit]');
+    if (ced) { openCustomForm('lib', { id: ced.dataset.cledit }); return; }
+    const cd = e.target.closest('[data-cldel]');
+    if (cd) {
+      const idx = (store.custom || []).findIndex(x => x.id === cd.dataset.cldel); if (idx < 0) return;
+      const row = cd.closest('.lib-row'), en = store.custom[idx];
+      if (!row.querySelector('.c-confirm')) {
+        row.insertAdjacentHTML('beforeend', '<span class="c-confirm">從常用體式庫刪除「' + esc(en.n) + '」？已建立的序列不受影響。<button class="btn danger sm" type="button" data-cldelyes="' + esc(en.id) + '">刪除</button><button class="btn ghost sm" type="button" data-cldelno>取消</button></span>');
+        row.querySelector('[data-cldelno]').focus();
+      }
+      return;
+    }
+    if (e.target.closest('[data-cldelno]')) { renderLib(); return; }
+    const cy = e.target.closest('[data-cldelyes]');
+    if (cy) {
+      const idx = (store.custom || []).findIndex(x => x.id === cy.dataset.cldelyes); if (idx < 0) return;
+      const [gone] = store.custom.splice(idx, 1); save(); renderLib();
+      toastUndo('已從常用體式庫刪除「' + gone.n + '」（序列不受影響）', () => { if (!store.custom.some(x => x.id === gone.id) && store.custom.length < LIMITS.custom) { store.custom.splice(Math.min(idx, store.custom.length), 0, gone); save(); renderLib(); } });
+    }
+  });
   $('#lq').addEventListener('input', renderLib);
   $('#lcat').addEventListener('change', renderLib);
 
@@ -2645,6 +3418,7 @@ function createCloudSync(o) {
     renderExamples();
     $('#seqName').value = cur().name;
     resetDel();
+    $('#clearConfirm').hidden = true;
     renderTpl();
     updHistBtns();
     renderModBar();
@@ -2670,6 +3444,20 @@ function createCloudSync(o) {
     items.forEach((it, i) => { const last = out[out.length - 1]; if (last && last.mod === it.mod) last.idx.push(i); else out.push({ mod: it.mod, idx: [i] }); });
     return out;
   }
+  const IC_CUSTOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v7M8 10l4-1 4 1M9 21l3-7 3 7"/></svg>';
+  /* 序列中的自訂體式：簡單圖示、名稱、口令摘要、時間；可以編輯這一個（不影響常用體式庫和其他序列） */
+  function customRow(q, it, i) {
+    const isPeak = (q.peaks || []).some(p => typeof p === 'object' && p.c === it.c.n);
+    return '<div class="my my-c' + (isPeak ? ' peak' : '') + '" draggable="true" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
+      '<span class="mini c-ic" aria-hidden="true">' + IC_CUSTOM + '</span>' +
+      '<div class="nm"><strong>' + (isPeak ? '<span class="pk">巔峰</span>' : '') + esc(it.c.n) + '<span class="c-tag">自訂</span></strong><span>' + esc(it.c.cue || (it.c.cat ? CUSTOM_CATS[it.c.cat] : '自訂體式')) + '</span></div>' +
+      '<div class="ctrl"><span class="c-time">' + customTime(it) + '</span>' +
+      '<button class="ib" type="button" data-cedit="' + i + '" aria-label="編輯自訂體式「' + esc(it.c.n) + '」">✎</button>' +
+      '<span class="brs"><button type="button" data-rp="-1" data-i="' + i + '" aria-label="減少重複次數">−</button><span>×' + (Number(it.reps) || 1) + '</span><button type="button" data-rp="1" data-i="' + i + '" aria-label="增加重複次數">＋</button></span>' +
+      '<button class="ib" type="button" data-mv="-1" data-i="' + i + '"' + (i === 0 ? ' disabled' : '') + ' aria-label="上移">↑</button>' +
+      '<button class="ib" type="button" data-mv="1" data-i="' + i + '"' + (i === q.items.length - 1 ? ' disabled' : '') + ' aria-label="下移">↓</button>' +
+      '<button class="ib" type="button" data-rm="' + i + '" aria-label="移除">✕</button></div></div>';
+  }
   function renderMine() {
     const q = cur();
     $('#exampleFlag').hidden = !q.example;
@@ -2679,6 +3467,7 @@ function createCloudSync(o) {
     const opt = $('#seqPick').querySelector('option[value="' + CSS.escape(q.id) + '"]');
     if (opt) opt.textContent = q.name + '（' + q.items.length + '）';
     const row = (it, i) => {
+      if (isC(it)) return customRow(q, it, i);
       const p = POSE[it.id];
       const isPeak = (q.peaks || []).includes(it.id);
       return '<div class="my' + (isPeak ? ' peak' : '') + '" draggable="true" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
@@ -2690,10 +3479,13 @@ function createCloudSync(o) {
         '<button class="ib" type="button" data-mv="1" data-i="' + i + '"' + (i === q.items.length - 1 ? ' disabled' : '') + ' aria-label="下移">↓</button>' +
         '<button class="ib" type="button" data-rm="' + i + '" aria-label="移除">✕</button></div></div>';
     };
-    $('#myList').innerHTML = q.items.length ? runs(q.items).map(r => {
-      const m = MOD[r.mod] || MOD.stand, key = r.mod + '@' + r.idx[0], closed = collapsed.has(key);
+    const seen = {};
+    const rs = runs(q.items).map(r => Object.assign(r, { key: r.mod + '#' + (seen[r.mod] = (seen[r.mod] || 0) + 1) }));
+    const allClosed = rs.length > 0 && rs.every(r => collapsed.has(r.key));
+    $('#myList').innerHTML = q.items.length ? '<div class="mod-tools"><button class="btn ghost sm" type="button" data-foldall="' + (allClosed ? 'open' : 'close') + '">' + (allClosed ? '全部展開' : '全部收合，只看課程架構') + '</button></div>' + rs.map(r => {
+      const m = MOD[r.mod] || MOD.stand, key = r.key, closed = collapsed.has(key);
       const sec = r.idx.reduce((s, i) => s + itemDur(q.items[i]), 0);
-      return '<div class="mod-sec"><div class="mod-h"><button class="mod-t" type="button" data-collapse="' + key + '" aria-expanded="' + !closed + '"><span class="caret">' + (closed ? '▸' : '▾') + '</span>' + m.zh + '</button>' +
+      return '<div class="mod-sec"><div class="mod-h"><button class="mod-t" type="button" data-collapse="' + key + '" aria-expanded="' + !closed + '"><span class="caret" aria-hidden="true"></span>' + m.zh + '</button>' +
         '<span class="mod-meta">' + r.idx.length + ' 個・' + fmtMin(sec).replace('約 ', '') + '</span><button class="btn ghost sm" type="button" data-target-here="' + r.mod + '">＋ 在這段加入</button></div>' +
         (closed ? '' : '<div class="mod-items">' + r.idx.map(i => row(q.items[i], i)).join('') + '</div>') + '</div>';
     }).join('') : '<p class="empty">還沒有體式。先選上方的模組，再從體式庫或建議體式按「＋」加入；也可以設定巔峰體式，一鍵排出整堂課。</p>';
@@ -2702,10 +3494,15 @@ function createCloudSync(o) {
   }
   $('#myList').addEventListener('click', e => {
     const q = cur();
+    /* 收合只影響顯示（記在記憶體），不呼叫 save()，不改動序列 */
     const c = e.target.closest('[data-collapse]');
-    if (c) { const k = c.dataset.collapse; if (collapsed.has(k)) collapsed.delete(k); else collapsed.add(k); renderMine(); return; }
+    if (c) { const k = c.dataset.collapse; if (collapsed.has(k)) collapsed.delete(k); else collapsed.add(k); renderMine(); const nb = $('#myList').querySelector('[data-collapse="' + CSS.escape(k) + '"]'); if (nb) nb.focus(); return; }
+    const fa = e.target.closest('[data-foldall]');
+    if (fa) { const close = fa.dataset.foldall === 'close'; $('#myList').querySelectorAll('[data-collapse]').forEach(b => { if (close) collapsed.add(b.dataset.collapse); else collapsed.delete(b.dataset.collapse); }); renderMine(); const nb = $('#myList').querySelector('[data-foldall]'); if (nb) nb.focus(); return; }
     const th = e.target.closest('[data-target-here]');
     if (th) { store.target = th.dataset.targetHere; save(); renderModBar(); $('#modBar').scrollIntoView({ block: 'nearest', behavior: reduced ? 'auto' : 'smooth' }); toast('接下來加入的體式會放在「' + MOD[store.target].zh + '」'); return; }
+    const ce = e.target.closest('[data-cedit]');
+    if (ce) { openCustomForm('item', { i: +ce.dataset.cedit }); return; }
     const b = e.target.closest('[data-br],[data-mv],[data-rm],[data-rp]'); if (!b) return;
     if (b.dataset.rm != null) q.items.splice(+b.dataset.rm, 1);
     else if (b.dataset.br != null) { const it = q.items[+b.dataset.i]; it.br = Math.max(1, Math.min(60, it.br + +b.dataset.br)); delete it.bt; }
@@ -2734,11 +3531,25 @@ function createCloudSync(o) {
 
   $('#seqPick').addEventListener('change', e => { store.cur = e.target.value; save(); renderBuilder(); });
   $('#seqName').addEventListener('input', e => { const q = cur(); q.name = e.target.value.trim() || '未命名序列'; touched(); const o = $('#seqPick').querySelector('option[value="' + CSS.escape(q.id) + '"]'); if (o) o.textContent = q.name + '（' + q.items.length + '）'; });
-  $('#newSeq').addEventListener('click', () => { createSeq('我的序列 ' + (store.list.length + 1), []); renderBuilder(); $('#seqName').focus(); $('#seqName').select(); });
+  $('#newSeq').addEventListener('click', () => { if (!createSeq('我的序列 ' + (store.list.length + 1), [])) return; renderBuilder(); $('#seqName').focus(); $('#seqName').select(); });
+  /* 清空：只清空目前這份序列的體式，先確認，清空後可以按「復原」或上一步（Ctrl+Z） */
   $('#clearSeq').addEventListener('click', () => {
+    const q = cur();
+    if (!q.items.length) { toast('目前序列沒有體式'); return; }
+    const box = $('#clearConfirm');
+    box.innerHTML = '<span>清空「' + esc(q.name) + '」的 ' + q.items.length + ' 個體式？其他序列不受影響，清空後可以復原。</span>' +
+      '<button class="btn danger sm" type="button" id="clearYes">清空</button><button class="btn ghost sm" type="button" id="clearNo">取消</button>';
+    box.hidden = false; $('#clearNo').focus();
+  });
+  $('#clearConfirm').addEventListener('click', e => {
+    const box = $('#clearConfirm');
+    if (e.target.closest('#clearNo')) { box.hidden = true; $('#clearSeq').focus(); return; }
+    if (!e.target.closest('#clearYes')) return;
+    box.hidden = true;
     const q = cur(); if (!q.items.length) return;
     const backup = q.items.slice(); q.items = []; touched(); renderMine();
-    toastUndo('已清空「' + q.name + '」', () => { q.items = backup; save(); renderMine(); });
+    toastUndo('已清空「' + q.name + '」', () => { if (q.items.length + backup.length > LIMITS.items) return; q.items = backup.concat(q.items); save(); renderMine(); });
+    $('#clearSeq').focus();
   });
   function toastUndo(msg, undo) {
     const t = $('#toast'); t.innerHTML = esc(msg) + ' <button type="button" style="all:unset;cursor:pointer;text-decoration:underline;margin-left:8px">復原</button>'; t.hidden = false;
@@ -2759,6 +3570,7 @@ function createCloudSync(o) {
     const b = e.target.closest('[data-ex]'); if (!b) return;
     const x = PUBLIC_EXAMPLES.find(t => t.id === b.dataset.ex); if (!x) return;
     if (!store.list.some(q => q.id === x.id)) {
+      if (!canCreate(x.items)) return;
       store.list = store.list.filter(q => !(q._tmp && !q.items.length));
       const c = JSON.parse(JSON.stringify(x)); c.example = true; inferMods(c.items); if (!c.peaks) c.peaks = [];
       store.list.push(c); toast('已載入範例「' + x.name.replace(/^範例：/, '') + '」，修改後就會變成你自己的序列');
@@ -2801,47 +3613,78 @@ function createCloudSync(o) {
     try { navigator.clipboard.writeText(txt).then(() => toast('已複製序列 JSON'), fallback); } catch (er) { fallback(); }
   });
   $('#backupBtn').addEventListener('click', backupAll);
+  $('#saveWarnDl').addEventListener('click', backupAll);
+  $('#mergeNoteX').addEventListener('click', () => { $('#mergeNote').hidden = true; });
+  const MB = () => Math.round(LIMITS.importBytes / 1048576) + ' MB';
   $('#importFile').addEventListener('change', e => {
     const f = e.target.files && e.target.files[0]; if (!f) return;
-    if (f.size > LIMITS.importBytes) { toast('檔案太大（上限 2 MB），無法匯入'); e.target.value = ''; return; }
+    if (f.size > LIMITS.importBytes) { toast('檔案太大（上限 ' + MB() + '），無法匯入'); e.target.value = ''; return; }
     const r = new FileReader();
     r.onload = () => { $('#ioText').value = String(r.result || ''); $('#importBtn').click(); e.target.value = ''; };
     r.readAsText(f);
   });
+  /* 匯入：先在副本上驗證與合併，確認寫入 localStorage 成功後才換掉畫面上的資料；任何一步失敗，原本的序列都不變 */
   $('#importBtn').addEventListener('click', () => {
+    let d;
     try {
       const raw = $('#ioText').value;
-      if (raw.length > LIMITS.importBytes) { toast('檔案太大（上限 2 MB），無法匯入'); return; }
-      const d = JSON.parse(raw);
+      if (byteSize(raw) > LIMITS.importBytes) { toast('檔案太大（上限 ' + MB() + '），無法匯入'); return; }
+      d = JSON.parse(raw);
       if (!d || typeof d !== 'object') throw new Error('bad');
-      if (Array.isArray(d.sequences)) { const n = mergeSeqs(d.sequences, '（匯入）'); toast(n ? '已匯入 ' + n + ' 份序列' : '這些序列都已經在了'); return; }
-      const one = sanitizeSeq(Object.assign(Object.create(null), { name: d.name || '匯入的序列', items: d.items, peaks: d.peaks, memo: d.memo }), false);
-      const items = one.items;
-      if (!items.length) throw new Error('empty');
-      createSeq(one.name, items);
-      cur().peaks = one.peaks;
-      if (one.memo) cur().memo = one.memo;
-      save();
-      renderBuilder(); toast('已匯入 ' + items.length + ' 個體式');
-    } catch (er) { toast('無法匯入：請貼上從這裡匯出的 JSON'); }
+    } catch (er) { toast('無法匯入：請貼上從這裡匯出的 JSON'); return; }
+    let incoming, single = false;
+    if (Array.isArray(d.sequences)) incoming = d.sequences;
+    else {
+      if (!Array.isArray(d.items)) { toast('無法匯入：請貼上從這裡匯出的 JSON'); return; }
+      const one = { name: typeof d.name === 'string' && d.name ? d.name : '匯入的序列', items: d.items, peaks: d.peaks, memo: d.memo };
+      const bad = checkIncoming([one]);
+      if (bad) { toast('無法匯入：' + bad); return; }
+      const g = sanitizeSeq(Object.assign(Object.create(null), one), false);
+      if (!g.items.length) { toast('無法匯入：請貼上從這裡匯出的 JSON'); return; }
+      incoming = [Object.assign({}, one, { id: newSeqId() })]; single = g.items.length;
+    }
+    const key = storeKey;
+    withLock(key, () => key === storeKey ? mergeSeqs(incoming, '（匯入）', { settings: d.settings, custom: d.custom }) : { n: 0, err: '帳號已切換' }).then(r => {
+      if (r.err) { toast('無法匯入：' + r.err); return; }
+      if (single && r.n) { const q = store.list.find(x => x.id === incoming[0].id) || cur(); store.cur = q.id; persist(); renderBuilder(); toast('已匯入 ' + single + ' 個體式'); return; }
+      toast((r.n ? '已匯入 ' + r.n + ' 份序列' : '這些序列都已經在了') + (r.c ? '，以及 ' + r.c + ' 個常用自訂體式' : ''));
+    }, () => toast('無法匯入：請稍後再試'));
   });
 
   /* ---------- peak poses ---------- */
   const PEAK_OPTS = POSES.filter(p => !['sun', 'rest'].includes(p.cat) && !PREP_SKIP.has(p.id));
+  /* 巔峰體式選擇：沒有輸入時顯示推薦（需要較多準備的體式，依類型分組）；輸入時搜尋所有內建體式。
+     巔峰體式的難度取決於課程程度，所以不限制只能選推薦的體式。 */
+  function peakOptsHTML(qs, peaks) {
+    const opt = p => '<button type="button" class="pk-opt" data-peak="' + p.id + '">' + esc(p.zh) + '<span class="sk">' + esc(p.sk) + '</span></button>';
+    if (!qs) return '<div class="pk-lbl">推薦巔峰體式</div><div class="pk-groups">' + PEAK_GROUPS.map(g => {
+      const ids = g.ids.filter(id => !peaks.includes(id));
+      return ids.length ? '<div class="pk-grp"><b>' + esc(g.t) + '</b>' + ids.map(id => opt(POSE[id])).join('') + '</div>' : '';
+    }).join('') + '</div><p class="pk-sub">不在推薦裡的體式也可以直接搜尋，例如初學課程可以選半月式或樹式。</p>' +
+      '<button class="btn ghost sm" type="button" data-cppeak="">＋ 自訂巔峰體式</button>';
+    const res = searchPoses(qs, PEAK_OPTS).filter(p => !peaks.includes(p.id)).slice(0, 12);
+    return (res.length ? '<div class="pk-res">' + res.map(opt).join('') + '</div>' : '<p class="pk-sub">找不到「' + esc(qs) + '」。</p>') +
+      '<button class="btn ghost sm" type="button" data-cppeak="' + esc(qs) + '">＋ 以「' + esc(qs) + '」作為自訂巔峰體式</button>';
+  }
   function renderPeak(q) {
-    const peaks = q.peaks || [];
-    const need = peakNeeds(peaks);
+    const peaks = q.peaks || [], ids = peakIds(peaks);
+    const need = peakNeeds(ids);
     const groups = { s: [], c: [], t: [] }; for (const k in need) groups[need[k]].push(k);
-    const cands = prepCandidates(peaks);
+    const cands = prepCandidates(ids);
+    const noRef = peaks.filter(p => typeof p === 'object' && !p.ref), withRef = peaks.filter(p => typeof p === 'object' && p.ref);
     const inSeq = new Set(q.items.map(it => it.id));
     const byMod = {};
     cands.filter(c => !inSeq.has(c.id)).slice(0, 14).forEach(c => { (byMod[c.mod] = byMod[c.mod] || []).push(c); });
     $('#peakBox').innerHTML =
       '<div class="pk-head"><h3>巔峰體式</h3><span class="pk-sub">一堂課選 2–3 個希望學生完成的體式，其他動作都用來準備它們</span></div>' +
-      '<div class="pk-row">' + peaks.map(id => '<span class="pk-chip"><span class="mini">' + fig(id, 'mini') + '</span><button type="button" class="pk-nm" data-open="' + id + '">' + esc(POSE[id].zh) + '</button><button type="button" class="ib" data-unpeak="' + id + '" aria-label="移除巔峰體式' + esc(POSE[id].zh) + '">✕</button></span>').join('') +
-      (peaks.length < 3 ? '<select id="peakPick" class="field" aria-label="選擇巔峰體式"><option value="">＋ 選擇巔峰體式…</option>' +
-        Object.keys(CATS).filter(c => !['sun', 'rest'].includes(c)).map(c => '<optgroup label="' + CATS[c] + '">' + PEAK_OPTS.filter(p => p.cat === c && !peaks.includes(p.id)).map(p => '<option value="' + p.id + '">' + esc(p.zh) + '</option>').join('') + '</optgroup>').join('') + '</select>' : '') + '</div>' +
-      (peaks.length ? '<div class="pk-need"><div class="pk-lbl">需要準備的肌肉</div>' + ['s', 'c', 't'].filter(r => groups[r].length).map(r =>
+      '<div class="pk-row">' + peaks.map(p => typeof p === 'string'
+        ? '<span class="pk-chip"><span class="mini">' + fig(p, 'mini') + '</span><button type="button" class="pk-nm" data-open="' + p + '">' + esc(POSE[p].zh) + '</button><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(POSE[p].zh) + '">✕</button></span>'
+        : '<span class="pk-chip pk-c"><span class="mini c-ic" aria-hidden="true">' + IC_CUSTOM + '</span><span class="pk-nm">' + esc(p.c) + '<span class="c-tag">自訂</span>' + (p.ref ? '<span class="pk-ref">參考：' + esc(POSE[p.ref].zh) + '</span>' : '') + '</span><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(p.c) + '">✕</button></span>').join('') +
+      '</div>' + (peaks.length < LIMITS.peaks ? '<div class="pk-pick"><input id="peakQ" class="field search" type="search" placeholder="搜尋巔峰體式中文或梵文名稱" aria-label="搜尋巔峰體式（可以選所有內建體式）" autocomplete="off">' +
+        '<div class="pk-opts" id="peakOpts" aria-live="polite">' + peakOptsHTML('', peaks) + '</div></div>' : '') +
+      (noRef.length ? '<p class="pk-sub pk-note">' + noRef.map(p => '「' + esc(p.c) + '」').join('') + '是自訂巔峰體式、沒有選擇參考體式，網站不提供它的肌肉分析與準備動作，請自行編排。</p>' : '') +
+      (withRef.length ? '<p class="pk-sub pk-note">' + withRef.map(p => '「' + esc(p.c) + '」的準備動作是依參考體式「' + esc(POSE[p.ref].zh) + '」建議').join('；') + '，不是自訂體式本身的分析。</p>' : '') +
+      (ids.length ? '<div class="pk-need"><div class="pk-lbl">需要準備的肌肉' + (withRef.length ? '（含參考體式）' : '') + '</div>' + ['s', 'c', 't'].filter(r => groups[r].length).map(r =>
         '<div class="mrow"><span><i class="sw ' + r + '"></i>' + ROLE_TXT[r] + '</span><div class="mchips">' + groups[r].map(k => '<span class="mchip ' + r + '">' + MUSCLES[k].zh + '</span>').join('') + '</div></div>').join('') + '</div>' +
         '<div class="pk-prep"><div class="pk-lbl">建議的準備動作（依模組，點「＋」加入對應模組）</div>' +
         (Object.keys(byMod).length ? MODULES.filter(m => byMod[m.k]).map(m => '<div class="pp-mod"><span class="pp-m">' + m.zh + '</span><div class="pp-list">' + byMod[m.k].map(c =>
@@ -2850,41 +3693,64 @@ function createCloudSync(o) {
         '<div class="pk-act"><button class="btn primary" type="button" id="draftBtn">依巔峰體式排出新序列</button><span class="pk-sub">會另存成新序列，不會改動目前這份</span></div>'
         : '');
   }
-  $('#peakBox').addEventListener('change', e => {
-    if (e.target.id !== 'peakPick' || !e.target.value) return;
-    const q = cur(); q.peaks = (q.peaks || []).concat(e.target.value).slice(0, 3); touched(); renderMine();
-    const p = $('#peakPick'); if (p) p.focus();
+  $('#peakBox').addEventListener('input', e => {
+    if (e.target.id !== 'peakQ') return;
+    $('#peakOpts').innerHTML = peakOptsHTML(e.target.value.trim(), cur().peaks || []);
   });
   $('#peakBox').addEventListener('click', e => {
     const q = cur();
+    const pk = e.target.closest('[data-peak]');
+    if (pk) {
+      if ((q.peaks || []).length >= LIMITS.peaks || (q.peaks || []).includes(pk.dataset.peak)) return;
+      if (!own(POSE, pk.dataset.peak)) return;
+      q.peaks = (q.peaks || []).concat(pk.dataset.peak); touched(); renderMine();
+      toast('已設定巔峰體式「' + POSE[pk.dataset.peak].zh + '」');
+      const nq = $('#peakQ'); if (nq) nq.focus({ preventScroll: true });
+      return;
+    }
+    const cp = e.target.closest('[data-cppeak]');
+    if (cp) { openCustomForm('peak', { name: cp.dataset.cppeak }); return; }
     const u = e.target.closest('[data-unpeak]');
-    if (u) { q.peaks = q.peaks.filter(id => id !== u.dataset.unpeak); touched(); renderMine(); return; }
+    if (u) { q.peaks = q.peaks.filter(p => peakKey(p) !== u.dataset.unpeak); touched(); renderMine(); return; }
     const ad = e.target.closest('[data-addmod]');
     if (ad) { const [id, m] = ad.dataset.addmod.split('|'); addToSeq(id, m); return; }
     if (e.target.closest('#draftBtn')) {
-      const peaks = q.peaks.slice();
-      createSeq('巔峰：' + peaks.map(id => POSE[id].zh.replace(/（.*）/, '')).join('・'), draftForPeaks(peaks));
+      const peaks = JSON.parse(JSON.stringify(q.peaks)), ids = peakIds(peaks);
+      if (!ids.length) return;
+      const items = draftForPeaks(ids);
+      /* 自訂巔峰體式有參考體式時：參考體式只用來建議準備動作，序列中的「巔峰體式」位置換成自訂體式本身 */
+      const builtin = new Set(peaks.filter(p => typeof p === 'string'));
+      peaks.filter(p => typeof p === 'object' && p.ref).forEach(p => {
+        const at = items.findIndex(it => it.id === p.ref && it.note === '巔峰體式');
+        const ci = { id: CID, c: { n: p.c }, mod: at >= 0 ? items[at].mod : 'finish' };
+        if (at >= 0 && !builtin.has(p.ref)) items.splice(at, 1, ci); else items.splice(at >= 0 ? at + 1 : items.length - 2, 0, ci);
+      });
+      if (!createSeq('巔峰：' + peaks.map(p => peakName(p).replace(/（.*）/, '')).join('・'), items)) return;
       cur().peaks = peaks; save(); renderBuilder();
-      toast('已排出新序列，可以再自由調整');
+      toast(peaks.some(p => typeof p === 'object') ? '已排出新序列；自訂巔峰體式的準備動作是依參考體式建議，請再依實際需要調整' : '已排出新序列，可以再自由調整');
     }
   });
 
   /* analysis */
   const INV_IDS = ['salamba-sarvangasana', 'sirsasana', 'sirsasana-b', 'pincha-mayurasana', 'mukta-hasta-sirsasana', 'baddha-hasta-sirsasana', 'halasana'];
-  function renderAnalysis(items, peaks) {
-    peaks = peaks || [];
+  function renderAnalysis(allItems, allPeaks) {
+    /* 序列分析只涵蓋有內建解剖資料的體式：自訂體式不參與肌肉分析與編排提示（時間仍計入總長度） */
+    const items = allItems.filter(it => !isC(it));
+    const nC = allItems.length - items.length;
+    const peaks = (allPeaks || []).filter(p => typeof p === 'string');
     const w = [];
     const cat = i => POSE[items[i].id].cat;
+    const pos = i => allItems.indexOf(items[i]) + 1;   /* 提示中的「第幾個」用畫面上的編號（包含自訂體式） */
     if (items.length) {
       if (!['sun', 'stand'].includes(cat(0)) && !['warm', 'open'].includes(items[0].mod)) w.push('建議以拜日式或站立體式開始，先讓身體暖起來。');
       items.forEach((it, i) => {
         if (cat(i) === 'back' && !['urdhva-mukha'].includes(it.id)) {
           const nx = items[i + 1];
           if (!nx) w.push('序列最後是後彎，建議接前彎、扭轉或休息來中和脊椎。');
-          else if (!['back', 'fold', 'twist', 'rest', 'hip', 'inv'].includes(POSE[nx.id].cat) && nx.id !== 'vinyasa') w.push('第 ' + (i + 1) + ' 個「' + POSE[it.id].zh + '」是後彎，之後建議接前彎或扭轉來中和。');
+          else if (!['back', 'fold', 'twist', 'rest', 'hip', 'inv'].includes(POSE[nx.id].cat) && nx.id !== 'vinyasa') w.push('第 ' + pos(i) + ' 個「' + POSE[it.id].zh + '」是後彎，之後建議接前彎或扭轉來中和。');
         }
         if (cat(i) === 'arm' && !['chaturanga', 'vinyasa', 'nakrasana'].includes(it.id) && i < 3) w.push('「' + POSE[it.id].zh + '」放得很前面，手臂平衡建議在身體暖開之後再做。');
-        if (INV_IDS.includes(it.id)) { const nx = items[i + 1]; if (nx && POSE[nx.id].cat === 'stand') w.push('第 ' + (i + 1) + ' 個「' + POSE[it.id].zh + '」之後直接站起來，建議先接嬰兒式或坐姿讓血壓回穩。'); }
+        if (INV_IDS.includes(it.id)) { const nx = items[i + 1]; if (nx && POSE[nx.id].cat === 'stand') w.push('第 ' + pos(i) + ' 個「' + POSE[it.id].zh + '」之後直接站起來，建議先接嬰兒式或坐姿讓血壓回穩。'); }
       });
       const sv = items.findIndex(it => it.id === 'savasana');
       if (sv >= 0 && items.slice(sv + 1).some(it => !['sukhasana', 'padmasana', 'vajrasana', 'baddha-padmasana'].includes(it.id))) w.push('大休息建議放在序列最後。');
@@ -2902,9 +3768,11 @@ function createCloudSync(o) {
         else if (at > 0) w.push('「' + POSE[pid].zh + '」需要伸展的肌肉，前面都已經準備到了。');
       }
     }
-    const total = items.reduce((a, it) => a + itemDur(it), 0);
-    const head = items.length ? '<li class="ok">共 ' + items.length + ' 個體式，' + fmtMin(total) + '（每息 ' + breathSec() + ' 秒）</li>' : '';
-    $('#warns').innerHTML = head + ([...new Set(w)].slice(0, 8).map(x => '<li>' + esc(x) + '</li>').join('') || (items.length ? '<li class="ok">序列結構看起來很平衡。</li>' : '<li class="ok">加入體式後，這裡會提示編排上要注意的地方。</li>'));
+    (allPeaks || []).filter(p => typeof p === 'object' && !allItems.some(it => isC(it) && it.c.n === p.c)).forEach(p => w.push('自訂巔峰體式「' + p.c + '」還沒有放進序列。'));
+    const total = allItems.reduce((a, it) => a + itemDur(it), 0);
+    const head = (allItems.length ? '<li class="ok">共 ' + allItems.length + ' 個體式，' + fmtMin(total) + '（每息 ' + breathSec() + ' 秒）</li>' : '') +
+      (nC ? '<li class="ok">序列分析只涵蓋有內建解剖資料的體式；' + nC + ' 個自訂體式不列入肌肉分析與編排提示（時間有計入）。</li>' : '');
+    $('#warns').innerHTML = head + ([...new Set(w)].slice(0, 8).map(x => '<li>' + esc(x) + '</li>').join('') || (allItems.length ? '<li class="ok">序列結構看起來很平衡。</li>' : '<li class="ok">加入體式後，這裡會提示編排上要注意的地方。</li>'));
     const load = {};
     for (const it of items) { const p = POSE[it.id]; for (const k in p.roles) { load[k] = load[k] || { s: 0, c: 0 }; load[k][p.roles[k] === 's' ? 's' : 'c'] += it.br * (it.reps || 1); } }
     const arr = Object.keys(load).map(k => ({ k, s: load[k].s, c: load[k].c, t: load[k].s + load[k].c })).sort((a, b) => b.t - a.t).slice(0, 8);
@@ -2915,7 +3783,23 @@ function createCloudSync(o) {
       : '<p style="color:var(--muted);margin:0;font-size:13px">加入體式後會顯示各肌群的累計負荷。</p>';
   }
 
+  /* ---------- 資料說明（頁尾總體參考資料） ---------- */
+  $('#builderNote').textContent = CONTENT_NOTES.builder;
+  /* 頁尾：資料說明與參考來源、使用聲明（全站只在這裡出現一次；個別體式與呼吸法的注意事項留在原位） */
+  const IC_BOOK = '<svg class="fi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C4.5 4 8 4 12 6c4-2 7.5-2 10-.5V19c-2.5-1.5-6-1.5-10 .5-4-2-7.5-2-10-.5z"/><path d="M12 6v13.5"/></svg>';
+  const IC_INFO = '<svg class="fi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>';
+  $('#footRefs').innerHTML =
+    fold('src:footer', IC_BOOK + '資料說明與參考來源',
+      [CONTENT_NOTES.anatomy, CONTENT_NOTES.benefits, CONTENT_NOTES.breath, CONTENT_NOTES.ashtanga, CONTENT_NOTES.chant,
+        '下列參考資料只支持各自標示「適用於」的內容；沒有列出參考資料的內容（包括大部分肌肉作用、體式名稱與練習方法）尚未經過專業教材查證，會持續核對後更新，無法查證的說法會移除。']
+        .map(n => '<p>' + esc(n) + '</p>').join('') + '<p>參考資料：</p><ul>' + Object.keys(REFS).map(refItem).join('') + '</ul>', false, 'note-fold src-fold foot-fold') +
+    fold('disc:footer', IC_INFO + '使用聲明',
+      '<p>本網站提供瑜伽學習及教學備課參考，內容不構成醫療診斷或個別化的運動建議。</p>' +
+      '<p>解剖圖是簡化的教學示意圖，標示的肌肉作用尚未全部經過專業教材查證，實際用到的肌肉會因個人體態與施力方式而不同。</p>' +
+      '<p>' + esc(CONTENT_NOTES.caution) + '</p>', false, 'note-fold foot-fold');
+
   /* ---------- boot ---------- */
+  if (storageReadErr) saveFailed(storageReadErr);   /* 連讀取都不允許（隱私設定等）：一開始就提醒 */
   initHist();
   $('#tabCount').textContent = cur().items.length;
   route();

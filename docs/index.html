@@ -93,7 +93,12 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .btn.ghost { background: transparent; }
 .btn.danger { color: #b3321b; }
 .btn:disabled { opacity: .4; cursor: default; }
-.detail { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.btn[hidden] { display: none; }
+.detail { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-areas: "fig head" "fig mus" "fig rest"; grid-template-rows: auto auto 1fr; column-gap: 28px; align-items: start; }
+.d-head { grid-area: head; }
+.d-mus { grid-area: mus; }
+.d-fig { grid-area: fig; position: sticky; top: 0; }
+.d-rest { grid-area: rest; }
 .plate-big { background: var(--plate); border: 1px solid var(--line); border-radius: 12px; padding: 8px 8px 12px; position: relative; }
 .plate-cap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; padding: 4px 8px 0; font-size: 12px; color: var(--muted); }
 .d-info h2 { font-size: clamp(26px, 3.4vw, 34px); font-weight: 800; }
@@ -153,6 +158,51 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .lib-row .nm strong { font-size: 14px; font-weight: 500; }
 .lib-row .nm span { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
 .lib-row .add { position: static; width: 30px; height: 30px; }
+.pk-pick { margin-top: 10px; }
+.pk-pick .field { width: 100%; box-sizing: border-box; }
+.pk-opts { margin-top: 8px; }
+.pk-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 6px; }
+.pk-grp { border: 1px solid var(--line); border-radius: 10px; padding: 8px; display: flex; flex-direction: column; gap: 2px; background: var(--surface); }
+.pk-grp b { font-size: 13.5px; margin-bottom: 2px; }
+.pk-res { display: flex; flex-direction: column; gap: 2px; }
+.pk-opt { all: unset; cursor: pointer; padding: 5px 6px; border-radius: 6px; font-size: 14px; line-height: 1.3; display: flex; flex-direction: column; }
+.pk-opt .sk { font-size: 12px; color: var(--muted); }
+.pk-opt:hover, .pk-opt:focus-visible { background: var(--accent-soft); outline: none; }
+@media (max-width: 480px) { .pk-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pk-grp .sk { display: none; } }
+.lib-list.lib-short { max-height: none; }
+.lib-count { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+.lib-count:empty { display: none; }
+.lib-more-row { display: flex; gap: 8px; justify-content: center; margin-top: 6px; }
+.lib-new { align-self: center; margin-top: 8px; }
+.c-ic { display: grid; place-items: center; color: var(--accent); background: var(--accent-soft); border-radius: 6px; aspect-ratio: 1.15; }
+.c-ic svg { width: 60%; height: 60%; }
+.c-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 500; vertical-align: middle; }
+.lib-c { grid-template-columns: 52px minmax(0, 1fr) auto; }
+.lib-c .nm { display: flex; flex-direction: column; line-height: 1.3; min-width: 0; }
+.lib-c .nm strong { font-size: 14px; font-weight: 500; }
+.lib-c .nm .sk { font-size: 12px; color: var(--muted); }
+.c-acts { display: inline-flex; gap: 2px; align-items: center; }
+.c-confirm { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; padding: 4px 2px; }
+.my-c .mini { width: 46px; }
+.c-time { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.pk-c .pk-nm { display: inline-flex; flex-direction: column; font-size: 14px; }
+.pk-ref { font-size: 12px; color: var(--muted); }
+.pk-note { margin: 8px 0 0; }
+.cp-form { display: flex; flex-direction: column; gap: 10px; margin: 0 0 14px; padding: 14px; border: 1px solid var(--accent); border-radius: 12px; background: var(--surface); }
+.cp-form[hidden] { display: none; }
+.cp-head { display: flex; justify-content: space-between; align-items: center; }
+.cp-head h3 { font-size: 17px; }
+.cp-f { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; font-weight: 500; min-width: 0; }
+.cp-f .field { width: 100%; box-sizing: border-box; font-weight: 400; }
+.cp-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.cp-rule, .cp-priv, .cp-help { margin: 0; font-size: 12.5px; color: var(--muted); font-weight: 400; }
+.cp-chk { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+.cp-err { margin: 0; color: #b3321b; font-size: 13.5px; }
+.cp-err[hidden] { display: none; }
+.cp-act { display: flex; gap: 8px; flex-wrap: wrap; }
+.lib-hint { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); }
+.lib-more { align-self: center; margin-top: 6px; }
+.lib-empty { margin: 8px 4px; font-size: 13.5px; color: var(--muted); }
 .seq-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
 .seq-bar .field { flex: 1 1 160px; }
 .mylist { display: flex; flex-direction: column; gap: 6px; min-height: 60px; }
@@ -300,7 +350,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .mod-h { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding: 4px 0; }
 .mod-t { all: unset; cursor: pointer; font-family: var(--f-display); font-size: 15px; font-weight: 600; display: inline-flex; gap: 6px; align-items: center; }
 .mod-t:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
-.caret { font-size: 11px; color: var(--muted); width: 10px; }
 .mod-meta { font-size: 12px; color: var(--muted); flex: 1; }
 .btn.sm { padding: 3px 9px; font-size: 12.5px; }
 .mod-items { display: flex; flex-direction: column; gap: 6px; }
@@ -345,10 +394,64 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .sun-step .sun-fig { display: block; width: 100%; background: var(--plate); border-radius: 6px; }
 .sun-step strong { font-weight: 500; font-size: 12.5px; }
 .sun-n { font-family: var(--f-mono); font-size: 11px; color: var(--muted); }
+.save-warn { position: sticky; top: 0; z-index: 45; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 12px; padding: 10px 14px; border: 1px solid #b5562b; border-radius: 10px; background: #fbeee6; color: #6b2f12; font-size: 14px; line-height: 1.5; }
+.save-warn[hidden] { display: none; }
+.save-warn p { margin: 0; flex: 1 1 240px; min-width: 0; }
+.save-warn .btn { border-color: #b5562b; color: #6b2f12; background: #fff; }
+.merge-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 12px; padding: 10px 14px; border: 1px solid var(--accent); border-radius: 10px; background: var(--surface); color: var(--ink); font-size: 14px; line-height: 1.5; }
+.merge-note[hidden] { display: none; }
+.merge-note p { margin: 0; flex: 1 1 240px; min-width: 0; }
+/* ===== 展開／收合：全站一致的箭頭與操作方式（只影響顯示，不影響任何資料） ===== */
+details.fold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::before, .caret { content: ''; flex: none; width: 7px; height: 7px; margin: 0 4px 0 2px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; }
+details.fold[open] > summary::before, [aria-expanded="true"] > .caret { transform: rotate(45deg); }
+details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { details.fold > summary::before, .caret { transition: none; } }
+.sec-fold { margin: 26px 0 0; }
+.sec-fold > summary { padding-bottom: 6px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.sec-fold > summary h3 { font-size: 19px; font-weight: 600; }
+.sec-fold > summary span { font-size: 13px; color: var(--muted); }
+.sun-fold > summary { font-size: 13px; color: var(--muted); padding: 2px 0; }
+.sun-fold > .sun-strip { margin-top: 6px; }
+.br-fold { margin-top: 10px; }
+.br-fold > summary { font-size: 14px; font-weight: 600; }
+.note-fold { margin-top: 10px; font-size: 13.5px; color: var(--muted); }
+.note-fold > summary { color: var(--ink); font-weight: 500; }
+.src-fold ul { margin: 6px 0 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
+.src-fold li { line-height: 1.55; }
+.src-fold a { color: var(--accent); overflow-wrap: anywhere; }
+.src-fold .src-use { display: block; color: var(--muted); font-size: 13px; }
+.src-hint { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+.bf-refs { max-width: 70ch; margin: 0 auto 18px; text-align: left; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.foot-fold { margin: 0; padding: 12px 16px; }
+.foot-fold + .foot-fold { border-top: 1px solid var(--line); }
+.foot-fold > summary { font-weight: 600; color: var(--ink); justify-content: flex-start; }
+.foot-fold .fi { width: 17px; height: 17px; color: var(--muted); flex: none; }
+.src-fold .src-applies { display: block; font-size: 12.5px; color: var(--accent); }
+.note-fold p { margin: 6px 0 0; max-width: 75ch; line-height: 1.6; }
+.mod-tools { display: flex; justify-content: flex-end; margin-bottom: 4px; }
+.tool-icons { display: inline-flex; gap: 6px; }
+.icon-btn { width: 38px; height: 38px; display: inline-grid; place-items: center; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; padding: 0; }
+.icon-btn svg { width: 18px; height: 18px; }
+.icon-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.icon-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.icon-btn:disabled { opacity: .35; cursor: default; }
+@media (pointer: coarse) { .icon-btn { width: 42px; height: 42px; } }
+.clear-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); font-size: 14px; }
+.clear-confirm[hidden] { display: none; }
+.filter-lbl { font-size: 12.5px; color: var(--muted); margin-right: 2px; align-self: center; }
+/* 回到頂部：往上捲動時才出現，往下捲或接近頂部時隱藏，避免擋住操作按鈕 */
+.to-top { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 72px); z-index: 30; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--accent); display: grid; place-items: center; box-shadow: 0 2px 10px rgba(27,36,34,.18); cursor: pointer; }
+.to-top[hidden] { display: none; }
+.to-top svg { width: 20px; height: 20px; }
 .toast { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 20px); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 9px 16px; border-radius: 999px; font-size: 14px; z-index: 50; max-width: calc(100% - 32px); }
 
 @media (max-width: 860px) {
   .detail, .builder { grid-template-columns: minmax(0, 1fr); }
+  .detail { grid-template-areas: "head" "mus" "fig" "rest"; grid-template-rows: none; }
+  .d-fig { position: static; margin-top: 14px; }
+  .d-mus h3 { margin-top: 14px; }
   .lib-list { max-height: 46vh; }
   .seq-head { grid-template-columns: minmax(0, 1fr); }
 }
@@ -391,12 +494,15 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   </nav>
 
   <main>
+    <div class="save-warn" id="saveWarn" role="alert" hidden><p id="saveWarnMsg">儲存失敗，請先下載備份，避免資料遺失。</p><button class="btn sm" type="button" id="saveWarnDl">下載目前序列備份</button></div>
+    <div class="save-warn hold-note" id="holdNote" role="alert" hidden><p id="holdMsg"></p><button class="btn sm" type="button" id="holdDl">下載目前序列備份</button><button class="btn sm" type="button" id="holdCheck">重新檢查</button><button class="btn sm" type="button" id="holdReload" hidden>重新整理這個分頁</button></div>
+    <div class="merge-note" id="mergeNote" role="status" hidden><p id="mergeNoteMsg"></p><button class="btn sm" type="button" id="mergeNoteX">知道了</button></div>
     <section id="v-poses">
       <div class="filters">
         <input id="q" class="field search" type="search" placeholder="搜尋中文、梵文或英文名稱" aria-label="搜尋體式">
-        <select id="reg" class="field" aria-label="身體部位"><option value="">全部身體部位</option></select>
+        <select id="reg" class="field" aria-label="依練到的身體部位篩選"><option value="">練到的部位：全部</option></select>
       </div>
-      <div class="chips" id="catChips" role="group" aria-label="體式類別" style="margin-bottom:16px"></div>
+      <div class="chips" id="catChips" role="group" aria-label="體式類型" style="margin-bottom:16px"></div>
       <div class="grid" id="poseGrid"></div>
       <p class="empty" id="poseEmpty" hidden>沒有符合的體式。試試其他關鍵字或清除篩選。</p>
     </section>
@@ -411,10 +517,12 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
         <div class="panel">
           <h2>體式庫</h2>
           <div class="filters" style="margin:0">
-            <input id="lq" class="field search" type="search" placeholder="搜尋體式" aria-label="搜尋體式庫">
+            <input id="lq" class="field search" type="search" placeholder="搜尋體式中文或梵文名稱" aria-label="搜尋體式庫（中文或梵文名稱）" aria-describedby="lqHint">
             <select id="lcat" class="field" aria-label="類別"><option value="">全部類別</option></select>
           </div>
-          <div class="lib-list" id="libList"></div>
+          <p class="lib-hint" id="lqHint">例如：下犬、戰士二、Adho Mukha、svanasana</p>
+          <p class="lib-count" id="libCount" aria-live="polite"></p>
+          <div class="lib-list" id="libList" aria-live="polite"></div>
         </div>
         <div class="panel">
           <div class="sync" id="syncStatus" hidden></div>
@@ -426,29 +534,49 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
             <span id="delWrap"><button class="btn ghost danger" id="delSeq" type="button">刪除</button></span>
           </div>
           <div class="seq-bar">
-            <input id="seqName" class="field" type="text" aria-label="序列名稱" placeholder="序列名稱">
-            <button class="btn ghost" id="undoBtn" type="button" title="上一步（Ctrl+Z）" disabled>↶ 上一步</button>
-            <button class="btn ghost" id="redoBtn" type="button" title="下一步（Ctrl+Shift+Z）" disabled>↷ 下一步</button>
-            <button class="btn ghost" id="clearSeq" type="button">清空</button>
+            <input id="seqName" class="field" type="text" aria-label="序列名稱" placeholder="序列名稱" maxlength="120">
+            <span class="tool-icons" role="group" aria-label="編輯工具">
+              <button class="icon-btn" id="undoBtn" type="button" aria-label="上一步" title="上一步（Ctrl+Z）" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+              <button class="icon-btn" id="redoBtn" type="button" aria-label="下一步" title="下一步（Ctrl+Shift+Z）" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button>
+              <button class="icon-btn" id="clearSeq" type="button" aria-label="清空目前序列" title="清空目前序列"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg></button>
+            </span>
             <span id="tplWrap"></span>
           </div>
+          <div class="clear-confirm" id="clearConfirm" role="alert" hidden></div>
+          <form class="cp-form" id="cpForm" hidden novalidate aria-labelledby="cpTitle">
+            <div class="cp-head"><h3 id="cpTitle">新增自訂體式</h3><button type="button" class="ib" id="cpClose" aria-label="關閉自訂體式表單">✕</button></div>
+            <label class="cp-f">體式名稱 *<input id="cpName" class="field" type="text" maxlength="60" autocomplete="off" required></label>
+            <label class="cp-f">體式類型（選填）<select id="cpCat" class="field"></select></label>
+            <div class="cp-row">
+              <label class="cp-f">停留秒數（選填）<input id="cpSec" class="field" type="number" min="1" max="600" inputmode="numeric"></label>
+              <label class="cp-f">呼吸次數（選填）<input id="cpBr" class="field" type="number" min="1" max="60" inputmode="numeric"></label>
+            </div>
+            <p class="cp-rule" id="cpRule">若同時填寫秒數及呼吸次數，將以秒數為準。都沒填時，以 5 次呼吸估算。</p>
+            <label class="cp-f">教學口令與備註（選填）<textarea id="cpCue" class="field" maxlength="300" rows="3" placeholder="吸吐氣、手腳位置、視線、動作變化…"></textarea></label>
+            <label class="cp-f" id="cpRefWrap" hidden>參考體式（選填）<select id="cpRef" class="field"></select><span class="cp-help">只用來建議準備動作，不會當成這個自訂體式的肌肉分析。不選就由你自行編排。</span></label>
+            <label class="cp-chk" id="cpAddWrap" hidden><input type="checkbox" id="cpAdd" checked> 同時加入目前序列</label>
+            <label class="cp-chk" id="cpSaveWrap"><input type="checkbox" id="cpSave"> 同時儲存至我的常用體式庫</label>
+            <p class="cp-priv">自訂體式是你的私人資料，只存在這台裝置的瀏覽器（和備份檔），不會加入公開體式圖譜。</p>
+            <p class="cp-err" id="cpErr" role="alert" hidden></p>
+            <div class="cp-act"><button type="submit" class="btn primary" id="cpSubmit">加入目前序列</button><button type="button" class="btn ghost" id="cpCancel">取消</button></div>
+          </form>
           <div id="exampleFlag" class="example-flag" hidden>這是公開範例序列。修改後會變成你自己的序列（只存在這台裝置）。</div>
           <p class="empty-hint" id="emptyHint" hidden>這是你的空白序列，只存在這台裝置的瀏覽器。從體式庫按「＋」加入體式，或從下方載入公開範例。</p>
-          <details class="ex-panel" id="exPanel">
+          <details class="fold ex-panel" id="exPanel">
             <summary>公開範例序列（可自行載入）</summary>
             <p>網站內建的範例，任何人都看得到。載入後會複製一份到你的序列清單，不會影響其他人。</p>
             <ul class="ex-list" id="exList"></ul>
           </details>
-          <details class="memo" id="memo" hidden></details>
+          <details class="fold memo" id="memo" hidden></details>
           <div class="peak-box" id="peakBox"></div>
           <div class="mod-bar" id="modBar"></div>
           <div class="mod-panel" id="modPanel" hidden></div>
           <div class="mylist" id="myList"></div>
           <div class="summary">
-            <div><h3>編排提示</h3><ul class="warns" id="warns"></ul></div>
+            <div><h3>編排提示</h3><ul class="warns" id="warns"></ul><p class="src-hint" id="builderNote"></p></div>
             <div><h3>身體部位負荷（依呼吸數加權）</h3><div class="bars" id="bars"></div></div>
           </div>
-          <details class="io">
+          <details class="fold io">
             <summary>匯出／匯入序列（JSON）</summary>
             <textarea id="ioText" class="field" aria-label="序列 JSON"></textarea>
             <div class="row">
@@ -474,10 +602,11 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
     </section>
   </main>
   <footer class="brand-foot">
+    <div class="bf-refs" id="footRefs"></div>
     <svg class="bf-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 12.6c-2.9 0-5.9 3-5.9 5.6 0 1.8 1.3 2.8 2.9 2.8 1.2 0 2-.7 3-.7s1.8.7 3 .7c1.6 0 2.9-1 2.9-2.8 0-2.6-3-5.6-5.9-5.6z"/><ellipse cx="4.9" cy="10.4" rx="1.75" ry="2.25" transform="rotate(-24 4.9 10.4)"/><ellipse cx="9" cy="5.6" rx="1.9" ry="2.45" transform="rotate(-8 9 5.6)"/><ellipse cx="15" cy="5.6" rx="1.9" ry="2.45" transform="rotate(8 15 5.6)"/><ellipse cx="19.1" cy="10.4" rx="1.75" ry="2.25" transform="rotate(24 19.1 10.4)"/></svg>
     <p><b>Bindu Yoga・一點瑜伽</b></p>
     <p><i>A little practice, a lifetime of change.</i></p>
-    <p class="bf-ver">Version <span id="appVersion">1.1</span> · <span id="appDate">2026.12.02</span></p>
+    <p class="bf-ver">Version <span id="appVersion">1.2</span> · <span id="appDate">2026.12.02</span></p>
     <p class="bf-links"><button class="linkbtn" type="button" data-share-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 20h1M20 14h1"/></svg>分享網站</button><a href="privacy.html" id="privacyLink" hidden>隱私權政策</a></p>
     <p class="bf-free">免費的瑜伽學習工具，沒有廣告、不收費。</p>
   </footer>
@@ -501,6 +630,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 
 <div class="overlay" id="detail" hidden role="dialog" aria-modal="true" aria-labelledby="dTitle"></div>
 <div class="tip" id="tip" hidden></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到頁面頂端" title="回到頂端" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <div class="toast" id="toast" hidden role="status"></div>
-<script src="app.js"></script>
+<script src="app.js?v=2fd0b2585a98"></script>
 </body></html>
