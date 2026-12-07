@@ -397,7 +397,7 @@ P('surya-b', 'Surya Namaskara B', '拜日式 B', 'Sun Salutation B', 'sun',
   'psoas ham calf lat pec', 'quad gmax tri delt erec', 'add obl',
   '加入椅子式和戰士一式，進一步強化下肢|17 個連續動作，作為整堂課的暖身|反覆伸展髖屈肌，平衡久坐造成的緊繃',
   '戰士式前膝對齊腳尖；膝蓋不適時減少屈膝幅度', 21);
-P('vinyasa', 'Vinyasa', '串連（跳回・跳過）', 'Half Vinyasa', 'sun',
+P('vinyasa', 'Vinyasa', '串連', 'Half Vinyasa', 'sun',
   { t1: 88, t2: 90, hd: 95, a1: -88, a2: 2, ah: 90, l1: -78, l2: -78, lf: -15 },
   'rect psoas', 'tri pec serr rect delt', 'quad erec',
   '在坐姿體式之間重新暖身，維持熱能|重置脊椎和骨盆，左右兩側之間做中和|鍛鍊跳回、跳過需要的核心和手臂力量',
@@ -536,12 +536,12 @@ P('janu-sirsasana-a', 'Janu Sirsasana A', '頭碰膝前彎 A', 'Head-to-Knee A',
   'ham erec add rot lat', 'psoas', 'obl',
   '單側伸展大腿後側和下背|開展彎曲腿的髖部和內收肌|傳統上用來讓身心安靜下來',
   '彎曲腿的膝蓋不要懸空太高，可在下方墊支撐');
-P('janu-sirsasana-b', 'Janu Sirsasana B', '頭碰膝前彎 B（坐腳跟）', 'Head-to-Knee B', 'fold',
+P('janu-sirsasana-b', 'Janu Sirsasana B', '頭碰膝前彎 B', 'Head-to-Knee B', 'fold',
   { t1: 116, t2: 106, hd: 98, ag: 'mf', ae: -1, l1: 84, l2: -84, lf: -170, m1: 78, m2: 78, mf: 175, seat: false },
   'ham erec add rot', 'psoas', 'obl',
   '會陰坐在腳跟上，啟動根鎖（Mula Bandha）|伸展大腿後側和背部',
   '腳踝不適時減少坐上去的重量');
-P('janu-sirsasana-c', 'Janu Sirsasana C', '頭碰膝前彎 C（腳趾著地）', 'Head-to-Knee C', 'fold',
+P('janu-sirsasana-c', 'Janu Sirsasana C', '頭碰膝前彎 C', 'Head-to-Knee C', 'fold',
   { t1: 116, t2: 106, hd: 98, ag: 'mf', ae: -1, l1: 62, l2: -150, lf: 20, m1: 82, m2: 82, mf: 175 },
   'ham erec rot add tib', 'psoas', 'obl',
   '強烈伸展腳趾、腳踝和髖部外旋|強化足弓|鍛鍊膝關節在扭轉中的控制',
@@ -556,12 +556,12 @@ P('marichyasana-b', 'Marichyasana B', '聖哲馬里奇 B', 'Marichi B', 'hip',
   'rot gmax erec pec delt', 'psoas', 'add',
   '結合半蓮花和前彎，深度開展髖部|蓮花腳跟靠近下腹；傳統上認為能刺激消化（尚未經充分研究證實）|綁手打開肩膀',
   '蓮花那側的膝蓋要有支撐，疼痛就停止');
-P('marichyasana-c', 'Marichyasana C', '聖哲馬里奇 C（扭轉）', 'Marichi C', 'twist',
+P('marichyasana-c', 'Marichyasana C', '聖哲馬里奇 C', 'Marichi C', 'twist',
   { v: 'tw', cv: 'f', face: 'f', t1: 178, t2: 180, hd: 180, ao: -12, bo: 12, bg: [-14, -8], be: 1, ag: [-14, -8], ae: -1, l1: 142, l2: 2, lf: 92, m1: 88, m2: 88, mf: 175 },
   'obl erec gmax pec', 'obl erec', 'add rect',
   '扭轉脊椎，維持椎間盤的活動|傳統上認為能刺激消化（尚未經充分研究證實）|打開胸口和肩膀',
   '先坐高延長脊椎再扭轉；不要用手臂撬');
-P('marichyasana-d', 'Marichyasana D', '聖哲馬里奇 D（蓮花扭轉）', 'Marichi D', 'twist',
+P('marichyasana-d', 'Marichyasana D', '聖哲馬里奇 D', 'Marichi D', 'twist',
   { v: 'tw', cv: 'f', face: 'f', t1: 178, t2: 180, hd: 180, ao: -12, bo: 12, bg: [-14, -8], be: 1, ag: [-14, -8], ae: -1, l1: 142, l2: 2, lf: 92, m1: 86, m2: -92, mf: -80 },
   'obl erec rot gmax pec', 'obl', 'add rect',
   '初級序列中最深的扭轉，結合髖外旋|提升脊椎和髖部的整體活動度',
@@ -626,7 +626,7 @@ P('urdhva-mukha-paschimottanasana', 'Urdhva Mukha Paschimottanasana', '上舉坐
   'ham calf erec', 'psoas rect', 'obl',
   '結合平衡和前彎|強化腹部，伸展身體後側|練習在坐骨上保持平衡',
   '下背不適時屈膝');
-P('setu-bandhasana', 'Setu Bandhasana', '橋式（頭頂支撐）', 'Bridge (Crown Supported)', 'back',
+P('setu-bandhasana', 'Setu Bandhasana', '頭頂支撐橋式', 'Bridge (Crown Supported)', 'back',
   { t1: -55, t2: -55, hd: 0, a1: 120, a2: -120, l1: 50, l2: 20, lf: 100 },
   'rect psoas pec', 'gmax ham erec neck', 'quad',
   '強化頸部、背部和臀部|伸展身體前側|為後彎做準備',
@@ -673,7 +673,7 @@ P('laghu-vajrasana', 'Laghu Vajrasana', '小雷電式', 'Little Thunderbolt', 'b
   'quad psoas rect pec', 'quad erec gmax', 'add tri',
   '極度強化股四頭肌（離心控制）|深度後彎，打開胸椎|培養勇氣和信任',
   '只在駱駝式穩定後練習');
-P('kapotasana', 'Kapotasana', '鴿王式（跪姿）', 'Pigeon (Kneeling)', 'back',
+P('kapotasana', 'Kapotasana', '鴿王式', 'Pigeon (Kneeling)', 'back',
   { t1: 218, t2: 300, hd: 355, a1: 10, a2: -80, ah: -90, l1: 15, l2: -90, lf: -90 },
   'rect psoas quad pec lat delt', 'erec gmax tri', 'add serr',
   '中級序列的後彎高峰，打開整條身體前側|大幅增加胸椎和肩膀的活動度',
@@ -790,7 +790,7 @@ P('bird-dog', 'Dandayamana Bharmanasana', '指針式', 'Bird Dog', 'core',
   '', 'gmax erec delt', 'rect obl gmed serr',
   '訓練對側手腳的協調和平衡|強化臀部和背部，保護下背|穩定骨盆，建立核心控制',
   '骨盆保持水平，不要往抬腿那側翻');
-P('uttana-shishosana', 'Uttana Shishosana', '延展小狗式（大貓）', 'Extended Puppy', 'rest',
+P('uttana-shishosana', 'Uttana Shishosana', '延展小狗式', 'Extended Puppy', 'rest',
   { t1: 50, t2: 66, hd: 60, a1: 98, a2: 98, ah: 98, l1: 0, l2: -90, lf: -90 },
   'lat pec delt erec', '', 'quad',
   '深度伸展肩膀和背闊肌|打開胸椎，為後彎和倒立做準備|可作為收尾的放鬆姿勢',
@@ -850,7 +850,7 @@ P('natarajasana', 'Natarajasana', '舞王式', "Dancer's Pose", 'bal',
   'psoas quad pec rect delt', 'gmax erec ham', 'gmed calf obl',
   '深度伸展大腿前側、髂腰肌和胸口|強化站立腿和背部|訓練平衡中的後彎',
   '腳往後踢手，而不是用手拉腳；下背不適時減少幅度');
-P('vrksasana', 'Vrksasana', '樹式（可側彎）', 'Tree', 'bal',
+P('vrksasana', 'Vrksasana', '樹式', 'Tree', 'bal',
   { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, lo: -6, mo: 6, hd: 180, a1: 172, a2: 188, ah: 180, b1: 188, b2: 172, bh: 180, l1: -2, l2: 0, lf: 40, m1: -60, m2: 62, mf: 12, seat: false },
   'add rot', 'gmed calf', 'tib quad rect',
   '強化腳踝和站立腿|打開彎曲腿的髖部|雙手上舉後可左右側彎，伸展身體側邊',
@@ -875,7 +875,7 @@ P('parsva-bakasana', 'Parsva Bakasana', '側烏鴉', 'Side Crow', 'arm',
   'erec', 'obl tri serr fore rect delt', 'add pec',
   '強化手臂、手腕和側腹|結合扭轉和手臂平衡|培養勇氣和身體控制',
   '先練扭轉椅子式；在臉前放枕頭');
-P('eka-pada-rajakapotasana', 'Eka Pada Rajakapotasana (Prep)', '鴿式', 'Pigeon', 'hip',
+P('eka-pada-rajakapotasana', 'Eka Pada Rajakapotasana', '鴿式', 'Pigeon', 'hip',
   { t1: 174, t2: 184, hd: 190, a1: 10, a2: 10, ah: 90, l1: 90, l2: -100, lf: -100, m1: -83, m2: -83, mf: -83 },
   'rot gmax psoas quad', 'erec', 'obl',
   '深度伸展前腿臀部和梨狀肌|伸展後腿的髂腰肌|可前彎停留較久，釋放髖部的緊繃',
@@ -900,7 +900,7 @@ P('setu-bandha-sarvangasana', 'Setu Bandha Sarvangasana', '仰臥橋式', 'Bridg
   'psoas quad rect pec', 'gmax ham erec', 'add',
   '強化臀部、大腿後側和背部|打開胸口和髖屈肌|輪式的準備，也可作為溫和收尾',
   '膝蓋與腳同寬不外開；頸部不適時不要轉頭');
-P('sukhasana', 'Sukhasana', '簡易坐（呼吸・冥想）', 'Easy Seat', 'seat',
+P('sukhasana', 'Sukhasana', '簡易坐', 'Easy Seat', 'seat',
   { v: 'f', tv: 'f', face: 'f', ao: -12, bo: 12, ag: 'lk', bg: 'mk', lo: -6, mo: 6, l1: 80, l2: -84, lf: -70, m1: -80, m2: 84, mf: 70 },
   'rot add', '', 'erec',
   '舒適坐姿，適合呼吸法和冥想|讓脊椎自然延伸|在大休息前整合練習',
@@ -927,7 +927,7 @@ P('apanasana', 'Apanasana', '雙膝抱胸', 'Knees to Chest', 'rest',
   '放鬆下背和骶骨|收操時讓身體回到中立、安靜下來',
   '頸部放鬆；頭找膝蓋時用腹部捲起，不要拉扯脖子');
 /* ---------- 結束體式 ---------- */
-P('urdhva-dhanurasana', 'Urdhva Dhanurasana', '上弓式（輪式）', 'Wheel', 'back',
+P('urdhva-dhanurasana', 'Urdhva Dhanurasana', '上弓式', 'Wheel', 'back',
   { t1: 250, t2: 320, hd: 0, a1: 0, a2: 0, ah: 90, l1: 45, l2: -15, lf: 90 },
   'rect psoas pec quad lat delt', 'erec gmax ham tri trap', 'add serr',
   '全面打開身體前側和肩膀|強化手臂、背部、臀部和腿',
@@ -972,7 +972,7 @@ P('sirsasana', 'Sirsasana', '頭倒立', 'Headstand', 'inv',
   '', 'delt trap tri serr rect', 'erec quad add neck',
   '傳統上稱為「體式之王」|強化肩膀、手臂和核心|培養平衡和冷靜',
   '頸部受傷、高血壓、青光眼避免；重量主要放在前臂', 10);
-P('sirsasana-b', 'Ardha Sirsasana', '半頭倒立（腿平舉）', 'Half Headstand', 'inv',
+P('sirsasana-b', 'Ardha Sirsasana', '半頭倒立', 'Half Headstand', 'inv',
   { t1: 0, t2: 0, hd: 0, a1: -28, a2: 88, ah: 88, l1: -90, l2: -90, lf: -100, seat: false },
   'ham erec', 'psoas rect delt trap', 'neck',
   '強化核心和髖屈肌|伸展大腿後側|訓練控制和耐力',
@@ -1099,11 +1099,18 @@ const ALIASES = Object.assign(Object.create(null), {
   table: '四足跪姿（繞圈） 繞圈 四足繞圈 桌式 tabletop', 'adho-mukha': '下犬 downward dog down dog', 'urdhva-mukha': '上犬 upward dog up dog', 'urdhva-dhanurasana': '輪式 上弓 wheel',
   bakasana: '烏鴉 烏鴉式 crow', 'parsva-bakasana': '側烏鴉式 side crow', 'virabhadrasana-a': '英雄一 英雄一式 戰士1 warrior 1',
   'virabhadrasana-b': '英雄二 英雄二式 戰士2 warrior 2', 'virabhadrasana-c': '戰士三 英雄三 英雄三式 warrior 3', 'viparita-virabhadrasana': '反轉英雄',
-  utkatasana: '幻椅式 幻椅 椅子', 'eka-pada-rajakapotasana': '鴿子式 單腿鴿王 趴姿鴿式 趴鴿', kapotasana: '鴿王', phalakasana: '平板 高棒式 高平板 plank',
-  balasana: '嬰兒 child', savasana: '攤屍 大休息式 corpse', sukhasana: '盤腿', padmasana: '全蓮花', 'salamba-sarvangasana': '肩倒立',
-  sirsasana: '頭立', 'pincha-mayurasana': '手肘倒立 孔雀起舞 孔雀開屏式 孔雀開屏', vrksasana: '樹', malasana: '深蹲 花環', 'utthan-pristhasana': '蜥蜴',
+  utkatasana: '幻椅式 幻椅 椅子', 'eka-pada-rajakapotasana': '鴿子式 單腿鴿王 趴姿鴿式 趴鴿', kapotasana: '鴿王 跪姿鴿王', phalakasana: '平板 高棒式 高平板 plank',
+  balasana: '嬰兒 child', savasana: '攤屍 大休息式 corpse', sukhasana: '盤腿 呼吸坐姿 冥想坐姿', padmasana: '全蓮花', 'salamba-sarvangasana': '肩倒立',
+  sirsasana: '頭立', 'pincha-mayurasana': '手肘倒立 孔雀起舞 孔雀開屏式 孔雀開屏', vrksasana: '樹 可側彎', malasana: '深蹲 花環', 'utthan-pristhasana': '蜥蜴',
   'ardha-hanumanasana': '半劈腿', krounchasana: '白鷺鷥式 白鷺鷥 蒼鷺', 'supta-virasana': '仰臥英雄 臥英雄 英雄臥 reclining hero', utpluthih: '向上支撐 提起式', 'setu-bandha-sarvangasana': '橋式', 'uttana-shishosana': '小狗式 大貓式 大貓', navasana: '船', 'ananda-balasana': '快樂嬰兒式',
   'utthita-trikonasana': '三角', 'utthita-hasta-padangusthasana': '單腳站立 單腿站立 手抓大腳趾單腳站立', dolphin: '海豚', gomukhasana: '牛面', marjaryasana: '貓牛式', bitilasana: '貓牛式', chaturanga: '四柱',
+  vinyasa: '跳回 跳過',
+  'janu-sirsasana-b': '坐腳跟',
+  'janu-sirsasana-c': '腳趾著地',
+  'marichyasana-c': '馬里奇扭轉',
+  'marichyasana-d': '蓮花扭轉',
+  'setu-bandhasana': '頭頂橋式 頭頂支撐',
+  'sirsasana-b': '腿平舉',
 });
 
 /* 體式庫預設顯示的常用體式（其餘按「顯示更多體式」或搜尋） */
@@ -1339,7 +1346,7 @@ const MIS_SECTIONS = [
   { title: '手平衡與倒立準備', items: [
     { id: 'bakasana', br: 5 },
     { id: 'balasana', br: 5 },
-    { id: 'pincha-mayurasana', side: true, v: '預備（可進入完整前臂倒立）', br: 5, tbc: true },
+    { id: 'pincha-mayurasana', side: true, v: '預備，可進入完整前臂倒立', br: 5, tbc: true },
     { id: 'balasana', br: 5 },
     { id: 'phalakasana', v: '火箭高平板', br: 10, tbc: true },
   ] },
@@ -2346,7 +2353,7 @@ function createCloudSync(o) {
   const SEQ_ID_RE = /^[A-Za-z0-9_-]{1,64}$/, POSE_ID_RE = /^[a-z0-9-]{1,64}$/;
   /* 使用者新增或匯入時的上限。importBytes 必須大於「localStorage 存得下的最大合法資料」匯出成備份檔後的大小
      （中文 UTF-8 每字 3 bytes、備份檔有縮排），由 test/run-storage-tests.js 以最大測試資料實測確認。 */
-  const LIMITS = { name: 120, note: 60, memo: 4000, items: 300, seqs: 300, peaks: 3, importBytes: 40 * 1024 * 1024, cname: 60, cue: 300, sec: 900, custom: 200 };   /* sec 900：呼吸法可以安排到 15 分鐘 */
+  const LIMITS = { name: 120, note: 60, memo: 4000, items: 300, seqs: 300, peaks: 3, importBytes: 40 * 1024 * 1024, cname: 60, cue: 300, sec: 900, custom: 200, pn: 1000 };   /* sec 900：呼吸法可以安排到 15 分鐘；pn：每張卡片的備課筆記字數上限 */
   /* LIMITS.items／seqs 只限制「使用者新增」：讀取本機已儲存的資料、還原自己的備份時都不截斷
      （多分頁合併的衝突副本可能讓序列超過 300 份；資料量本身受 localStorage 容量與 importBytes 限制）。 */
   let idSeq = 0;
@@ -2407,6 +2414,9 @@ function createCloudSync(o) {
   const peakName = p => typeof p === 'string' ? POSE[p].zh : p.c;
   const peakKey = p => typeof p === 'string' ? p : 'c:' + p.c;
 
+  /* 備課筆記（pn）：屬於序列裡的「這一張卡片」，純文字、保留換行；沒有內容就不存這個欄位（舊資料沒有 pn 照常讀取） */
+  const cleanPnText = v => typeof v === 'string' ? v.replace(/\r\n?/g, '\n').slice(0, LIMITS.pn) : '';
+  function keepPn(it, o) { const t = cleanPnText(it.pn); if (t.trim()) o.pn = t; return o; }
   function sanitizeItem(it, keepUnknown) {
     if (!it || typeof it !== 'object' || typeof it.id !== 'string') return null;
     if (it.id === CID) {
@@ -2414,7 +2424,7 @@ function createCloudSync(o) {
       const o = cleanTiming(it, { id: CID, c });
       if (own(MOD, it.mod)) o.mod = it.mod;
       const r = clampInt(it.reps, 1, 10, 1); if (r > 1) o.reps = r;
-      return o;
+      return keepPn(it, o);
     }
     const known = own(POSE, it.id);
     if (!known && !(keepUnknown && POSE_ID_RE.test(it.id))) return null;
@@ -2423,7 +2433,7 @@ function createCloudSync(o) {
     if (typeof it.note === 'string' && it.note) o.note = it.note.slice(0, LIMITS.note);
     if (it.bt === '吸' || it.bt === '吐') o.bt = it.bt;
     const r = clampInt(it.reps, 1, 10, 1); if (r > 1) o.reps = r;
-    return o;
+    return keepPn(it, o);
   }
   function sanitizeSeq(q, keepUnknown) {
     if (!q || typeof q !== 'object') return null;
@@ -2471,6 +2481,7 @@ function createCloudSync(o) {
       if (typeof q.memo === 'string' && q.memo.length > LIMITS.memo) return label + '的課堂筆記超過 ' + LIMITS.memo + ' 字';
       if (Array.isArray(q.peaks) && q.peaks.length > LIMITS.peaks) return label + '的巔峰體式超過 ' + LIMITS.peaks + ' 個';
       if (Array.isArray(q.items) && q.items.some(it => it && typeof it.note === 'string' && it.note.length > LIMITS.note)) return label + '有體式備註超過 ' + LIMITS.note + ' 字';
+      if (Array.isArray(q.items) && q.items.some(it => it && typeof it.pn === 'string' && it.pn.length > LIMITS.pn)) return label + '有備課筆記超過 ' + LIMITS.pn + ' 字';
       if (Array.isArray(q.items) && q.items.some(it => it && it.id === CID && it.c && ((typeof it.c.n === 'string' && it.c.n.trim().length > LIMITS.cname) || (typeof it.c.cue === 'string' && it.c.cue.trim().length > LIMITS.cue)))) return label + '有自訂體式的名稱超過 ' + LIMITS.cname + ' 字或口令備註超過 ' + LIMITS.cue + ' 字';
       if (Array.isArray(q.peaks) && q.peaks.some(p => p && typeof p === 'object' && typeof p.c === 'string' && p.c.trim().length > LIMITS.cname)) return label + '的自訂巔峰體式名稱超過 ' + LIMITS.cname + ' 字';
     }
@@ -2496,7 +2507,7 @@ function createCloudSync(o) {
   var lastSeen = null, baseStore = null, unsaved = false;
   /* 寫入標記：1.2 起每次寫入都帶 _w（儲存協定世代）。舊版程式讀取時會丟掉不認得的欄位，
      所以舊版分頁寫回的資料沒有 _w，可以從這點辨認「舊版分頁剛剛寫入」。每次發布需要提醒舊分頁時加一（sw.js 要同步）。 */
-  const APP_GEN = 4;   /* 3：加入自訂體式（1.2 以前看不懂自訂體式）；4：v1.3 呼吸法可以存 15 分鐘（v1.2 會截成 10 分鐘），所以 v1.2 也視為舊版 */
+  const APP_GEN = 5;   /* 5：卡片的備課筆記 pn（較舊版本會丟掉這個欄位）；3：加入自訂體式（1.2 以前看不懂自訂體式）；4：v1.3 呼吸法可以存 15 分鐘（v1.2 會截成 10 分鐘），所以 v1.2 也視為舊版 */
   var lastSeenGen = 0;
   const rawGen = raw => { try { const o = JSON.parse(raw); return o && Number.isFinite(+o._w) ? +o._w : 0; } catch (e) { return 0; } };
   const parseStore = (raw, k) => { try { return sanitizeStore(JSON.parse(raw), k !== KEY); } catch (e) { return null; } };
@@ -3617,7 +3628,9 @@ function createCloudSync(o) {
     const m = mod || (store.target !== 'auto' ? store.target : modOf(id));
     const br = MOD[m].br && POSE[id].br < MOD[m].br && POSE[id].cat !== 'sun' ? MOD[m].br : POSE[id].br;
     const at = insertAt(q.items, m);
-    q.items.splice(at, 0, Object.assign({ id, br, mod: m }, extra || {}));
+    const nit = Object.assign({ id, br, mod: m }, extra || {});
+    q.items.splice(at, 0, nit);
+    if (libRet && !libRet.added && libOpen()) libRet.added = nit;   /* 手機體式庫面板開著時加入的第一張卡片 */
     touched();
     $('#tabCount').textContent = q.items.length;
     if (lastTab === 'builder' && detail.hidden) { renderMine(); const r = $('#myList').querySelector('.my[data-i="' + at + '"]'); if (r) { r.classList.add('flash'); } }
@@ -3633,6 +3646,7 @@ function createCloudSync(o) {
     it.mod = m;
     const at = insertAt(q.items, m);
     q.items.splice(at, 0, it);
+    if (libRet && !libRet.added && libOpen()) libRet.added = it;
     touched();
     $('#tabCount').textContent = q.items.length;
     if (lastTab === 'builder') { renderMine(); const r = $('#myList').querySelector('.my[data-i="' + at + '"]'); if (r) r.classList.add('flash'); }
@@ -3876,7 +3890,7 @@ function createCloudSync(o) {
   /* 序列中的自訂體式：簡單圖示、名稱、口令摘要、時間；可以編輯這一個（不影響常用體式庫和其他序列） */
   function customRow(q, it, i) {
     const isPeak = (q.peaks || []).some(p => typeof p === 'object' && p.c === it.c.n);
-    return '<div class="my my-c' + (isPeak ? ' peak' : '') + '" draggable="true" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
+    return '<div class="my my-c' + (isPeak ? ' peak' : '') + '" draggable="' + dragOk(it) + '" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
       cIcon(it.c) +
       '<div class="nm"><strong>' + (isPeak ? '<span class="pk">巔峰</span>' : '') + esc(it.c.n) + '<span class="c-tag">' + (it.c.src === 'breath' ? '呼吸法' : '自訂') + '</span></strong><span>' + esc(it.c.cue || (it.c.cat ? CUSTOM_CATS[it.c.cat] : '自訂體式')) + '</span></div>' +
       '<button class="ib c-edit" type="button" data-cedit="' + i + '" aria-label="編輯自訂體式「' + esc(it.c.n) + '」">✎</button>' +
@@ -3885,15 +3899,71 @@ function createCloudSync(o) {
       '<span class="brs"><button type="button" data-rp="-1" data-i="' + i + '" aria-label="減少重複次數">−</button><span>×' + (Number(it.reps) || 1) + '</span><button type="button" data-rp="1" data-i="' + i + '" aria-label="增加重複次數">＋</button></span>' +
       '<button class="ib" type="button" data-mv="-1" data-i="' + i + '"' + (i === 0 ? ' disabled' : '') + ' aria-label="上移">↑</button>' +
       '<button class="ib" type="button" data-mv="1" data-i="' + i + '"' + (i === q.items.length - 1 ? ' disabled' : '') + ' aria-label="下移">↓</button>' +
-      '<button class="ib" type="button" data-rm="' + i + '" aria-label="移除">✕</button></div></div>';
+      '<button class="ib" type="button" data-rm="' + i + '" aria-label="移除">✕</button></div>' + pnHTML(it, i) + '</div>';
+  }
+  /* ---------- 備課筆記：每張卡片（序列中的這一個項目）各自一則，純文字 ----------
+     沒有筆記：低調的「＋ 筆記」；有筆記：預設顯示前兩行，點一下展開全文，再按「編輯筆記」才進入輸入。
+     展開狀態只記在記憶體（以項目物件為鍵，移動卡片時跟著走）；編輯中的草稿也只在記憶體，按「儲存」才寫入。 */
+  const pnOpen = new WeakSet();
+  let pnEdit = null;   /* { item, draft } */
+  const dragOk = it => pnEdit && pnEdit.item === it ? 'false' : 'true';   /* 編輯中的卡片不能拖曳（才能在文字欄裡選取文字） */
+  function pnHTML(it, i) {
+    if (pnEdit && pnEdit.item === it) {
+      return '<div class="pn pn-ed"><label class="pn-lbl" for="pnTa">備課筆記</label>' +
+        '<textarea id="pnTa" class="field" rows="3" maxlength="' + LIMITS.pn + '" data-i="' + i + '" placeholder="這堂課在這張卡片的口令、轉場或容易版">' + esc(pnEdit.draft) + '</textarea>' +
+        '<div class="pn-act"><button class="btn primary sm" type="button" data-pnsave="' + i + '">儲存</button><button class="btn ghost sm" type="button" data-pncancel="' + i + '">取消</button>' +
+        (it.pn ? '<button class="btn ghost danger sm" type="button" data-pnclear="' + i + '">清空筆記</button>' : '') + '</div></div>';
+    }
+    if (!it.pn) return '<div class="pn"><button class="pn-add" type="button" data-pnadd="' + i + '">＋ 筆記</button></div>';
+    const open = pnOpen.has(it);
+    return '<div class="pn' + (open ? ' pn-open' : '') + '"><button class="pn-view" type="button" data-pnview="' + i + '" aria-expanded="' + open + '" aria-label="備課筆記：' + (open ? '收合' : '展開全文') + '">' +
+      '<span class="pn-lbl">備課筆記</span><span class="pn-txt">' + esc(it.pn) + '</span></button>' +
+      (open ? '<button class="btn ghost sm pn-editbtn" type="button" data-pnedit="' + i + '">編輯筆記</button>' : '') + '</div>';
+  }
+  /* 重新渲染後，讓同一張卡片留在畫面上同樣的位置，焦點放在這張卡片的指定控制項（不跳走） */
+  function keepRow(it, focusSel) {
+    const rowOf = () => { const k = cur().items.indexOf(it); return k < 0 ? null : $('#myList .my[data-i="' + k + '"]'); };
+    const r0 = rowOf(), t0 = r0 ? r0.getBoundingClientRect().top : 0;
+    renderMine();
+    const r1 = rowOf(); if (!r1) return null;
+    const d = r1.getBoundingClientRect().top - t0;
+    if (r0 && Math.abs(d) > 1) window.scrollBy(0, d);
+    const f = focusSel && r1.querySelector(focusSel);
+    if (f) f.focus({ preventScroll: true });
+    return r1;
+  }
+  function startPn(i) {
+    const it = cur().items[i]; if (!it) return;
+    pnEdit = { item: it, draft: it.pn || '' };
+    const r = keepRow(it); if (!r) return;
+    const ta = r.querySelector('#pnTa'); if (!ta) return;
+    ta.focus({ preventScroll: true });           /* 使用者主動新增或編輯：才進入文字欄 */
+    ta.setSelectionRange(ta.value.length, ta.value.length);
+    ta.scrollIntoView({ block: 'nearest' });
+  }
+  function finishPn(kind) {
+    if (!pnEdit) return;
+    const it = pnEdit.item, ta = $('#pnTa');
+    let changed = false, msg = '';
+    if (kind === 'save') {
+      const t = cleanPnText(ta ? ta.value : pnEdit.draft), nv = t.trim() ? t : '';
+      if (nv !== (it.pn || '')) { if (nv) it.pn = nv; else delete it.pn; changed = true; msg = nv ? '已儲存備課筆記' : '已清空備課筆記，可以按撤銷復原'; }
+    } else if (kind === 'clear' && it.pn) { delete it.pn; changed = true; msg = '已清空備課筆記，可以按撤銷復原'; }
+    pnEdit = null; pnOpen.delete(it);
+    if (changed) touched();                      /* 經過 save()：寫入本機、可以撤銷／重做 */
+    keepRow(it, it.pn ? '[data-pnview]' : '[data-pnadd]');
+    updDock();                                   /* 文字欄被移除時瀏覽器不一定送出 focusout，直接讓底部工具列回來 */
+    if (msg) toast(msg);
   }
   function updEmpty() {
     const q = cur();
-    $('#emptyHint').hidden = !(q && !q.example && !q.items.length);
+    $('#emptyHint').hidden = !(q && !q.items.length);
     $('#openLib').hidden = !$('#emptyHint').hidden;   /* 空白序列已經有「＋ 加入第一個體式」 */
   }
   function renderMine() {
     const q = cur();
+    if (pnEdit && !q.items.includes(pnEdit.item)) pnEdit = null;   /* 撤銷、切換序列或其他分頁更新後，原本的卡片已不在 */
+    const a = document.activeElement, taSel = a && a.id === 'pnTa' ? [a.selectionStart, a.selectionEnd] : null;
     updEmpty();
     $('#exampleFlag').hidden = !q.example;
     $('#memo').hidden = !q.memo;
@@ -3905,14 +3975,14 @@ function createCloudSync(o) {
       if (isC(it)) return customRow(q, it, i);
       const p = POSE[it.id];
       const isPeak = (q.peaks || []).includes(it.id);
-      return '<div class="my' + (isPeak ? ' peak' : '') + '" draggable="true" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
+      return '<div class="my' + (isPeak ? ' peak' : '') + '" draggable="' + dragOk(it) + '" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
         '<button class="mini" type="button" data-open="' + it.id + '" style="all:unset;cursor:pointer;background:var(--plate);border-radius:6px" aria-label="查看' + esc(p.zh) + '">' + fig(it.id, 'mini') + '</button>' +
         '<div class="nm"><strong>' + (isPeak ? '<span class="pk">巔峰</span>' : '') + esc(p.zh) + '</strong><span>' + esc(it.note ? it.note : p.sk) + '</span></div>' +
         '<div class="ctrl"><span class="brs"><button type="button" data-br="-1" data-i="' + i + '" aria-label="減少呼吸數">−</button><span>' + (Number(it.br) || 0) + ' 息</span><button type="button" data-br="1" data-i="' + i + '" aria-label="增加呼吸數">＋</button></span>' +
         '<span class="brs"><button type="button" data-rp="-1" data-i="' + i + '" aria-label="減少重複次數">−</button><span>×' + (Number(it.reps) || 1) + '</span><button type="button" data-rp="1" data-i="' + i + '" aria-label="增加重複次數">＋</button></span>' +
         '<button class="ib" type="button" data-mv="-1" data-i="' + i + '"' + (i === 0 ? ' disabled' : '') + ' aria-label="上移">↑</button>' +
         '<button class="ib" type="button" data-mv="1" data-i="' + i + '"' + (i === q.items.length - 1 ? ' disabled' : '') + ' aria-label="下移">↓</button>' +
-        '<button class="ib" type="button" data-rm="' + i + '" aria-label="移除">✕</button></div></div>';
+        '<button class="ib" type="button" data-rm="' + i + '" aria-label="移除">✕</button></div>' + pnHTML(it, i) + '</div>';
     };
     const seen = {};
     const rs = runs(q.items).map(r => Object.assign(r, { key: r.mod + '#' + (seen[r.mod] = (seen[r.mod] || 0) + 1) }));
@@ -3923,12 +3993,26 @@ function createCloudSync(o) {
       return '<div class="mod-sec"><div class="mod-h"><button class="mod-t" type="button" data-collapse="' + key + '" aria-expanded="' + !closed + '"><span class="caret" aria-hidden="true"></span>' + m.zh + '</button>' +
         '<span class="mod-meta">' + r.idx.length + ' 個・' + fmtMin(sec).replace('約 ', '') + '</span><button class="btn ghost sm" type="button" data-target-here="' + r.mod + '">＋ 在這段加入</button></div>' +
         (closed ? '' : '<div class="mod-items">' + r.idx.map(i => row(q.items[i], i)).join('') + '</div>') + '</div>';
-    }).join('') : '<p class="empty">還沒有體式。按「＋ 加入體式」從體式庫加入；也可以設定巔峰體式，一鍵排出整堂課。</p>';
+    }).join('') : '';   /* 空白序列只顯示上方的起步入口（#emptyHint），不再重複說明 */
+    if (taSel) { const t = $('#pnTa'); if (t) { t.focus({ preventScroll: true }); t.setSelectionRange(taSel[0], taSel[1]); } }
     renderPeak(q);
     renderAnalysis(q.items, q.peaks || []);
   }
+  $('#myList').addEventListener('input', e => { if (e.target.id === 'pnTa' && pnEdit) pnEdit.draft = e.target.value; });
+  $('#myList').addEventListener('keydown', e => {
+    if (e.target.id !== 'pnTa') return;
+    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); finishPn('cancel'); }
+    else if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); finishPn('save'); }
+  });
   $('#myList').addEventListener('click', e => {
     const q = cur();
+    const pa = e.target.closest('[data-pnadd],[data-pnedit]');
+    if (pa) { startPn(+(pa.dataset.pnadd != null ? pa.dataset.pnadd : pa.dataset.pnedit)); return; }
+    const pv = e.target.closest('[data-pnview]');
+    if (pv) { const it = q.items[+pv.dataset.pnview]; if (!it) return; if (pnOpen.has(it)) pnOpen.delete(it); else pnOpen.add(it); keepRow(it, '[data-pnview]'); return; }   /* 閱讀全文：焦點不進入文字欄 */
+    if (e.target.closest('[data-pnsave]')) { finishPn('save'); return; }
+    if (e.target.closest('[data-pncancel]')) { finishPn('cancel'); return; }
+    if (e.target.closest('[data-pnclear]')) { finishPn('clear'); return; }
     /* 收合只影響顯示（記在記憶體），不呼叫 save()，不改動序列 */
     const c = e.target.closest('[data-collapse]');
     if (c) { const k = c.dataset.collapse; if (collapsed.has(k)) collapsed.delete(k); else collapsed.add(k); renderMine(); const nb = $('#myList').querySelector('[data-collapse="' + CSS.escape(k) + '"]'); if (nb) nb.focus(); return; }
@@ -4008,7 +4092,7 @@ function createCloudSync(o) {
   const libOpen = () => $('#libPanel').classList.contains('sheet-open');
   function openLibSheet(opener) {
     if (!mqM.matches) { $('#libPanel').scrollIntoView({ block: 'nearest' }); $('#lq').focus({ preventScroll: true }); return; }
-    if (!libOpen()) libRet = { y: window.scrollY, opener: opener || null };
+    if (!libOpen()) libRet = { y: window.scrollY, opener: opener || null, q: cur(), added: null };
     renderTarget();
     const p = $('#libPanel'); p.classList.add('sheet-open'); p.setAttribute('role', 'dialog'); p.setAttribute('aria-modal', 'true'); p.setAttribute('aria-labelledby', 'libTitle');
     document.documentElement.classList.add('lib-lock');
@@ -4023,7 +4107,17 @@ function createCloudSync(o) {
     document.documentElement.classList.remove('lib-lock');
     const r = libRet; libRet = null;
     updDock();   /* 先讓工具列回來，焦點才能回到工具列上的按鈕 */
-    if (r && restore !== false) {
+    const at = r && r.added && r.q === cur() ? cur().items.indexOf(r.added) : -1;
+    if (r && restore !== false && at >= 0 && r.opener && r.opener.id === 'addFirst') {
+      /* 從空白序列的起步入口開始、而且真的加入了體式：讓第一張新卡片出現在畫面內，焦點放在卡片的名稱按鈕 */
+      const row = $('#myList .my[data-i="' + at + '"]');
+      if (row) {
+        const t = row.getBoundingClientRect(), dockH = $('#mDock').hidden ? 0 : $('#mDock').offsetHeight;
+        if (t.top < 60 || t.bottom > window.innerHeight - dockH - 8) window.scrollBy(0, t.top - Math.max(80, (window.innerHeight - dockH - t.height) / 2));
+        const b = row.querySelector('[data-open], [data-copen], button');
+        if (b) b.focus({ preventScroll: true });
+      }
+    } else if (r && restore !== false) {
       window.scrollTo(0, r.y);
       const o = r.opener && r.opener.isConnected && r.opener.getClientRects().length ? r.opener : ($('#mDock').hidden ? null : $('#dockAdd'));
       if (o) o.focus({ preventScroll: true });
@@ -4066,7 +4160,14 @@ function createCloudSync(o) {
   if (window.visualViewport) window.visualViewport.addEventListener('resize', updDock);
   new MutationObserver(updDock).observe(detail, { attributes: true, attributeFilter: ['hidden'] });
   new MutationObserver(updDock).observe($('#shareSheet'), { attributes: true, attributeFilter: ['hidden'] });
-  $('#toEx').addEventListener('click', () => { const d = $('#exPanel'); d.open = true; d.scrollIntoView({ block: 'center' }); });
+  /* 「看公開範例」：展開範例清單並捲到畫面內，讓使用者自己選擇載入（不自動加入）；焦點放在清單標題 */
+  $('#toEx').addEventListener('click', () => {
+    const d = $('#exPanel'); d.open = true;
+    const dockH = $('#mDock').hidden ? 0 : $('#mDock').offsetHeight, t = d.getBoundingClientRect();
+    const room = window.innerHeight - dockH;
+    window.scrollBy(0, t.height < room - 80 ? t.top - (room - t.height) / 2 : t.top - 60);
+    d.querySelector('summary').focus({ preventScroll: true });
+  });
   $('#exPanel').addEventListener('click', e => {
     const b = e.target.closest('[data-ex]'); if (!b) return;
     const x = PUBLIC_EXAMPLES.find(t => t.id === b.dataset.ex); if (!x) return;
@@ -4178,7 +4279,7 @@ function createCloudSync(o) {
     const byMod = {};
     cands.filter(c => !inSeq.has(c.id)).slice(0, 14).forEach(c => { (byMod[c.mod] = byMod[c.mod] || []).push(c); });
     const pkBody =
-      '<p class="pk-sub pk-intro">一堂課選 2–3 個希望學生完成的體式，其他動作都用來準備它們</p>' +
+      '<p class="pk-sub pk-intro">先選這堂課的重點體式，再找適合的準備動作。</p>' +
       '<div class="pk-row">' + peaks.map(p => typeof p === 'string'
         ? '<span class="pk-chip"><span class="mini">' + fig(p, 'mini') + '</span><button type="button" class="pk-nm" data-open="' + p + '">' + esc(POSE[p].zh) + '</button><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(POSE[p].zh) + '">✕</button></span>'
         : '<span class="pk-chip pk-c">' + cIcon(null) + '<span class="pk-nm">' + esc(p.c) + '<span class="c-tag">自訂</span>' + (p.ref ? '<span class="pk-ref">參考：' + esc(POSE[p.ref].zh) + '</span>' : '') + '</span><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(p.c) + '">✕</button></span>').join('') +

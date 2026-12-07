@@ -430,6 +430,19 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .btn.sm { padding: 3px 9px; font-size: 12.5px; }
 .mod-items { display: flex; flex-direction: column; gap: 6px; }
 .my.peak { border-color: var(--accent); }
+/* 備課筆記：卡片底部，整列寬度；預覽兩行，展開看全文；純文字保留換行，長字串會換行不撐開卡片 */
+.my .pn { grid-column: 1 / -1; min-width: 0; }
+.pn-add { border: 0; background: none; color: var(--muted); font-size: 12.5px; padding: 2px 6px; border-radius: 6px; }
+.pn-add:hover { color: var(--accent); background: var(--accent-soft); }
+.pn-view { all: unset; box-sizing: border-box; display: block; width: 100%; cursor: pointer; background: var(--surface); border-left: 3px solid var(--accent-soft); border-radius: 6px; padding: 5px 8px; font-size: 13px; line-height: 1.55; }
+.pn-view:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pn-lbl { display: block; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.pn-txt { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink); }
+.pn-open .pn-txt { display: block; -webkit-line-clamp: unset; line-clamp: none; }
+.pn-editbtn { margin-top: 4px; }
+.pn-ed { display: flex; flex-direction: column; gap: 6px; padding: 4px 0 2px; }
+.pn-ed textarea { width: 100%; min-height: 80px; resize: vertical; font-size: 16px; line-height: 1.5; }
+.pn-act { display: flex; flex-wrap: wrap; gap: 6px; }
 .my.flash { animation: flash 1.2s ease-out; }
 @keyframes flash { from { background: var(--accent-soft); } }
 .pk, .my .nm .pk { display: inline-block; font-size: 11.5px; line-height: 1.5; background: var(--accent); color: #ffffff; border-radius: 4px; padding: 0 6px; margin-right: 6px; vertical-align: 1px; font-weight: 700; letter-spacing: .04em; }
@@ -453,11 +466,14 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .pk-act { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .confirm { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; }
 .example-flag { font-size: 12px; color: var(--warn); }
-.empty-hint { font-size: 13px; color: var(--muted); background: var(--bg); border: 1px dashed var(--line); border-radius: 10px; padding: 10px 12px; margin: 4px 0 8px; }
+/* 空白序列的起步入口：沿用卡片的底色與框線；手機按鈕上下排列，主要按鈕在上 */
+.empty-hint { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 14px 12px; margin: 4px 0 10px; }
 .empty-hint[hidden] { display: none; }
-.empty-hint p { margin: 0 0 8px; }
+.eh-t { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+.empty-hint p { margin: 0 0 12px; font-size: 13.5px; line-height: 1.6; color: var(--muted); }
 .eh-act { display: flex; flex-wrap: wrap; gap: 8px; }
-.eh-act .btn { flex: 1 1 140px; justify-content: center; }
+.eh-act .btn { flex: 1 1 160px; justify-content: center; min-height: 44px; white-space: normal; text-align: center; }
+@media (max-width: 600px) { .eh-act { flex-direction: column; } .eh-act .btn { flex: 0 0 auto; width: 100%; } }
 /* 手機底部工具列：只在手機版「我的序列」顯示；輸入文字、體式庫或其他全螢幕畫面開啟時收起 */
 .m-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: flex; gap: 8px; align-items: stretch;
   padding: 8px max(12px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
@@ -684,7 +700,7 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
             <div class="cp-act"><button type="submit" class="btn primary" id="cpSubmit">加入目前序列</button><button type="button" class="btn ghost" id="cpCancel">取消</button></div>
           </form>
           <div id="exampleFlag" class="example-flag" hidden>這是公開範例序列。修改後會變成你自己的序列（只存在這台裝置）。</div>
-          <div class="empty-hint" id="emptyHint" hidden><p>這是你的空白序列，只存在這台裝置的瀏覽器。</p><div class="eh-act"><button class="btn primary" type="button" id="addFirst" aria-controls="libPanel">＋ 加入第一個體式</button><button class="btn" type="button" id="toEx">載入公開範例</button></div></div>
+          <section class="empty-hint" id="emptyHint" aria-labelledby="ehTitle" hidden><h3 class="eh-t" id="ehTitle">開始編排你的序列</h3><p>從一個體式開始，或先看看一堂課怎麼排。</p><div class="eh-act"><button class="btn primary" type="button" id="addFirst" aria-controls="libPanel">＋ 加入第一個體式</button><button class="btn" type="button" id="toEx" aria-controls="exPanel">看公開範例</button></div></section>
           <details class="fold memo" id="memo" hidden></details>
           <div class="peak-box" id="peakBox"></div>
           <div class="mod-bar" id="modBar"></div>
@@ -758,5 +774,5 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
   <button class="dk-b" type="button" id="dockUndo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg><span>撤銷</span></button>
   <button class="dk-b" type="button" id="dockRedo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg><span>重做</span></button>
 </div>
-<script src="app.js?v=324c3d87ba6b"></script>
+<script src="app.js?v=251c0655ae09"></script>
 </body></html>
