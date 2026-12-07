@@ -770,7 +770,7 @@ P('baddha-hasta-sirsasana', 'Baddha Hasta Sirsasana', '束手頭倒立', 'Bound-
   '頸部受傷或高血壓時避免');
 
 /* ---------- 創意流動體式 ---------- */
-P('table', 'Bharmanasana', '四足跪姿（繞圈）', 'Tabletop', 'core',
+P('table', 'Bharmanasana', '四足跪姿', 'Tabletop', 'core',
   { t1: 98, t2: 98, hd: 104, a1: 2, a2: 2, ah: 90, l1: 0, l2: -90, lf: -90 },
   '', 'rect serr', 'erec delt fore gmax',
   '雙手雙膝穩定支撐，讓脊椎回到中立位|髖部和肩膀畫圈，溫和潤滑關節|喚醒核心，為後面的流動做準備',
@@ -1096,7 +1096,7 @@ const REF_APPLIES = Object.assign(Object.create(null), {
 
 /* 搜尋別名：常見的中文簡稱、其他譯名、英文俗稱（只用來搜尋，不顯示、不改變體式 id） */
 const ALIASES = Object.assign(Object.create(null), {
-  'adho-mukha': '下犬 downward dog down dog', 'urdhva-mukha': '上犬 upward dog up dog', 'urdhva-dhanurasana': '輪式 上弓 wheel',
+  table: '四足跪姿（繞圈） 繞圈 四足繞圈 桌式 tabletop', 'adho-mukha': '下犬 downward dog down dog', 'urdhva-mukha': '上犬 upward dog up dog', 'urdhva-dhanurasana': '輪式 上弓 wheel',
   bakasana: '烏鴉 烏鴉式 crow', 'parsva-bakasana': '側烏鴉式 side crow', 'virabhadrasana-a': '英雄一 英雄一式 戰士1 warrior 1',
   'virabhadrasana-b': '英雄二 英雄二式 戰士2 warrior 2', 'virabhadrasana-c': '戰士三 英雄三 英雄三式 warrior 3', 'viparita-virabhadrasana': '反轉英雄',
   utkatasana: '幻椅式 幻椅 椅子', 'eka-pada-rajakapotasana': '鴿子式 單腿鴿王 趴姿鴿式 趴鴿', kapotasana: '鴿王', phalakasana: '平板 高棒式 高平板 plank',
@@ -2840,6 +2840,7 @@ function createCloudSync(o) {
   function updHistBtns() {
     const u = $('#undoBtn'), r = $('#redoBtn'); if (!u || !hist) return;
     u.disabled = !hist.undo.length; r.disabled = !hist.redo.length;
+    const du = $('#dockUndo'), dr = $('#dockRedo'); if (du) { du.disabled = u.disabled; dr.disabled = r.disabled; }
   }
   /* 上一步的快照：序列＋常用自訂體式庫（舊版紀錄只有序列陣列，也可以讀） */
   function histSnap() { return JSON.stringify({ l: store.list, c: store.custom || [] }); }
@@ -3324,6 +3325,8 @@ function createCloudSync(o) {
     if (t === 'ashtanga') renderAsh();
     if (t === 'builder') renderBuilder();
     if (t === 'breath' && !rendered.breath) { renderBreath(); rendered.breath = 1; }
+    if (t !== 'builder') closeLibSheet(false);
+    updDock();
   }
   /* 網址 # 後面的內容可能被竄改或編碼不完整（例如 #%E0%A4）：解碼失敗就當作空字串，回到首頁分頁 */
   function safeHash(h) { try { return decodeURIComponent(h); } catch (e) { return ''; } }
@@ -3651,12 +3654,15 @@ function createCloudSync(o) {
     if (mode === 'item') { const it = q.items[d.i]; if (!isC(it)) return; src = Object.assign({}, it.c, { sec: it.sec, br: it.br }); }
     if (mode === 'lib') { const en = (store.custom || []).find(x => x.id === d.id); if (!en) return; src = en; }
     if (mode === 'peak' && (q.peaks || []).length >= LIMITS.peaks) { toast('巔峰體式最多 ' + LIMITS.peaks + ' 個'); return; }
-    cpf = { mode, i: d.i, id: d.id };
+    /* 表單只有「呼吸次數」。舊資料（或呼吸法）的停留秒數保留在 cpf.sec：只要沒有改呼吸次數，儲存後秒數與總時長都不變 */
+    cpf = { mode, i: d.i, id: d.id, sec: (mode === 'item' || mode === 'lib') && src.sec ? src.sec : 0, br0: src.br ? String(src.br) : '', from: src.src };
     $('#cpTitle').textContent = { add: '新增自訂體式', peak: '自訂巔峰體式', item: '編輯這個自訂體式', lib: '編輯常用自訂體式' }[mode];
     $('#cpName').value = src.n || '';
     $('#cpCat').value = src.cat || '';
-    $('#cpSec').value = src.sec || '';
     $('#cpBr').value = src.br || '';
+    const sn = $('#cpSecNote');
+    sn.hidden = !cpf.sec;
+    if (cpf.sec) sn.textContent = '目前以停留 ' + customTime({ sec: cpf.sec }) + '計時（原本的設定）。修改呼吸次數後，改用呼吸次數計時。';
     $('#cpCue').value = src.cue || '';
     $('#cpRef').value = '';
     $('#cpRefWrap').hidden = mode !== 'peak';
@@ -3664,11 +3670,16 @@ function createCloudSync(o) {
     $('#cpSaveWrap').hidden = !(mode === 'add' || mode === 'peak'); $('#cpSave').checked = false;
     $('#cpSubmit').textContent = { add: '加入目前序列', peak: '設為巔峰體式', item: '儲存這個體式（不影響常用體式庫和其他序列）', lib: '儲存常用體式（已建立的序列不受影響）' }[mode];
     $('#cpErr').hidden = true;
+    const r = closeLibSheet(false); if (r) cpRet = r;   /* 從手機體式庫面板開啟：先關面板，表單關閉後回到原本的位置 */
     const f = $('#cpForm'); f.hidden = false;
     f.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
     $('#cpName').focus({ preventScroll: true });
   }
-  function closeCustomForm() { $('#cpForm').hidden = true; cpf = null; }
+  let cpRet = null;
+  function closeCustomForm() {
+    $('#cpForm').hidden = true; cpf = null;
+    if (cpRet) { const r = cpRet; cpRet = null; window.scrollTo(0, r.y); }
+  }
   $('#cpClose').addEventListener('click', closeCustomForm);
   $('#cpCancel').addEventListener('click', closeCustomForm);
   $('#cpForm').addEventListener('submit', e => {
@@ -3677,10 +3688,11 @@ function createCloudSync(o) {
     const err = m => { $('#cpErr').textContent = m; $('#cpErr').hidden = false; };
     const name = $('#cpName').value.trim();
     if (!name) { err('請輸入體式名稱'); $('#cpName').focus(); return; }
-    const secV = $('#cpSec').value.trim(), brV = $('#cpBr').value.trim();
-    if (secV && !(/^\d+$/.test(secV) && +secV >= 1 && +secV <= LIMITS.sec)) { err('停留秒數請填 1–' + LIMITS.sec + ' 的整數，或留空'); return; }
+    const brV = $('#cpBr').value.trim();
     if (brV && !(/^\d+$/.test(brV) && +brV >= 1 && +brV <= 60)) { err('呼吸次數請填 1–60 的整數，或留空'); return; }
-    const src = { n: name, cat: $('#cpCat').value || undefined, sec: secV, br: brV, cue: $('#cpCue').value };
+    /* 沒改呼吸次數：保留原本的秒數（以及原本的呼吸次數）；改了呼吸次數：改用呼吸計時 */
+    const keepSec = cpf.sec && brV === cpf.br0 ? cpf.sec : '';
+    const src = { n: name, cat: $('#cpCat').value || undefined, sec: keepSec, br: brV, cue: $('#cpCue').value, src: cpf.mode === 'item' ? cpf.from : undefined };
     const q = cur();
     const wantSave = !$('#cpSaveWrap').hidden && $('#cpSave').checked;
     if (wantSave && (store.custom || []).length >= LIMITS.custom) { err('常用體式庫已有 ' + LIMITS.custom + ' 個（上限），請先刪除不需要的，或取消勾選「同時儲存」'); return; }
@@ -3828,18 +3840,25 @@ function createCloudSync(o) {
     renderMine();
   }
   /* module target chips + suggestions */
+  /* 手機版把「加入到」收成單一按鈕（預設「加入到：自動分類」），需要指定段落時再展開；展開狀態只記在記憶體 */
+  let modOpen = false;
   function renderModBar() {
-    $('#modBar').innerHTML = '<span class="mb-label">加入到</span>' +
+    $('#modBar').classList.toggle('mb-open', modOpen);
+    $('#modBar').innerHTML = '<button class="mb-toggle" type="button" id="modToggle" aria-expanded="' + modOpen + '" aria-controls="modChips">加入到：<b>' + esc(tgtName()) + '</b><span class="caret" aria-hidden="true"></span></button>' +
+      '<span class="mb-label">加入到</span><span class="mb-chips" id="modChips">' +
       '<button class="chip" type="button" data-target="auto" aria-pressed="' + (store.target === 'auto') + '">自動分類</button>' +
-      MODULES.map(m => '<button class="chip" type="button" data-target="' + m.k + '" aria-pressed="' + (store.target === m.k) + '">' + m.zh + '</button>').join('');
+      MODULES.map(m => '<button class="chip" type="button" data-target="' + m.k + '" aria-pressed="' + (store.target === m.k) + '">' + m.zh + '</button>').join('') + '</span>';
+    renderTarget();
     const m = MOD[store.target];
     $('#modPanel').hidden = !m;
     if (m) $('#modPanel').innerHTML = '<div class="mp-head"><strong>' + m.zh + '</strong><ul>' + m.tips.map(t => '<li>' + esc(t) + '</li>').join('') + (['open', 'rest'].includes(m.k) ? '<li><a href="#breath">到「呼吸・唱誦」分頁挑呼吸法與唱誦 →</a></li>' : '') + '</ul></div>' +
       '<div class="mp-sugg">' + m.sugg.filter(id => POSE[id]).map(id => '<button class="sg" type="button" data-add="' + id + '" title="加入' + esc(POSE[id].zh) + '"><span class="mini">' + fig(id, 'mini') + '</span><span>' + esc(POSE[id].zh) + '</span><i>＋</i></button>').join('') + '</div>';
   }
   $('#modBar').addEventListener('click', e => {
+    if (e.target.closest('#modToggle')) { modOpen = !modOpen; renderModBar(); $('#modToggle').focus({ preventScroll: true }); return; }
     const b = e.target.closest('[data-target]'); if (!b) return;
     store.target = b.dataset.target; save(); renderModBar();
+    const nb = $('#modBar [data-target="' + CSS.escape(store.target) + '"]'); if (nb) nb.focus({ preventScroll: true });
   });
   const collapsed = new Set();
   function runs(items) {
@@ -3860,15 +3879,22 @@ function createCloudSync(o) {
     return '<div class="my my-c' + (isPeak ? ' peak' : '') + '" draggable="true" data-i="' + i + '"><span class="n" title="拖曳排序">' + (i + 1) + '</span>' +
       cIcon(it.c) +
       '<div class="nm"><strong>' + (isPeak ? '<span class="pk">巔峰</span>' : '') + esc(it.c.n) + '<span class="c-tag">' + (it.c.src === 'breath' ? '呼吸法' : '自訂') + '</span></strong><span>' + esc(it.c.cue || (it.c.cat ? CUSTOM_CATS[it.c.cat] : '自訂體式')) + '</span></div>' +
-      '<div class="ctrl"><span class="c-time">' + customTime(it) + '</span>' +
-      '<button class="ib" type="button" data-cedit="' + i + '" aria-label="編輯自訂體式「' + esc(it.c.n) + '」">✎</button>' +
+      '<button class="ib c-edit" type="button" data-cedit="' + i + '" aria-label="編輯自訂體式「' + esc(it.c.n) + '」">✎</button>' +
+      /* 時間與內建體式的「− N 息 ＋」同一個框、同字級（自訂體式的時間在表單裡修改） */
+      '<div class="ctrl"><span class="brs brs-ro"><span class="c-time">' + customTime(it) + '</span></span>' +
       '<span class="brs"><button type="button" data-rp="-1" data-i="' + i + '" aria-label="減少重複次數">−</button><span>×' + (Number(it.reps) || 1) + '</span><button type="button" data-rp="1" data-i="' + i + '" aria-label="增加重複次數">＋</button></span>' +
       '<button class="ib" type="button" data-mv="-1" data-i="' + i + '"' + (i === 0 ? ' disabled' : '') + ' aria-label="上移">↑</button>' +
       '<button class="ib" type="button" data-mv="1" data-i="' + i + '"' + (i === q.items.length - 1 ? ' disabled' : '') + ' aria-label="下移">↓</button>' +
       '<button class="ib" type="button" data-rm="' + i + '" aria-label="移除">✕</button></div></div>';
   }
+  function updEmpty() {
+    const q = cur();
+    $('#emptyHint').hidden = !(q && !q.example && !q.items.length);
+    $('#openLib').hidden = !$('#emptyHint').hidden;   /* 空白序列已經有「＋ 加入第一個體式」 */
+  }
   function renderMine() {
     const q = cur();
+    updEmpty();
     $('#exampleFlag').hidden = !q.example;
     $('#memo').hidden = !q.memo;
     if (q.memo) $('#memo').innerHTML = '<summary>課堂筆記・呼吸法與梵唱</summary><div class="memo-text">' + esc(q.memo) + '</div>';
@@ -3897,7 +3923,7 @@ function createCloudSync(o) {
       return '<div class="mod-sec"><div class="mod-h"><button class="mod-t" type="button" data-collapse="' + key + '" aria-expanded="' + !closed + '"><span class="caret" aria-hidden="true"></span>' + m.zh + '</button>' +
         '<span class="mod-meta">' + r.idx.length + ' 個・' + fmtMin(sec).replace('約 ', '') + '</span><button class="btn ghost sm" type="button" data-target-here="' + r.mod + '">＋ 在這段加入</button></div>' +
         (closed ? '' : '<div class="mod-items">' + r.idx.map(i => row(q.items[i], i)).join('') + '</div>') + '</div>';
-    }).join('') : '<p class="empty">還沒有體式。先選上方的模組，再從體式庫或建議體式按「＋」加入；也可以設定巔峰體式，一鍵排出整堂課。</p>';
+    }).join('') : '<p class="empty">還沒有體式。按「＋ 加入體式」從體式庫加入；也可以設定巔峰體式，一鍵排出整堂課。</p>';
     renderPeak(q);
     renderAnalysis(q.items, q.peaks || []);
   }
@@ -3972,12 +3998,74 @@ function createCloudSync(o) {
       return '<li><span><strong>' + esc(x.name.replace(/^範例：/, '')) + '</strong>（' + x.items.length + ' 個體式）</span>' +
         '<button class="btn sm" type="button" data-ex="' + esc(x.id) + '">' + (has ? '切換過去' : '載入') + '</button></li>';
     }).join('');
-    const q = cur();
-    $('#emptyHint').hidden = !(q && !q.example && !q.items.length);
+    updEmpty();
   }
   /* 手機：序列在前、體式庫在後，用按鈕在兩者之間移動 */
-  $('#openLib').addEventListener('click', () => { const p = $('#libPanel'); p.scrollIntoView({ block: 'start' }); });
-  $('#toSeq').addEventListener('click', () => $('#seqPanel').scrollIntoView({ block: 'start' }));
+  /* 手機版體式庫是全螢幕面板：開啟前記下捲動位置與開啟的按鈕，關閉後回到原本編排的位置。
+     開啟時焦點放在面板標題，不放進搜尋欄（不會自動跳出鍵盤）。桌面版體式庫一直顯示在左側。 */
+  const mqM = window.matchMedia('(max-width: 860px)');
+  let libRet = null;
+  const libOpen = () => $('#libPanel').classList.contains('sheet-open');
+  function openLibSheet(opener) {
+    if (!mqM.matches) { $('#libPanel').scrollIntoView({ block: 'nearest' }); $('#lq').focus({ preventScroll: true }); return; }
+    if (!libOpen()) libRet = { y: window.scrollY, opener: opener || null };
+    renderTarget();
+    const p = $('#libPanel'); p.classList.add('sheet-open'); p.setAttribute('role', 'dialog'); p.setAttribute('aria-modal', 'true'); p.setAttribute('aria-labelledby', 'libTitle');
+    document.documentElement.classList.add('lib-lock');
+    p.scrollTop = 0;
+    $('#libTitle').focus({ preventScroll: true });
+    updDock();
+  }
+  /* restore=false：不捲回（例如改開自訂體式表單），回傳記下的位置讓呼叫的地方之後使用 */
+  function closeLibSheet(restore) {
+    if (!libOpen()) return null;
+    const p = $('#libPanel'); p.classList.remove('sheet-open'); ['role', 'aria-modal', 'aria-labelledby'].forEach(a => p.removeAttribute(a));
+    document.documentElement.classList.remove('lib-lock');
+    const r = libRet; libRet = null;
+    updDock();   /* 先讓工具列回來，焦點才能回到工具列上的按鈕 */
+    if (r && restore !== false) {
+      window.scrollTo(0, r.y);
+      const o = r.opener && r.opener.isConnected && r.opener.getClientRects().length ? r.opener : ($('#mDock').hidden ? null : $('#dockAdd'));
+      if (o) o.focus({ preventScroll: true });
+    }
+    updDock();
+    return r;
+  }
+  $('#openLib').addEventListener('click', e => openLibSheet(e.currentTarget));
+  $('#addFirst').addEventListener('click', e => openLibSheet(e.currentTarget));
+  $('#dockAdd').addEventListener('click', e => openLibSheet(e.currentTarget));
+  $('#dockUndo').addEventListener('click', undo);
+  $('#dockRedo').addEventListener('click', redo);
+  $('#toSeq').addEventListener('click', () => closeLibSheet());
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && libOpen() && detail.hidden && $('#shareSheet').hidden) closeLibSheet(); });
+  mqM.addEventListener('change', () => { if (!mqM.matches) closeLibSheet(false); updDock(); renderModBar(); });
+  /* 「加入到」的目前目標：底部工具列、體式庫面板、模組列都顯示同一個 */
+  const tgtName = () => own(MOD, store.target) ? MOD[store.target].zh : '自動分類';
+  function renderTarget() {
+    const s = $('#libTarget');
+    s.innerHTML = '<option value="auto">自動分類</option>' + MODULES.map(m => '<option value="' + m.k + '">' + m.zh + '</option>').join('');
+    s.value = own(MOD, store.target) ? store.target : 'auto';
+    $('#dockTgt').textContent = '加入到：' + tgtName();
+  }
+  $('#libTarget').addEventListener('change', e => { store.target = e.target.value; save(); renderModBar(); });
+  /* 底部工具列：只在手機版「我的序列」；輸入文字（螢幕鍵盤）、體式庫、體式詳細頁、分享視窗開啟時收起 */
+  function typing() {
+    const a = document.activeElement, t = a && a.tagName;
+    if ((t === 'INPUT' && !/^(checkbox|radio|button|submit|reset|file|range|color)$/i.test(a.type)) || t === 'TEXTAREA' || t === 'SELECT' || (a && a.isContentEditable)) return true;
+    const vv = window.visualViewport;
+    return !!(vv && vv.height < window.innerHeight * 0.7);
+  }
+  function updDock() {
+    const d = $('#mDock'); if (!d) return;
+    const on = mqM.matches && lastTab === 'builder';
+    document.body.classList.toggle('has-dock', on);
+    d.hidden = !on || libOpen() || !detail.hidden || !$('#shareSheet').hidden || typing();
+  }
+  document.addEventListener('focusin', updDock);
+  document.addEventListener('focusout', () => setTimeout(updDock, 0));
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', updDock);
+  new MutationObserver(updDock).observe(detail, { attributes: true, attributeFilter: ['hidden'] });
+  new MutationObserver(updDock).observe($('#shareSheet'), { attributes: true, attributeFilter: ['hidden'] });
   $('#toEx').addEventListener('click', () => { const d = $('#exPanel'); d.open = true; d.scrollIntoView({ block: 'center' }); });
   $('#exPanel').addEventListener('click', e => {
     const b = e.target.closest('[data-ex]'); if (!b) return;
@@ -4065,15 +4153,16 @@ function createCloudSync(o) {
   });
 
   /* ---------- peak poses ---------- */
+  let peakQText = '';   /* 巔峰體式搜尋字：只記在記憶體，重新渲染後保留 */
   const PEAK_OPTS = POSES.filter(p => !['sun', 'rest'].includes(p.cat) && !PREP_SKIP.has(p.id));
   /* 巔峰體式選擇：沒有輸入時顯示推薦（需要較多準備的體式，依類型分組）；輸入時搜尋所有內建體式。
      巔峰體式的難度取決於課程程度，所以不限制只能選推薦的體式。 */
   function peakOptsHTML(qs, peaks) {
     const opt = p => '<button type="button" class="pk-opt" data-peak="' + p.id + '">' + esc(p.zh) + '<span class="sk">' + esc(p.sk) + '</span></button>';
-    if (!qs) return '<div class="pk-lbl">推薦巔峰體式</div><div class="pk-groups">' + PEAK_GROUPS.map(g => {
+    if (!qs) return fold('peak:rec', '<span class="pk-ft">推薦巔峰體式</span>', '<div class="pk-groups">' + PEAK_GROUPS.map(g => {
       const ids = g.ids.filter(id => !peaks.includes(id));
       return ids.length ? '<div class="pk-grp"><b>' + esc(g.t) + '</b>' + ids.map(id => opt(POSE[id])).join('') + '</div>' : '';
-    }).join('') + '</div><p class="pk-sub">不在推薦裡的體式也可以直接搜尋，例如初學課程可以選半月式或樹式。</p>' +
+    }).join('') + '</div><p class="pk-sub">不在推薦裡的體式也可以直接搜尋，例如初學課程可以選半月式或樹式。</p>', true, 'pk-sf') +
       '<button class="btn ghost sm" type="button" data-cppeak="">＋ 自訂巔峰體式</button>';
     const res = searchPoses(qs, PEAK_OPTS).filter(p => !peaks.includes(p.id)).slice(0, 12);
     return (res.length ? '<div class="pk-res">' + res.map(opt).join('') + '</div>' : '<p class="pk-sub">找不到「' + esc(qs) + '」。</p>') +
@@ -4093,16 +4182,19 @@ function createCloudSync(o) {
       '<div class="pk-row">' + peaks.map(p => typeof p === 'string'
         ? '<span class="pk-chip"><span class="mini">' + fig(p, 'mini') + '</span><button type="button" class="pk-nm" data-open="' + p + '">' + esc(POSE[p].zh) + '</button><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(POSE[p].zh) + '">✕</button></span>'
         : '<span class="pk-chip pk-c">' + cIcon(null) + '<span class="pk-nm">' + esc(p.c) + '<span class="c-tag">自訂</span>' + (p.ref ? '<span class="pk-ref">參考：' + esc(POSE[p.ref].zh) + '</span>' : '') + '</span><button type="button" class="ib" data-unpeak="' + esc(peakKey(p)) + '" aria-label="移除巔峰體式' + esc(p.c) + '">✕</button></span>').join('') +
-      '</div>' + (peaks.length < LIMITS.peaks ? '<div class="pk-pick"><input id="peakQ" class="field search" type="search" placeholder="搜尋巔峰體式中文或梵文名稱" aria-label="搜尋巔峰體式（可以選所有內建體式）" autocomplete="off">' +
-        '<div class="pk-opts" id="peakOpts" aria-live="polite">' + peakOptsHTML('', peaks) + '</div></div>' : '') +
+      '</div><div id="pkPick">' + (peaks.length < LIMITS.peaks
+        ? fold('peak:pick', '<span class="pk-ft">' + (peaks.length ? '選擇／編輯巔峰體式' : '選擇巔峰體式') + '</span><span class="pk-sub">搜尋、推薦或自訂</span>',
+          '<div class="pk-pick"><input id="peakQ" class="field search" type="search" placeholder="搜尋巔峰體式中文或梵文名稱" aria-label="搜尋巔峰體式（可以選所有內建體式）" autocomplete="off" value="' + esc(peakQText) + '">' +
+          '<div class="pk-opts" id="peakOpts" aria-live="polite">' + peakOptsHTML(peakQText.trim(), peaks) + '</div></div>', false, 'pk-sf')
+        : '<p class="pk-sub" style="margin:0">已選 ' + LIMITS.peaks + ' 個巔峰體式（上限）；按 ✕ 移除後可以再選。</p>') + '</div>' +
       (noRef.length ? '<p class="pk-sub pk-note">' + noRef.map(p => '「' + esc(p.c) + '」').join('') + '是自訂巔峰體式、沒有選擇參考體式，網站不提供它的肌肉分析與準備動作，請自行編排。</p>' : '') +
       (withRef.length ? '<p class="pk-sub pk-note">' + withRef.map(p => '「' + esc(p.c) + '」的準備動作是依參考體式「' + esc(POSE[p.ref].zh) + '」建議').join('；') + '，不是自訂體式本身的分析。</p>' : '') +
-      (ids.length ? '<div class="pk-need"><div class="pk-lbl">需要準備的肌肉' + (withRef.length ? '（含參考體式）' : '') + '</div>' + ['s', 'c', 't'].filter(r => groups[r].length).map(r =>
+      (ids.length ? fold('peak:prep', '<span class="pk-ft">準備動作</span><span class="pk-sub">需要準備的肌肉與建議動作</span>', '<div class="pk-need"><div class="pk-lbl">需要準備的肌肉' + (withRef.length ? '（含參考體式）' : '') + '</div>' + ['s', 'c', 't'].filter(r => groups[r].length).map(r =>
         '<div class="mrow"><span><i class="sw ' + r + '"></i>' + ROLE_TXT[r] + '</span><div class="mchips">' + groups[r].map(k => '<span class="mchip ' + r + '">' + MUSCLES[k].zh + '</span>').join('') + '</div></div>').join('') + '</div>' +
         '<div class="pk-prep"><div class="pk-lbl">建議的準備動作（依模組，點「＋」加入對應模組）</div>' +
         (Object.keys(byMod).length ? MODULES.filter(m => byMod[m.k]).map(m => '<div class="pp-mod"><span class="pp-m">' + m.zh + '</span><div class="pp-list">' + byMod[m.k].map(c =>
           '<span class="pp"><button type="button" class="pp-nm" data-open="' + c.id + '" title="練到：' + esc(c.hits.map(k => MUSCLES[k].zh).join('、')) + '">' + esc(POSE[c.id].zh) + '</button><button type="button" class="pp-add" data-addmod="' + c.id + '|' + c.mod + '" aria-label="把' + esc(POSE[c.id].zh) + '加入' + m.zh + '">＋</button></span>').join('') + '</div></div>').join('')
-          : '<p class="pk-sub" style="margin:4px 0 0">建議的準備動作都已經在序列裡了。</p>') + '</div>' +
+          : '<p class="pk-sub" style="margin:4px 0 0">建議的準備動作都已經在序列裡了。</p>') + '</div>', false, 'pk-sf') +
         '<div class="pk-act"><button class="btn primary" type="button" id="draftBtn">依巔峰體式排出新序列</button><span class="pk-sub">會另存成新序列，不會改動目前這份</span></div>'
         : '');
     /* 整個巔峰體式區塊可以收合（只影響顯示，記在記憶體，切換頁籤時保留）；收合時仍顯示目前的巔峰體式 */
@@ -4110,25 +4202,56 @@ function createCloudSync(o) {
   }
   $('#peakBox').addEventListener('input', e => {
     if (e.target.id !== 'peakQ') return;
-    $('#peakOpts').innerHTML = peakOptsHTML(e.target.value.trim(), cur().peaks || []);
+    peakQText = e.target.value;
+    $('#peakOpts').innerHTML = peakOptsHTML(peakQText.trim(), cur().peaks || []);
   });
+  /* 選取／移除巔峰體式後整個區塊會重新渲染：
+     1. 不把焦點送進搜尋欄（手機上會跳出鍵盤並把欄位捲進畫面），搜尋字保留在 peakQText；
+     2. 以點擊所在的區塊（選擇區或整個巔峰區）為錨點補回位移，畫面不跳動（Safari 沒有 scroll anchoring）；
+     3. 原按鈕被移除時，焦點留在同區相鄰的按鈕（鍵盤操作可以繼續，按鈕不會叫出螢幕鍵盤）。 */
+  function rerenderPeak(sel, idx, fallback, top) {
+    const anchor = () => (!top && $('#pkPick')) || $('#peakBox');   /* top：點的是區塊上方的 chip，改以整個區塊頂端為錨點 */
+    const t0 = anchor().getBoundingClientRect().top;
+    renderMine();
+    const d = anchor().getBoundingClientRect().top - t0;
+    if (Math.abs(d) > 1) window.scrollBy(0, d);
+    const list = [...$('#peakBox').querySelectorAll(sel)].filter(b => b.getClientRects().length);
+    const nb = list[Math.min(idx, list.length - 1)] || (fallback && fallback()) || $('#peakBox summary');
+    if (nb) nb.focus({ preventScroll: true });
+  }
+  const lastUnpeak = () => { const a = $('#peakBox').querySelectorAll('[data-unpeak]'); return a[a.length - 1]; };
   $('#peakBox').addEventListener('click', e => {
     const q = cur();
+    const idxOf = (b, sel) => [...$('#peakBox').querySelectorAll(sel)].filter(x => x.getClientRects().length).indexOf(b);
     const pk = e.target.closest('[data-peak]');
     if (pk) {
       if ((q.peaks || []).length >= LIMITS.peaks || (q.peaks || []).includes(pk.dataset.peak)) return;
       if (!own(POSE, pk.dataset.peak)) return;
-      q.peaks = (q.peaks || []).concat(pk.dataset.peak); touched(); renderMine();
+      const i = Math.max(0, idxOf(pk, '[data-peak]'));
+      q.peaks = (q.peaks || []).concat(pk.dataset.peak); touched();
+      rerenderPeak('[data-peak]', i, lastUnpeak);
       toast('已設定巔峰體式「' + POSE[pk.dataset.peak].zh + '」');
-      const nq = $('#peakQ'); if (nq) nq.focus({ preventScroll: true });
       return;
     }
     const cp = e.target.closest('[data-cppeak]');
     if (cp) { openCustomForm('peak', { name: cp.dataset.cppeak }); return; }
     const u = e.target.closest('[data-unpeak]');
-    if (u) { q.peaks = q.peaks.filter(p => peakKey(p) !== u.dataset.unpeak); touched(); renderMine(); return; }
+    if (u) {
+      const i = Math.max(0, idxOf(u, '[data-unpeak]'));
+      q.peaks = q.peaks.filter(p => peakKey(p) !== u.dataset.unpeak); touched();
+      rerenderPeak('[data-unpeak]', i, () => $('#pkPick summary'), true);
+      return;
+    }
     const ad = e.target.closest('[data-addmod]');
-    if (ad) { const [id, m] = ad.dataset.addmod.split('|'); addToSeq(id, m); return; }
+    if (ad) {
+      const [id, m] = ad.dataset.addmod.split('|'), i = Math.max(0, idxOf(ad, '[data-addmod]'));
+      const t0 = ($('#pkPick') || $('#peakBox')).getBoundingClientRect().top;
+      addToSeq(id, m);
+      const d = ($('#pkPick') || $('#peakBox')).getBoundingClientRect().top - t0; if (Math.abs(d) > 1) window.scrollBy(0, d);
+      const list = [...$('#peakBox').querySelectorAll('[data-addmod]')].filter(b => b.getClientRects().length);
+      const nb = list[Math.min(i, list.length - 1)] || $('#peakBox [data-fold="peak:prep"] > summary'); if (nb) nb.focus({ preventScroll: true });
+      return;
+    }
     if (e.target.closest('#draftBtn')) {
       const peaks = JSON.parse(JSON.stringify(q.peaks)), ids = peakIds(peaks);
       if (!ids.length) return;

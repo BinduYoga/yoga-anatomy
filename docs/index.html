@@ -28,7 +28,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .eyebrow { font-size: 12px; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
 
 /* header */
-.top { padding-block: 28px 8px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: flex-end; justify-content: space-between; }
+.top { padding-block: 20px 8px; }
 .top h1 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; letter-spacing: .02em; }
 .top p { margin: 4px 0 0; color: var(--muted); max-width: 56ch; }
 .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
@@ -152,6 +152,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .lib-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .builder .m-only { display: none; }
 .lib-open { width: 100%; margin: 2px 0 10px; }
+.builder .lib-open[hidden] { display: none !important; }
 .linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; min-width: 0; }
 .panel h2 { font-size: 18px; font-weight: 600; margin-bottom: 10px; }
@@ -191,7 +192,14 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .lib-c .nm .sk { font-size: 12px; color: var(--muted); }
 .c-acts { display: inline-flex; gap: 2px; align-items: center; }
 .c-confirm { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; padding: 4px 2px; }
-.c-time { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.c-time { white-space: nowrap; }
+/* 自訂體式卡片：✎ 在右上角，名稱可以換行；時間框和內建體式的「− N 息 ＋」同寬、同字級 */
+.my.my-c { grid-template-columns: 26px 56px minmax(0, 1fr) auto 32px; }
+.my-c .nm strong { overflow-wrap: anywhere; }
+.my-c .c-edit { grid-column: 5; grid-row: 1; align-self: start; }
+.my-c .ctrl { grid-column: 4; grid-row: 1; }
+.brs.brs-ro { justify-content: center; min-width: 92px; height: 30px; }
+.brs.brs-ro .c-time { min-width: 0; padding: 0 6px; }
 .pk-c .pk-nm { display: inline-flex; flex-direction: column; font-size: 14px; }
 .pk-ref { font-size: 12px; color: var(--muted); }
 .pk-note { margin: 8px 0 0; }
@@ -211,6 +219,13 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .pk-sumt { font-family: var(--f-display); font-size: 17px; font-weight: 600; }
 .pk-sumv { font-size: 13.5px; color: var(--muted); min-width: 0; overflow-wrap: anywhere; }
 .pk-intro { margin: 6px 0 0; }
+/* 巔峰區內的子區塊：選擇／編輯、推薦、準備動作各自收合 */
+.pk-sf { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; }
+.pk-sf > summary { min-height: 32px; }
+.pk-sf > summary .pk-sub { font-size: 12px; }
+.pk-ft { font-size: 14.5px; font-weight: 600; color: var(--ink); }
+.pk-pick .pk-sf { border-top: 0; padding-top: 0; }
+#pkPick:empty { display: none; }
 .unset { color: var(--warn); }
 .multi-note { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
 .step .rep { display: inline-block; margin-left: 6px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; font-size: 10.5px; color: var(--muted); font-style: normal; vertical-align: 1px; }
@@ -351,11 +366,15 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .bf-links #privacyLink::before { content: "·"; display: inline-block; text-decoration: none; color: var(--muted); margin: 0 8px 0 4px; }
 .bf-free { margin-top: 6px !important; font-size: 12px; }
 /* share sheet（與梵文測驗相同的操作方式） */
-.top-act { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
-@media (max-width: 600px) { .top-act { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; width: 100%; } .top-act .share-btn { order: 2; } }
-.share-btn { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 6px 14px; font-size: 13.5px; display: inline-flex; align-items: center; gap: 6px; }
-.share-btn:hover { border-color: var(--accent); color: var(--accent); }
-.share-btn svg { width: 15px; height: 15px; }
+/* 頁首右上角的「分享網址」：與梵文測驗網站相同的位置、圖示、名稱與實心膠囊樣式（顏色用本站的 accent） */
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+.top-row .eyebrow { min-width: 0; }
+.top-act { flex: none; display: flex; align-items: center; }
+.share-btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; white-space: nowrap; transition: transform .15s ease, box-shadow .2s ease; }
+.share-btn:hover { box-shadow: 0 4px 14px -6px var(--accent); }
+.share-btn:active { transform: scale(.96); }
+.share-btn svg { width: 16px; height: 16px; }
+@media (prefers-reduced-motion: reduce) { .share-btn { transition: none; } }
 .scrim { position: fixed; inset: 0; z-index: 40; background: rgba(20, 28, 26, .45); display: flex; align-items: flex-end; justify-content: center; animation: sh-fade .2s ease; }
 .scrim[hidden] { display: none; }
 @keyframes sh-fade { from { opacity: 0; } }
@@ -383,6 +402,16 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 /* modules */
 .mod-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 14px 0 8px; }
 .mb-label { font-size: 13px; color: var(--muted); margin-right: 2px; }
+.mb-chips { display: contents; }
+.mb-toggle { display: none; align-items: center; gap: 4px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-size: 13.5px; }
+.mb-toggle b { font-weight: 600; color: var(--accent); }
+.mb-toggle .caret { margin-left: 6px; }
+@media (max-width: 860px) {
+  .mod-bar .mb-toggle { display: inline-flex; }
+  .mod-bar .mb-label { display: none; }
+  .mod-bar:not(.mb-open) .mb-chips, .mod-bar:not(.mb-open) + .mod-panel { display: none; }
+  .mod-bar.mb-open .mb-chips { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+}
 .mod-panel { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; }
 .mp-head { display: flex; gap: 10px 16px; flex-wrap: wrap; align-items: baseline; font-size: 13px; }
 .mp-head strong { font-family: var(--f-display); font-size: 16px; }
@@ -425,6 +454,30 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .confirm { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; }
 .example-flag { font-size: 12px; color: var(--warn); }
 .empty-hint { font-size: 13px; color: var(--muted); background: var(--bg); border: 1px dashed var(--line); border-radius: 10px; padding: 10px 12px; margin: 4px 0 8px; }
+.empty-hint[hidden] { display: none; }
+.empty-hint p { margin: 0 0 8px; }
+.eh-act { display: flex; flex-wrap: wrap; gap: 8px; }
+.eh-act .btn { flex: 1 1 140px; justify-content: center; }
+/* 手機底部工具列：只在手機版「我的序列」顯示；輸入文字、體式庫或其他全螢幕畫面開啟時收起 */
+.m-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: flex; gap: 8px; align-items: stretch;
+  padding: 8px max(12px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+  background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -2px 12px rgba(27, 36, 34, .08); }
+.m-dock[hidden] { display: none; }
+.dk-add { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); border-radius: 10px; padding: 5px 12px; line-height: 1.3; text-align: left; }
+.dk-add b { font-size: 15px; font-weight: 600; }
+.dk-add span { font-size: 12px; opacity: .9; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dk-b { flex: 0 0 62px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 48px; border: 1px solid var(--line); background: var(--bg); border-radius: 10px; font-size: 12px; color: var(--ink); padding: 4px; }
+.dk-b svg { width: 18px; height: 18px; }
+.dk-b:disabled { opacity: .35; cursor: default; }
+.m-dock button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+body.has-dock .wrap { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+body.has-dock .to-top { bottom: calc(env(safe-area-inset-bottom, 0px) + 86px); }
+body.has-dock .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 80px); }
+.lib-tgt { display: none; align-items: center; gap: 8px; font-size: 13.5px; color: var(--muted); margin: 6px 0 2px; }
+.lib-tgt .field { flex: 1 1 auto; min-width: 0; }
+html.lib-lock { overflow: hidden; }
+html.lib-lock .to-top { display: none; }
+html.lib-lock body.has-dock .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 20px); }
 .ex-panel { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 4px 0 10px; background: var(--surface); }
 .ex-panel summary { cursor: pointer; font-size: 14px; font-weight: 500; }
 .ex-panel p { margin: 6px 0; font-size: 12.5px; color: var(--muted); }
@@ -498,8 +551,16 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
   .detail, .builder { grid-template-columns: minmax(0, 1fr); }
   /* 手機與窄螢幕：我的序列是主要區域，體式庫排在後面，用按鈕快速開啟 */
   .builder .seq-panel { order: 1; }
-  .builder .lib-panel { order: 2; scroll-margin-top: 56px; }
+  /* 手機：體式庫平常不在頁面中，按「＋ 加入體式」才以全螢幕面板開啟；關閉後回到原本編排的位置 */
+  .builder .lib-panel { order: 2; display: none; }
+  .builder .lib-panel.sheet-open { display: block; position: fixed; inset: 0; z-index: 19; border: 0; border-radius: 0; overflow-y: auto; overscroll-behavior: contain;
+    padding: 0 max(16px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+  .lib-panel.sheet-open .lib-top { position: sticky; top: 0; z-index: 1; background: var(--surface); padding: calc(env(safe-area-inset-top, 0px) + 10px) 0 8px; border-bottom: 1px solid var(--line); }
+  .lib-panel.sheet-open .lib-head h2 { margin: 0; }
+  .lib-panel.sheet-open .lib-list { max-height: none; overflow: visible; }
+  .lib-panel.sheet-open .filters { margin-top: 10px !important; }
   .builder .m-only { display: inline-flex; }
+  .builder .lib-tgt.m-only { display: flex; }
   .builder .lib-open.m-only { display: block; }
   .detail { grid-template-areas: "head" "mus" "fig" "rest"; grid-template-rows: none; }
   .d-fig { position: static; margin-top: 14px; }
@@ -508,16 +569,21 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
   .seq-head { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 480px) {
-  .tabs { gap: 0; }
-  .tabs a { padding: 10px 4px 9px; font-size: 14px; }
-  .tabs .count { margin-left: 3px; padding: 1px 6px; }
+  /* 手機主導覽：四個項目平均分配寬度、左右留白一致；極窄螢幕允許換行，名稱不截斷 */
+  .tabs { gap: 0; overflow-x: visible; }
+  .tabs a { flex: 1 1 0; min-width: 0; padding: 10px 2px 9px; font-size: clamp(12.5px, 3.6vw, 14px); text-align: center; line-height: 1.3; }
+  .tabs .count { margin-left: 2px; padding: 0 5px; font-size: 11px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .my { grid-template-columns: 20px 46px minmax(0, 1fr); }
   .my .ctrl { grid-column: 1 / -1; justify-content: space-between; }
+  .my.my-c { grid-template-columns: 20px 46px minmax(0, 1fr) 32px; }
+  .my-c .c-edit { grid-column: 4; grid-row: 1; }
+  .my-c .ctrl { grid-column: 1 / -1; grid-row: 2; }
   .mrow { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .pp-mod { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 }
+@media (max-width: 359px) { .tabs a { white-space: normal; text-wrap: balance; } }
 @media (prefers-reduced-motion: reduce) { .mu { transition: none; } .my.flash { animation: none; } }
 </style>
 
@@ -527,14 +593,14 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 
 <div class="wrap">
   <header class="top">
-    <div>
+    <div class="top-row">
       <div class="eyebrow">Bindu Yoga・一點瑜伽　｜　Yoga Planner</div>
-      <h1>瑜伽序列編排與學習</h1>
-      <p>從體式學習、呼吸覺察到課程編排，建立屬於自己的瑜伽序列與備課空間。</p>
+      <div class="top-act">
+        <button class="share-btn" type="button" data-share-open aria-haspopup="dialog"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10V2.5M8 2.5 5 5.5M8 2.5l3 3M4 8.5H3v5.5h10V8.5h-1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>分享網址</button>
+      </div>
     </div>
-    <div class="top-act">
-      <button class="share-btn" type="button" data-share-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>分享網址</button>
-    </div>
+    <h1>瑜伽序列編排與學習</h1>
+    <p>從體式學習、呼吸覺察到課程編排，建立屬於自己的瑜伽序列與備課空間。</p>
   </header>
   <nav class="tabs" aria-label="主要分頁">
     <a href="#builder" data-tab="builder">我的序列<span class="count" id="tabCount">0</span></a>
@@ -568,7 +634,10 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
     <section id="v-builder" hidden>
       <div class="builder">
         <div class="panel lib-panel" id="libPanel">
-          <div class="lib-head"><h2>體式庫</h2><button class="btn ghost sm m-only" type="button" id="toSeq">回到我的序列 ↑</button></div>
+          <div class="lib-top">
+            <div class="lib-head"><h2 id="libTitle" tabindex="-1">體式庫</h2><button class="btn primary sm m-only" type="button" id="toSeq">完成，回到我的序列</button></div>
+            <label class="lib-tgt m-only">加入到<select id="libTarget" class="field" aria-label="接下來加入的體式要放在哪一段"></select></label>
+          </div>
           <div class="filters" style="margin:0">
             <input id="lq" class="field search" type="search" placeholder="搜尋體式中文或梵文名稱" aria-label="搜尋體式庫（中文或梵文名稱）" aria-describedby="lqHint">
             <select id="lcat" class="field" aria-label="類別"><option value="">全部類別</option></select>
@@ -602,10 +671,10 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
             <label class="cp-f">體式名稱 *<input id="cpName" class="field" type="text" maxlength="60" autocomplete="off" required></label>
             <label class="cp-f">體式類型（選填）<select id="cpCat" class="field"></select></label>
             <div class="cp-row">
-              <label class="cp-f">停留秒數（選填）<input id="cpSec" class="field" type="number" min="1" max="900" inputmode="numeric"></label>
               <label class="cp-f">呼吸次數（選填）<input id="cpBr" class="field" type="number" min="1" max="60" inputmode="numeric"></label>
             </div>
-            <p class="cp-rule" id="cpRule">若同時填寫秒數及呼吸次數，將以秒數為準。都沒填時，以 5 次呼吸估算。</p>
+            <p class="cp-rule" id="cpRule">填寫停留的呼吸次數；沒填時，以 5 次呼吸估算時間。</p>
+            <p class="cp-rule cp-secnote" id="cpSecNote" hidden></p>
             <label class="cp-f">教學口令與備註（選填）<textarea id="cpCue" class="field" maxlength="300" rows="3" placeholder="吸吐氣、手腳位置、視線、動作變化…"></textarea></label>
             <label class="cp-f" id="cpRefWrap" hidden>參考體式（選填）<select id="cpRef" class="field"></select><span class="cp-help">只用來建議準備動作，不會當成這個自訂體式的肌肉分析。不選就由你自行編排。</span></label>
             <label class="cp-chk" id="cpAddWrap" hidden><input type="checkbox" id="cpAdd" checked> 同時加入目前序列</label>
@@ -615,7 +684,7 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
             <div class="cp-act"><button type="submit" class="btn primary" id="cpSubmit">加入目前序列</button><button type="button" class="btn ghost" id="cpCancel">取消</button></div>
           </form>
           <div id="exampleFlag" class="example-flag" hidden>這是公開範例序列。修改後會變成你自己的序列（只存在這台裝置）。</div>
-          <p class="empty-hint" id="emptyHint" hidden>這是你的空白序列，只存在這台裝置的瀏覽器。從體式庫按「＋」加入體式，或<button class="linkish" type="button" id="toEx">載入公開範例</button>。</p>
+          <div class="empty-hint" id="emptyHint" hidden><p>這是你的空白序列，只存在這台裝置的瀏覽器。</p><div class="eh-act"><button class="btn primary" type="button" id="addFirst" aria-controls="libPanel">＋ 加入第一個體式</button><button class="btn" type="button" id="toEx">載入公開範例</button></div></div>
           <details class="fold memo" id="memo" hidden></details>
           <div class="peak-box" id="peakBox"></div>
           <div class="mod-bar" id="modBar"></div>
@@ -658,7 +727,7 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
     <svg class="bf-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 12.6c-2.9 0-5.9 3-5.9 5.6 0 1.8 1.3 2.8 2.9 2.8 1.2 0 2-.7 3-.7s1.8.7 3 .7c1.6 0 2.9-1 2.9-2.8 0-2.6-3-5.6-5.9-5.6z"/><ellipse cx="4.9" cy="10.4" rx="1.75" ry="2.25" transform="rotate(-24 4.9 10.4)"/><ellipse cx="9" cy="5.6" rx="1.9" ry="2.45" transform="rotate(-8 9 5.6)"/><ellipse cx="15" cy="5.6" rx="1.9" ry="2.45" transform="rotate(8 15 5.6)"/><ellipse cx="19.1" cy="10.4" rx="1.75" ry="2.25" transform="rotate(24 19.1 10.4)"/></svg>
     <p><b>Bindu Yoga・一點瑜伽</b></p>
     <p><i>A little practice, a lifetime of change.</i></p>
-    <p class="bf-ver">Version <span id="appVersion">1.3</span> · <span id="appDate">2026.12.03</span></p>
+    <p class="bf-ver">Version <span id="appVersion">1.3</span> · <span id="appDate">2026.12.07</span></p>
     <p class="bf-links"><button class="linkbtn" type="button" data-share-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 20h1M20 14h1"/></svg>分享網站</button><a href="privacy.html" id="privacyLink" hidden>隱私權政策</a></p>
     <p class="bf-free">免費的瑜伽學習工具，沒有廣告、不收費。</p>
   </footer>
@@ -684,5 +753,10 @@ details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline
 <div class="tip" id="tip" hidden></div>
 <button class="to-top" id="toTop" type="button" aria-label="回到頁面頂端" title="回到頂端" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <div class="toast" id="toast" hidden role="status"></div>
-<script src="app.js?v=65123d552030"></script>
+<div class="m-dock" id="mDock" role="toolbar" aria-label="我的序列常用編輯" hidden>
+  <button class="dk-add" type="button" id="dockAdd" aria-controls="libPanel"><b>＋ 加入體式</b><span id="dockTgt">加入到：自動分類</span></button>
+  <button class="dk-b" type="button" id="dockUndo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg><span>撤銷</span></button>
+  <button class="dk-b" type="button" id="dockRedo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg><span>重做</span></button>
+</div>
+<script src="app.js?v=324c3d87ba6b"></script>
 </body></html>
